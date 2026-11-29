@@ -1,0 +1,2869 @@
+{
+  "generated_at": "2026-11-30T03:05:38",
+  "start": "2026-11-23",
+  "end": "2026-11-29",
+  "journals": [
+    "Nature",
+    "Science",
+    "Cell",
+    "Cell metabolism",
+    "Nature Metabolism",
+    "immunity",
+    "Nature Immunology",
+    "Science Immunology",
+    "Bioinformatics",
+    "Nature Protocols"
+  ],
+  "keywords": [
+    "免疫代谢",
+    "代谢表观调控",
+    "单细胞算法",
+    "单细胞图谱",
+    "流感",
+    "HSV",
+    "H1N1",
+    "肺损伤",
+    "肺组织修复",
+    "皮肤免疫"
+  ],
+  "top10": [
+    {
+      "pmid": "43097621",
+      "title": "Mitochondrial profiling links tumor genotype to metabolic and immune vulnerabilities in liver cancer.",
+      "journal": "Science (New York, N.Y.)",
+      "pub_date": "2026-11-26",
+      "abstract": "Although oncogenic alterations influence tumor metabolism, how they impose distinct metabolic programs within a shared tissue remains poorly defined. We developed mitochondrial profiling platforms comparing metabolites and proteins in primary liver cancer (PLC) models. Analysis of six PLCs revealed that mitochondrial metabolism is dictated by oncogene identity. Kras-driven tumors required creatine metabolism to buffer energy, whereas c-MYC-driven tumors relied on oxidative phosphorylation. Among c-MYC-driven PLCs, Pten-deficient tumors accumulated mitochondrial phosphoethanolamine, a precursor of phosphatidylethanolamine (PE). Inhibition of PE synthesis selectively impaired Pten-deficient tumor growth and extended survival, partly through CD8+ T cell infiltration and sensitization to tumor necrosis factor (TNF)-α-mediated cytotoxicity. Mechanistically, PE depletion increased the level of surface TNF receptors, promoting proinflammatory responses. These findings uncover genotype-specific metabolic liabilities and establish PE synthesis as a mechanism of immune evasion in PLC.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1126/science.aeb7608",
+      "pmcid": null,
+      "authors": [
+        "Gokhan Unlu",
+        "Alon Millet",
+        "Khando Wangdu",
+        "Romain Donné",
+        "Ranya Erdal",
+        "Nicole L DelGaudio",
+        "Beste Uygur",
+        "Vyom Shah"
+      ],
+      "corresponding_authors": [],
+      "keywords": [],
+      "weekly_match": true,
+      "score": 48.0,
+      "source": "pubmed",
+      "publisher_url": "https://doi.org/10.1126/science.aeb7608",
+      "supplement_reason": null
+    },
+    {
+      "pmid": "42777708",
+      "title": "CD4 T cells convert transient responses to KRAS inhibition to durable remissions in pancreatic cancer.",
+      "journal": "Cell",
+      "pub_date": "2026-11-25",
+      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is refractory to most therapies, including immunotherapies, for which reinvigoration of CD8 T cells through immune checkpoint blockade is insufficient to induce long-term, durable remissions. Direct KRAS inhibitors (KRASi) have shown clinical promise, although acquired resistance is common. We modeled KRASi response and relapse in mice and demonstrated that, unlike chemotherapy or combinations with checkpoint blockade, an interleukin (IL)-21 cytokine mimic (21h10) induced long-term, durable remissions. Its efficacy depends on T helper 1 (Th1)-polarized CD4 T cells, but not on CD8 T cells or tumor cell expression of major histocompatibility complex class I (MHC class I). Specifically, CD4 T cells primed by type 2 conventional dendritic cells (cDC2s) produce interferon γ (IFN-γ), which promotes macrophage-mediated phagocytosis of tumor cells. Ex vivo treatment of human PDAC specimens with 21h10 induces IFN-γ production by infiltrating T cells. Thus, IL-21-elicited CD4 T cells exert antitumor activity in mice and potentially in humans, converting transient responses to KRAS inhibition into durable remissions.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.cell.2026.08.045",
+      "pmcid": "PMC13695992",
+      "authors": [
+        "Li Qiang",
+        "Megan T Hoffman",
+        "Jung-Ho Chun",
+        "Brendan Parent",
+        "Felix Hambitzer",
+        "Frank Peprah",
+        "Courtney T S Kureshi",
+        "Birkley S Lim"
+      ],
+      "corresponding_authors": [],
+      "keywords": [
+        "CD4 T cells",
+        "IL-21",
+        "KRAS",
+        "MRTX1133",
+        "Th1 cells",
+        "cDC2",
+        "cytokines",
+        "daraxonrasib",
+        "designed proteins",
+        "immunotherapy",
+        "pancreatic cancer"
+      ],
+      "weekly_match": true,
+      "score": 34.0,
+      "source": "pubmed",
+      "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.045",
+      "supplement_reason": null
+    },
+    {
+      "pmid": "42727574",
+      "title": "Mitochondrial ATP promotes T cell differentiation through chromatin accessibility.",
+      "journal": "Cell",
+      "pub_date": "2026-11-25",
+      "abstract": "Immune elimination of chronic infection or cancer requires cytotoxic CD8+ T cells that adopt and maintain an effector phenotype. Cytotoxic T cell function is a bioenergetically demanding process. Here, we report the ability of D-α-hydroxybutyrate (DAHB) to act as a signaling molecule that increases mitochondrial ATP production and drives the conversion of proliferating T cells into cytotoxic effector cells. DAHB signaling switches ATP production from glycolysis to oxidative phosphorylation supported by fatty acid oxidation. This conversion elevates the level of a phosphagen, phosphocreatine (PCr). Both the PCr bioenergetic reserve and oxidative phosphorylation were required for T cell effector differentiation. DAHB-induced CD8 effector gene transcription was coupled to bioenergetics by BAF-complex-dependent remodeling of chromatin at effector loci. DAHB-enhanced CD8+ T cell antitumor activity both in vitro and in vivo. Together, these findings link cellular bioenergetics to the regulation of chromatin accessibility and gene expression required to support effector function.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.cell.2026.08.023",
+      "pmcid": "PMC13678827",
+      "authors": [
+        "Charles Ng",
+        "Tak Shun Fung",
+        "Dayi Li",
+        "Korbinian N Kropp",
+        "Luis F Somarribas Patterson",
+        "Alexandria Markovitz",
+        "Daniel N Weinberg",
+        "Olivia Jones"
+      ],
+      "corresponding_authors": [],
+      "keywords": [
+        "BAF",
+        "CD8 T cell effector function",
+        "D-alpha-hydroxybutyrate",
+        "OXPHOS",
+        "chromatin remodeling",
+        "creatine",
+        "phosphocreatine",
+        "tumor immunology"
+      ],
+      "weekly_match": true,
+      "score": 32.0,
+      "source": "pubmed",
+      "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.023",
+      "supplement_reason": null
+    },
+    {
+      "pmid": "43073400",
+      "title": "Chimeric antigen receptor-engineered ILC2s for targeted immune regulation.",
+      "journal": "Nature immunology",
+      "pub_date": "2026-12-01",
+      "abstract": "Chimeric antigen receptor (CAR) engineering has transformed cellular immunotherapies, yet whether CAR signaling can direct innate lymphoid cell functions for therapeutic applications has not been established. IL-10-producing ILC2s (ILC210) suppress pathogenic T cell responses in preclinical transplant models, making them attractive candidates for engineered regulatory cell therapies. Here we show that CD28 and CD3z are endogenous signaling modules with distinct expression kinetics in ILC2 activation. We engineered human ILC210 with CARs incorporating these domains and demonstrate that CAR activation via CD3z, CD28 or both induces robust proliferation and cytokine production, with each domain inducing distinct transcriptional programs, and combined CD3z and CD28 signaling uniquely inducing cytotoxic programs. In a xenogeneic graft-versus-host disease model, CAR-ILC210 more effectively inhibited human T cell engraftment and activity, displayed enhanced persistence and trafficked to sites of T cell-mediated injury. These findings establish CAR-ILC2s as programmable cellular therapies, with CAR signaling architecture shaping distinct ILC2 effector programs.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1038/s41590-026-02705-1",
+      "pmcid": "PMC13792928",
+      "authors": [
+        "Siavash Mashhouri",
+        "Sinthuja Jegatheeswaran",
+        "Sarah J Colpitts",
+        "Jessica A Mathews",
+        "Kyle T Reid",
+        "Megan K Levings",
+        "Sarah Q Crome"
+      ],
+      "corresponding_authors": [],
+      "keywords": [],
+      "weekly_match": true,
+      "score": 29.0,
+      "source": "pubmed",
+      "publisher_url": "https://doi.org/10.1038/s41590-026-02705-1",
+      "supplement_reason": null
+    },
+    {
+      "pmid": "43073401",
+      "title": "Expression of GPX4 and redox balance are critical for intestinal intraepithelial lymphocytes homeostasis.",
+      "journal": "Nature immunology",
+      "pub_date": "2026-12-01",
+      "abstract": "Intestinal intraepithelial lymphocytes (IELs) provide frontline mucosal defense while functioning within a hypoxic epithelial niche characterized by sustained oxidative stress. Their distinctive mitochondrial and metabolic features may predispose them to oxidative damage; however, how IELs maintain viability under these conditions remains unclear. Here we showed that IELs engaged robust antioxidant transcriptional programs and identified glutathione peroxidase 4 (GPX4) as a cell-intrinsic factor selectively required for IEL maintenance. Conditional deletion of Gpx4 in CD8+ T cells or TCRαβ+ T cells caused profound loss of IELs, without affecting peripheral T cell compartments. Gpx4-deficient IELs accumulated reactive oxygen species, underwent lipid peroxidation and succumbed to ferroptotic cell death, a phenotype rescued by vitamin E supplementation. Functionally, loss of Gpx4 increased susceptibility to enteric infection in mice, while reduced GPX4 expression was associated with pathology of inflammatory bowel disease in humans, establishing GPX4-dependent control of ferroptosis as a central mechanism sustaining IEL survival and intestinal barrier immunity.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1038/s41590-026-02707-z",
+      "pmcid": null,
+      "authors": [
+        "Santosh K Panda",
+        "Patrick F Rodrigues",
+        "Jose L Fachi",
+        "Yizhou A Liu",
+        "Shitong Wu",
+        "Raki Sudan",
+        "Hao-Wei Chang",
+        "Wandy L Beatty"
+      ],
+      "corresponding_authors": [],
+      "keywords": [],
+      "weekly_match": true,
+      "score": 26.0,
+      "source": "pubmed",
+      "publisher_url": "https://doi.org/10.1038/s41590-026-02707-z",
+      "supplement_reason": null
+    },
+    {
+      "pmid": "43014307",
+      "title": "The blood-brain barrier imports diverse neuroprotective proteins through pathways impaired early in Alzheimer's disease models.",
+      "journal": "Cell",
+      "pub_date": "2026-11-25",
+      "abstract": "The blood-brain barrier (BBB) has been defined primarily by what it excludes, yet the scale and function of physiological blood-to-brain protein transport remain largely unknown. Using bioorthogonal proteomics, we find that the healthy BBB samples 191 plasma proteins and permits 92 into the brain parenchyma. Enriched for carrier and metabolic functions, these proteins home to distinct brain cell types, such as apolipoprotein A1 (APOA1) to astrocytes and alpha-1 antitrypsin (SERPINA1) to microglia. This cell-type tropism relies on a BBB-parenchyma receptor hand-off: APOA1 crosses the BBB via SR-B1 and engages astrocytic ATP-binding cassette transporter A1 (ABCA1), a key Alzheimer's risk gene, driving cholesterol efflux that supports synapse integrity. Unlike LPS-induced nonspecific leakage, early-stage 5xFAD mice show selective BBB transport remodeling, with reduced APOA1 and increased SERPINA1 uptake. Hepatic APOA1 overexpression restores APOA1 in the 5xFAD brain, rescuing astrocytic, synaptic, and behavioral deficits. These findings recast the BBB as a selective interface that recruits neuroprotective circulatory proteins for brain health.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.cell.2026.10.039",
+      "pmcid": null,
+      "authors": [
+        "Haoyue Zhou",
+        "Jason C Maynard",
+        "Alexander J Pennacchio",
+        "Amanda Apolonio",
+        "Xi Liu",
+        "Lei Yao",
+        "Mina Negahban",
+        "Zimo Zhang"
+      ],
+      "corresponding_authors": [],
+      "keywords": [
+        "Alzheimer’s disease",
+        "astrocytes",
+        "bioorthogonal chemistry",
+        "blood-brain barrier",
+        "brain-body crosstalk",
+        "cholesterol efflux",
+        "plasma proteins",
+        "proteomics",
+        "receptor-mediated transcytosis"
+      ],
+      "weekly_match": true,
+      "score": 26.0,
+      "source": "pubmed",
+      "publisher_url": "https://doi.org/10.1016/j.cell.2026.10.039",
+      "supplement_reason": null
+    },
+    {
+      "pmid": "43078097",
+      "title": "Uridine monophosphate boosts B cell immunity and inhibits tumor glycolysis to enhance chemosensitivity.",
+      "journal": "Cell metabolism",
+      "pub_date": "2026-11-24",
+      "abstract": "Chemotherapy is undermined by drug resistance and inadequate antitumor immunity, yet the metabolic mechanism that coordinates these two processes remains unclear. Here, we show that chemotherapy-induced depletion of uridine monophosphate (UMP) promotes chemoresistance by suppressing B cell immunity and enhancing tumor glycolysis. Mechanistically, UMP is imported into B cells via solute carrier family 28 member 2, activating adenosine kinase-dependent tyrosine-protein kinase SYK phosphorylation to promote plasma cell differentiation and enhance CD8+ T cell cytotoxicity. In tumor cells, UMP allosterically inhibits the histone acetyltransferase KAT5, thereby reducing histone H4 acetylation and glycolytic gene transcription. However, chemotherapy activates mitogen-activated protein kinase 8 to phosphorylate uridine-cytidine kinase 1 at serine 11, disrupting UMP synthesis and relieving KAT5 inhibition. Pharmacological UMP supplementation restores chemosensitivity in murine models. Clinically, circulating UMP correlates with better therapeutic responses and prolonged survival. These findings highlight UMP as a metabolic modulator and a potential biomarker for evaluating chemotherapy response.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.cmet.2026.10.019",
+      "pmcid": null,
+      "authors": [
+        "Yuqin Di",
+        "Ziyang Wang",
+        "Ye Liu",
+        "Xiaoqian Jing",
+        "Guohui Li",
+        "Hongwen Zhu",
+        "Huiying Chu",
+        "Tiezhu Shi"
+      ],
+      "corresponding_authors": [],
+      "keywords": [
+        "B cell immunity",
+        "UMP",
+        "chemoimmunotherapy",
+        "epigenetics",
+        "metabolic immunomodulator"
+      ],
+      "weekly_match": true,
+      "score": 26.0,
+      "source": "pubmed",
+      "publisher_url": "https://doi.org/10.1016/j.cmet.2026.10.019",
+      "supplement_reason": null
+    },
+    {
+      "pmid": "43097622",
+      "title": "Priming of AGO2 by type I interferons balances inflammation and antiviral immunity.",
+      "journal": "Science (New York, N.Y.)",
+      "pub_date": "2026-11-26",
+      "abstract": "Argonaute-2 (AGO2)-mediated RNA silencing contributes to antiviral defenses in plants and insects and may contribute to mammalian immunity, too. However, it is unknown whether AGO2 is modified upon infection or inflammation in mammals. We identified that the ubiquitin ligase RING-finger protein 126 (RNF126) interacts with and ubiquitinates AGO2 to enhance its small interfering RNA or microRNA loading. Using data from cells in vitro and mouse tissues, we propose that RNF126 is induced by type I interferon (IFN-I) signaling and promotes the ability of AGO2 to silence proinflammatory genes and inhibit viral replication. Lipid nanoparticle delivery of RNF126 mRNA to mice inhibited inflammation and viral replication. These findings identify cross-talk of IFN-based immune signaling and AGO2-mediated RNA silencing and suggest that the RNF126-AGO2 axis helps to balance inflammatory and antiviral immune protection.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1126/science.adx9551",
+      "pmcid": null,
+      "authors": [
+        "Yujie Ren",
+        "Xiao-Xu Zhu",
+        "Yaxin Wang",
+        "An Wang",
+        "Bowen Zhang",
+        "Jing Lou",
+        "Cheng Zhu",
+        "Dawei Jiang"
+      ],
+      "corresponding_authors": [],
+      "keywords": [],
+      "weekly_match": true,
+      "score": 25.0,
+      "source": "pubmed",
+      "publisher_url": "https://doi.org/10.1126/science.adx9551",
+      "supplement_reason": null
+    },
+    {
+      "pmid": "43097611",
+      "title": "AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer.",
+      "journal": "Science (New York, N.Y.)",
+      "pub_date": "2026-11-26",
+      "abstract": "The invasive tumor border in triple-negative breast cancer (TNBC) is currently poorly understood. We integrated digital pathology and spatial multi-omics to define border ecosystems in TNBC. AI-based digital pathology identified five border ecosystems, three associated with prognosis. Spatial multi-omics analyses further resolved the spatial niche, molecular mechanisms and clinical relevance of these ecosystems. Immune-infiltrated borders contain a triadic immune niche associated with favorable prognosis and immunotherapy sensitivity. Tumor-stroma borders harbor a MIF+ fibroblast exclusion niche that blocks immune infiltration and suppresses T cells function, predicting poor prognosis. Tumor-adipose borders, featured an FLT1+ endothelial niche, promote hypoxia, vascular leakage, and tumor dissemination. Targeting this niche inhibits tumor progression. Collectively, these findings establish a spatial resource that might enable border-directed therapeutic strategies in TNBC.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1126/science.aei6252",
+      "pmcid": null,
+      "authors": [
+        "Hang Zhang",
+        "Fan Yang",
+        "Pu Tian",
+        "Han Wang",
+        "Ying Xu",
+        "Xiao-Hui Zhu",
+        "Xue-Pei Li",
+        "Shen Zhao"
+      ],
+      "corresponding_authors": [],
+      "keywords": [],
+      "weekly_match": true,
+      "score": 25.0,
+      "source": "pubmed",
+      "publisher_url": "https://doi.org/10.1126/science.aei6252",
+      "supplement_reason": null
+    },
+    {
+      "pmid": "42933389",
+      "title": "In vivo genome-editing therapy for Duchenne muscular dystrophy: Preclinical studies and first-in-human trial.",
+      "journal": "Cell",
+      "pub_date": "2026-11-25",
+      "abstract": "We report the preclinical and early clinical evaluation of in vivo genome editing for Duchenne muscular dystrophy (DMD), delivered via a single AAV9 vector. In humanized DMD mice, systemic administration achieved targeted genome editing, partial dystrophin restoration, and improved muscle function. In non-human primates, efficient on-target editing was achieved with no dose-limiting toxicity identified under the conditions tested. In an open-label, dose-escalation, first-in-human clinical trial (NCT06594094), post-treatment muscle biopsies provided early molecular evidence of hfCas12Max-mediated genome editing and detectable dystrophin expression in participants with DMD. However, at the higher dose level (1.0 × 1014 vg/kg), one participant experienced a treatment-related fatal serious adverse event, characterized by marked complement activation and systemic cytokine response shortly after dosing. This work provides initial human proof-of-concept for muscle genome editing while crucially highlighting the critical role of immunologic risks and the narrow therapeutic window of systemic adeno-associated virus (AAV)-CRISPR therapies, underscoring the need to develop safer dosing and immunomodulation strategies.",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "doi": "10.1016/j.cell.2026.09.059",
+      "pmcid": null,
+      "authors": [
+        "Guoling Li",
+        "Feng Han",
+        "Cuijin Wang",
+        "Ming Jin",
+        "Jiajia Lin",
+        "Hainan Zhang",
+        "Xiudong Yan",
+        "Xing Wang"
+      ],
+      "corresponding_authors": [],
+      "keywords": [
+        "AAV gene therapy",
+        "DMD",
+        "Duchenne muscular dystrophy",
+        "clinical trial",
+        "complement activation",
+        "genome editing",
+        "immunogenicity",
+        "innate immunity"
+      ],
+      "weekly_match": true,
+      "score": 23.0,
+      "source": "pubmed",
+      "publisher_url": "https://doi.org/10.1016/j.cell.2026.09.059",
+      "supplement_reason": null
+    }
+  ],
+  "weekly_papers": {
+    "Nature": [
+      {
+        "pmid": "43086445",
+        "title": "Heterogeneity co-evolves with architecture to determine colon cancer outcome.",
+        "journal": "Nature",
+        "pub_date": "2026-11-25",
+        "abstract": "Intratumoural heterogeneity, originating from genetic, epigenetic and phenotypic diversity, is pervasive in cancer and a fundamental barrier to curative treatment1,2. How these heterogeneous cell states emerge and co-evolve within tumours remains poorly understood. Here we develop a deep-learning framework that quantifies colorectal cancer tissue architecture and nuclear morphology at subcellular resolution to predict patient outcome. Integrating this with spatial transcriptomics, multiplex immunofluorescence and patient-derived organoids, we identify a co-evolutionary relationship between tumour architecture and cancer cell states. We identify architectural interfaces in colorectal cancer that drive cell state diversification by promoting distinct cancer stem cell programmes. Specifically, tissue fragmentation generates compressive forces that activate YAP, suppressing classical stem cell programmes and inducing fetal/regenerative stem cell states that initially manifest as hybrid states with features of partial epithelial-to-mesenchymal transition (EMT). Subsequent tumour-stroma communication through TGFβ diversifies these into distinct stem cell and EMT states. Reciprocally, β-catenin activity tunes tumour cell responsiveness to architectural cues. Collectively, this work identifies a feedforward loop between cell states and tissue architecture that drives cancer heterogeneity and cell state diversification. Machine-learning-based analyses harness this co-dependency, independently of mutational status or cancer stage, to predict patient outcome.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41586-026-11301-0",
+        "pmcid": null,
+        "authors": [
+          "Fabien Bertillot",
+          "Solène Hervé",
+          "Zuzana Outla",
+          "Tolga Sever",
+          "Nelly Drobjazko",
+          "Mona El Gendi",
+          "Mirjam Binner",
+          "Maria O Hernandez"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 20.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41586-026-11301-0",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43086442",
+        "title": "A gut-brain sensory-motor circuit regulates sugar ingestion in Drosophila.",
+        "journal": "Nature",
+        "pub_date": "2026-11-25",
+        "abstract": "Bidirectional communication between the brain and digestive tract is critical for optimizing nutrient preference and food intake, yet the neural mechanisms that couple gut nutrient sensing with ingestive motor control remain poorly understood. Here we identify a gut-brain sensory-motor circuit that regulates sugar ingestion in flies. We show that the brain neurons that regulate food ingestion, IN1s1, receive excitatory input from enteric sensory neurons that penetrate the foregut epithelium and detect sugars in the gut lumen during ingestion. Functional imaging and connectome analyses reveal that IN1s integrate excitatory input from multiple sugar-sensing neurons, including enteric sensory neurons, and provide inhibitory output to enteric motor neurons that control the muscles at the entry of the crop-a stomach-like organ. During ingestion, IN1 activation suppresses these enteric motor neurons, relaxes the crop duct and promotes rapid transfer of food into the crop, thereby enabling sustained food intake. Together, our findings describe a gut-brain circuit that controls the motor activity of digestive tract muscles during feeding and suggest a circuit mechanism by which nutrient signals from the gut contribute to the dynamic regulation of food intake across metabolic states.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41586-026-11315-8",
+        "pmcid": null,
+        "authors": [
+          "Xinyue Cui",
+          "Matthew R Meiselman",
+          "Staci N Thornton",
+          "Sophia Gustin",
+          "Jennifer Jeter",
+          "Geoffrey W Meissner",
+          "Nilay Yapici"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 13.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41586-026-11315-8",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43086439",
+        "title": "Single-cell variant-to-enhancer-to-gene map for coronary artery disease.",
+        "journal": "Nature",
+        "pub_date": "2026-11-25",
+        "abstract": "Although coronary artery disease (CAD) genome-wide association studies (GWAS) have identified hundreds of loci, most variants lie in non-coding regions, obscuring the causal gene programmes and cell types driving disease1,2. Here we performed single-nucleus multi-omic profiling of gene expression and chromatin accessibility in human coronary arteries from 44 people to construct a genome-wide single-cell variant-to-enhancer-to-gene map. We identified 11,269 chromatin accessibility quantitative trait loci (caQTLs) across principal vascular cell types, including CAD-associated caQTLs in smooth muscle cells (SMCs). Using dynamic single-cell caQTL modelling3, we show that variant effects on chromatin vary across SMC states. For example, rs658956 -mediated suppression of the FGGY-DT enhancer through disruption of an AP-1 motif is amplified as SMCs transition towards a fibromyocyte fate. We next performed genome-wide high-throughput chromosome conformation capture (Hi-C) in 15 human coronary arteries, showing that rs4887091 in the ADAMTS7 CAD locus has allele-dependent effects on CCCTC-binding factor occupancy and loop strength. Integrating Hi-C, Hi-C with chromatin immunoprecipitation and in vitro clustered regularly interspaced short palindromic repeats interference (CRISPRi) nominated AMOTL2 as a distal SMC-specific CAD gene whose loss promotes proliferation and suppresses contractile identity. Finally, arrayed Perturb-seq of GWAS-nominated enhancers converged on extracellular matrix remodelling as a core SMC disease programme. Together, these findings provide a framework for mapping non-coding GWAS variants to cell types, chromatin states and gene programmes in human disease.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41586-026-11275-z",
+        "pmcid": null,
+        "authors": [
+          "Junedh M Amrute",
+          "Paul C Lee",
+          "Ittai Eres",
+          "Tracy Yamawaki",
+          "Chang Jie Mick Lee",
+          "Maharshi Chakraborty",
+          "Andrea Bredemeyer",
+          "Maya U Sheth"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 10.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41586-026-11275-z",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43086438",
+        "title": "Engineering signalling centres to trigger human trunk morphogenesis in vitro.",
+        "journal": "Nature",
+        "pub_date": "2026-11-25",
+        "abstract": "Vertebrate trunk development is orchestrated by endogenous signalling centres that generate gradients of signals such as WNT and BMP to pattern cell fates and drive morphogenesis1-7. Whether these cues alone can reconstitute human trunk-like morphogenesis in vitro remains unknown. Here we present a synthetic embryology platform for high-throughput, spatiotemporal delivery of morphogen signals to epithelial cysts derived from human pluripotent stem cells. Transient WNT and BMP gradients are sufficient to drive the generation of axially elongating trunk-like structures that contain a central neural tube flanked by axial, paraxial, intermediate and lateral mesoderm. The geometry of the transient BMP signal exerts lasting control over mediolateral patterning and bilateral symmetry. Patterning and morphogenesis are sustained by neuromesodermal and lateral plate mesoderm progenitors induced by the initial cues, which act as endogenous signalling centres. Together, these findings define a minimal spatial code sufficient to reconstitute trunk-like morphogenesis in a human stem-cell-based model and establish a scalable platform for studying early human development and congenital disorders.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41586-026-11326-5",
+        "pmcid": null,
+        "authors": [
+          "Tianlei He",
+          "Steven Zwick",
+          "Yusuf Ilker Yaman",
+          "Alon Chappleboim",
+          "Josephine Johnston",
+          "David A Weitz",
+          "Sharad Ramanathan"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 6.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41586-026-11326-5",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43086432",
+        "title": "Context-dependent response of endothelial cells to PIK3CA mutation.",
+        "journal": "Nature",
+        "pub_date": "2026-11-25",
+        "abstract": "Cancer-associated mutations in PIK3CA underlie congenital overgrowth disorders that frequently involve the vasculature1,2. Among the affected tissues, the endothelium commonly exhibits aberrant expansion, leading to vascular malformations3. Notably, these lesions arise predominantly in veins and capillaries, whereas arteries are largely spared, for reasons that remain unclear. Here, using genetic lineage tracing, we show that endothelial expression of PIK3CAH1047R drives profound clonal expansion of capillary and venous endothelial cells, whereas mature arterial endothelial cells are refractory to pathological PI3K activation. Expression of PIK3CAH1047R in arterial precursors disrupts arterial differentiation and promotes the acquisition of venous features, providing a mechanistic explanation for the paucity of arterial lesions after PIK3CA genetic perturbation. Mechanistically, these effects are mediated by two complementary downstream branches of PI3K signalling: increased proliferation, which drives vascular overgrowth, and upregulation of the venous-specifying transcription factor NR2F2 (also known as COUP-TFII), which suppresses arterial differentiation. Together, our findings reveal that pathogenic responses to PIK3CAH1047R are dictated by endothelial differentiation state and fate trajectory, and demonstrate that arterial endothelium is intrinsically resistant to oncogenic PI3K signalling. Arteries are therefore shielded from PIK3CA mutations, explaining the rarity of arterial malformations in PIK3CA-driven disease.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41586-026-11318-5",
+        "pmcid": null,
+        "authors": [
+          "Helena Sabata",
+          "Ariadna Roca-Coll",
+          "Jose A Dengra",
+          "Ane Martinez-Larrinaga",
+          "Jorge Andrade",
+          "Elena Castillo-Agea",
+          "Leonor Gouveia",
+          "Maria Garrido-Cruz"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 6.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41586-026-11318-5",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43086428",
+        "title": "De novo design of high-potency dual-target therapeutic peptides with ORIDTP.",
+        "journal": "Nature",
+        "pub_date": "2026-11-25",
+        "abstract": "Peptides capable of modulating two therapeutic targets offer opportunities for treating complex diseases1,2. However, the development of such peptides at both targets is challenging, limited primarily by low design success rates and weak bioactivity. Here we present ORIDTP, an artificial intelligence platform that integrates single-target knowledge transfer and dual-target reinforcement to enable the rational design of high-potency peptides. ORIDTP successfully designed dual-target co-agonists for the GLP-1R and glucagon receptor (GCGR, also known as GLR), six of which surpassed the strongest natural binders of each receptor in bioactivity. Notably, the lead peptide GA-Dual.R5.S3 induced substantial weight loss and glycaemic improvement in diet-induced obese mice, and exhibited pronounced antidiabetic effects in db/db mice, without inducing nausea or aversion. Furthermore, ORIDTP demonstrated generalizability through successful zero-shot design of dual-target co-inhibitors for structurally and mechanistically distinct immune checkpoints, PD-1 and CTLA-4. Out of 15 designed peptides, 8 blocked both checkpoint interactions and 3 further exhibited in vivo antitumour efficacy in human checkpoint knock-in tumour-bearing mice. The lead peptide IC-Dual.P3 achieved the strongest tumour growth suppression, reducing tumour volume by 94.2% relative to controls. Together, these findings establish ORIDTP as a powerful and generalizable platform for de novo dual-target peptide discovery.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41586-026-11338-1",
+        "pmcid": null,
+        "authors": [
+          "Tianxu Lv",
+          "Bing He",
+          "Lei Guan",
+          "Yao Chen",
+          "Yiru Pu",
+          "Chenchen Qin",
+          "Fang Wang",
+          "Yuran Jia"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 14.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41586-026-11338-1",
+        "supplement_reason": null
+      }
+    ],
+    "Science": [
+      {
+        "pmid": "43097622",
+        "title": "Priming of AGO2 by type I interferons balances inflammation and antiviral immunity.",
+        "journal": "Science (New York, N.Y.)",
+        "pub_date": "2026-11-26",
+        "abstract": "Argonaute-2 (AGO2)-mediated RNA silencing contributes to antiviral defenses in plants and insects and may contribute to mammalian immunity, too. However, it is unknown whether AGO2 is modified upon infection or inflammation in mammals. We identified that the ubiquitin ligase RING-finger protein 126 (RNF126) interacts with and ubiquitinates AGO2 to enhance its small interfering RNA or microRNA loading. Using data from cells in vitro and mouse tissues, we propose that RNF126 is induced by type I interferon (IFN-I) signaling and promotes the ability of AGO2 to silence proinflammatory genes and inhibit viral replication. Lipid nanoparticle delivery of RNF126 mRNA to mice inhibited inflammation and viral replication. These findings identify cross-talk of IFN-based immune signaling and AGO2-mediated RNA silencing and suggest that the RNF126-AGO2 axis helps to balance inflammatory and antiviral immune protection.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1126/science.adx9551",
+        "pmcid": null,
+        "authors": [
+          "Yujie Ren",
+          "Xiao-Xu Zhu",
+          "Yaxin Wang",
+          "An Wang",
+          "Bowen Zhang",
+          "Jing Lou",
+          "Cheng Zhu",
+          "Dawei Jiang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 25.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1126/science.adx9551",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43097621",
+        "title": "Mitochondrial profiling links tumor genotype to metabolic and immune vulnerabilities in liver cancer.",
+        "journal": "Science (New York, N.Y.)",
+        "pub_date": "2026-11-26",
+        "abstract": "Although oncogenic alterations influence tumor metabolism, how they impose distinct metabolic programs within a shared tissue remains poorly defined. We developed mitochondrial profiling platforms comparing metabolites and proteins in primary liver cancer (PLC) models. Analysis of six PLCs revealed that mitochondrial metabolism is dictated by oncogene identity. Kras-driven tumors required creatine metabolism to buffer energy, whereas c-MYC-driven tumors relied on oxidative phosphorylation. Among c-MYC-driven PLCs, Pten-deficient tumors accumulated mitochondrial phosphoethanolamine, a precursor of phosphatidylethanolamine (PE). Inhibition of PE synthesis selectively impaired Pten-deficient tumor growth and extended survival, partly through CD8+ T cell infiltration and sensitization to tumor necrosis factor (TNF)-α-mediated cytotoxicity. Mechanistically, PE depletion increased the level of surface TNF receptors, promoting proinflammatory responses. These findings uncover genotype-specific metabolic liabilities and establish PE synthesis as a mechanism of immune evasion in PLC.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1126/science.aeb7608",
+        "pmcid": null,
+        "authors": [
+          "Gokhan Unlu",
+          "Alon Millet",
+          "Khando Wangdu",
+          "Romain Donné",
+          "Ranya Erdal",
+          "Nicole L DelGaudio",
+          "Beste Uygur",
+          "Vyom Shah"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 48.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1126/science.aeb7608",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43097612",
+        "title": "Binding kinetics enable tumor-selective MAPK and growth suppression by a Type 1 RAF inhibitor.",
+        "journal": "Science (New York, N.Y.)",
+        "pub_date": "2026-11-26",
+        "abstract": "Targeting the RAS/MAPK pathway has long been constrained by dose-limiting toxicity in normal tissues at doses required for durable tumor control. Although Type 1.5 RAF inhibitors improved selectivity in BRAF(V600X)-monomer tumors, a comparable strategy for RAF dimer-driven cancers, including those with RAS mutations, has been lacking. We describe ELV-3111, a potent Type 1 RAF inhibitor that inhibits RAF dimers and exploits binding kinetics for tumor selectivity. ELV-3111 primes RAF in normal tissues, and its rapid dissociation during drug clearance generates drug-free RAF dimers that paradoxically activate MAPK signaling. RAS-mutant tumors are spared, where RAF is already primed. Combined with a MEK inhibitor, ELV-3111 restored normal tissue signaling while deepening tumor pathway inhibition, producing regressions across RAS- and BRAF-mutant experimental models. Thus, inhibitor dissociation kinetics provide a generalizable source of therapeutic index.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1126/science.aed6493",
+        "pmcid": null,
+        "authors": [
+          "Mathieu Desaunay",
+          "Tara L Peters",
+          "Evangelia Matenoglou",
+          "Beau Baars",
+          "Bijaya Gaire",
+          "Ana Orive-Ramos",
+          "Li Ren",
+          "Joseph P Lyssikatos"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 10.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1126/science.aed6493",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43097611",
+        "title": "AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer.",
+        "journal": "Science (New York, N.Y.)",
+        "pub_date": "2026-11-26",
+        "abstract": "The invasive tumor border in triple-negative breast cancer (TNBC) is currently poorly understood. We integrated digital pathology and spatial multi-omics to define border ecosystems in TNBC. AI-based digital pathology identified five border ecosystems, three associated with prognosis. Spatial multi-omics analyses further resolved the spatial niche, molecular mechanisms and clinical relevance of these ecosystems. Immune-infiltrated borders contain a triadic immune niche associated with favorable prognosis and immunotherapy sensitivity. Tumor-stroma borders harbor a MIF+ fibroblast exclusion niche that blocks immune infiltration and suppresses T cells function, predicting poor prognosis. Tumor-adipose borders, featured an FLT1+ endothelial niche, promote hypoxia, vascular leakage, and tumor dissemination. Targeting this niche inhibits tumor progression. Collectively, these findings establish a spatial resource that might enable border-directed therapeutic strategies in TNBC.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1126/science.aei6252",
+        "pmcid": null,
+        "authors": [
+          "Hang Zhang",
+          "Fan Yang",
+          "Pu Tian",
+          "Han Wang",
+          "Ying Xu",
+          "Xiao-Hui Zhu",
+          "Xue-Pei Li",
+          "Shen Zhao"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 25.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1126/science.aei6252",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42848938",
+        "title": "Nutritional interventions' impacts on human milk: Three trials in low-resource settings.",
+        "journal": "Science (New York, N.Y.)",
+        "pub_date": "2026-11-26",
+        "abstract": "Human milk (HM) composition is variable to support changing infant needs and is influenced by maternal diet and health. We harmonized HM data from three randomized trials in Burkina Faso (MISAME-III), Pakistan (Mumta-LW), and Tanzania (ELICIT) within the International Milk Composition (IMiC) Consortium to test how maternal nutrition affects HM composition. Balanced energy-protein (BEP) supplements or nicotinamide given to lactating mothers increased milk B vitamins, whereas macronutrients, oligosaccharides, bioactive proteins, and microbiome composition were physiologically buffered. Metabolomic and proteomic analyses revealed shifts in vitamin-related metabolites, triglyceride profiles, and intracellular protein representation. In a MISAME-III subset, maternal and infant blood showed concordant changes. Postnatal BEP improved infant growth only in the more undernourished cohort. Improved milk micronutrient quality across settings supports extending maternal supplementation into lactation.",
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "doi": "10.1126/science.aee9284",
+        "pmcid": null,
+        "authors": [
+          "Trenton Dailey-Chwalibóg",
+          "Andrew Mertens",
+          "Kelsey Fehr",
+          "Chi-Hung Shu",
+          "April Jauhal",
+          "Melissa B Manus",
+          "Lishi Deng",
+          "Laeticia Celine Toe"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 6.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1126/science.aee9284",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42848910",
+        "title": "Shared patterns of human milk composition link mammary gland function to infant growth.",
+        "journal": "Science (New York, N.Y.)",
+        "pub_date": "2026-11-26",
+        "abstract": "The mammary gland produces nutrient-rich human milk (HM), yet how mammary functional state shapes HM composition and infant outcomes remains poorly understood. We used HM multiomics, including metabolomics, proteomics, micronutrients, macronutrients, and HM oligosaccharides, across 1543 samples from three cohorts, including two randomized trials, as a noninvasive readout of mammary functional state. Trajectory modeling and multiomic integration showed that maternal supplementation improved recovery from early growth faltering and revealed a shared HM compositional axis linking maternal nutrition to infant growth. Machine learning, with Human Protein Atlas-informed proteomics, identified seven HM biomarkers reflecting variation across key mammary domains, indexing milk synthesis, barrier integrity, and immune-repair activity. Elevated valerylcarnitine and low pantothenic acid emerged as metabolic signals linking mammary functional state to infant growth.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1126/science.aee7240",
+        "pmcid": null,
+        "authors": [
+          "April Jauhal",
+          "Bianca Cordazzo-Vargas",
+          "Daniel Sunko",
+          "Pratima Niroula",
+          "Lishi Deng",
+          "Laeticia Celine Toe",
+          "Ameer Muhammad",
+          "Aneela Pasha"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 9.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1126/science.aee7240",
+        "supplement_reason": null
+      }
+    ],
+    "Cell": [
+      {
+        "pmid": "43057230",
+        "title": "Genome writing reveals SVA retrotransposon consequences in X-linked dystonia-parkinsonism.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "Human retrotransposon insertions are often associated with diseases. Regarding neurodegenerative X-linked dystonia-parkinsonism (XDP), a human-specific SINE-VNTR-Alu (SVA) subfamily F retrotransposon was inserted in intron 32 of the TAF1 gene. Here, we genomically rewrote a portion of the mouse Taf1 allele with the corresponding 78-kb XDP patient-derived TAF1 allele. In mouse embryonic stem cells (mESCs), the presence of the intronic SVA-rather than the hybrid gene structure-reduces hyTAF1 (hybrid TAF1 mRNA) levels. This leads to transcriptional downregulation of genes with TATA boxes enriched in their promoters and triggers apoptosis. Chromatin and transcriptome profiling revealed that intronic SVAs are actively transcribed, forming barriers that likely impede transcription elongation. In mice, neuronal-lineage TAF1 humanization resulted in lethality in male progeny within 2 months. XDP male mice developed severe atrophy centered on the striatum-the same brain region affected in XDP patients. Lastly, CRISPRa-mediated activation of hyTAF1 restored mESC viability, suggesting that boosting TAF1 transcription could be a therapeutic approach.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.07.057",
+        "pmcid": "PMC13787558",
+        "authors": [
+          "Weimin Zhang",
+          "Yu Zhao",
+          "Priya Prakash",
+          "Heather Appleby",
+          "Kelly Barriball",
+          "Simona Capponi",
+          "Qingwen Jiang",
+          "Aleksandra M Wudzinska"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "RNA polymerase pausing",
+          "RNA splicing",
+          "SVA retrotransposon",
+          "X-linked dystonia-parkinsonism",
+          "XDP retrotransposon",
+          "founder effect disorder",
+          "genome writing",
+          "striatal atrophy",
+          "transcription"
+        ],
+        "weekly_match": true,
+        "score": 21.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.07.057",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43057229",
+        "title": "Myelin pathology is a key feature of X-linked dystonia-parkinsonism.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "X-linked dystonia-parkinsonism (XDP) is an adult-onset movement disorder predominantly affecting males of Filipino descent. It is caused by the insertion of a SINE-variable number of tandem repeat (VNTR)-Alu subfamily F (SVA_F) retrotransposon in the TATA-box binding protein-associated factor 1 (TAF1) gene. A barrier to XDP research has been the lack of animal models. Here, we introduce a conditional humanized XDP mouse model harboring a hybrid mouse-human Taf1/TAF1 gene (hyTAF1) containing the pathogenic SVA_F. We activated hyTAF1 in Nestin+ cells and found the resulting XDP male mice recapitulate features of human XDP, including severe motor impairment and striatal atrophy. Transcriptomic, histological, and electron microscopy analyses revealed a reduction in oligodendrocyte-lineage cells and myelin disruption. Consistent with this, postmortem brain tissue from XDP patients revealed similar myelin pathology, including loss of myelin in the medial prefrontal cortex. These results identify oligodendrocyte dysfunction and myelin loss as major contributors to XDP, providing new mechanistic insight into this disorder.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.10.046",
+        "pmcid": null,
+        "authors": [
+          "Priya Prakash",
+          "Kerry C Limberg",
+          "Weimin Zhang",
+          "Yu Zhao",
+          "Klaudia F Laborc",
+          "Anna O'Keeffe",
+          "Heather Appleby",
+          "Bryanna C Vilnaigre"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "SVA",
+          "dystonia",
+          "glia",
+          "motor disease",
+          "myelin",
+          "neurodegeneration",
+          "oligodendrocytes",
+          "parkinsonism",
+          "retrotransposon",
+          "striatum"
+        ],
+        "weekly_match": true,
+        "score": 12.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.10.046",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43014307",
+        "title": "The blood-brain barrier imports diverse neuroprotective proteins through pathways impaired early in Alzheimer's disease models.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "The blood-brain barrier (BBB) has been defined primarily by what it excludes, yet the scale and function of physiological blood-to-brain protein transport remain largely unknown. Using bioorthogonal proteomics, we find that the healthy BBB samples 191 plasma proteins and permits 92 into the brain parenchyma. Enriched for carrier and metabolic functions, these proteins home to distinct brain cell types, such as apolipoprotein A1 (APOA1) to astrocytes and alpha-1 antitrypsin (SERPINA1) to microglia. This cell-type tropism relies on a BBB-parenchyma receptor hand-off: APOA1 crosses the BBB via SR-B1 and engages astrocytic ATP-binding cassette transporter A1 (ABCA1), a key Alzheimer's risk gene, driving cholesterol efflux that supports synapse integrity. Unlike LPS-induced nonspecific leakage, early-stage 5xFAD mice show selective BBB transport remodeling, with reduced APOA1 and increased SERPINA1 uptake. Hepatic APOA1 overexpression restores APOA1 in the 5xFAD brain, rescuing astrocytic, synaptic, and behavioral deficits. These findings recast the BBB as a selective interface that recruits neuroprotective circulatory proteins for brain health.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.10.039",
+        "pmcid": null,
+        "authors": [
+          "Haoyue Zhou",
+          "Jason C Maynard",
+          "Alexander J Pennacchio",
+          "Amanda Apolonio",
+          "Xi Liu",
+          "Lei Yao",
+          "Mina Negahban",
+          "Zimo Zhang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "Alzheimer’s disease",
+          "astrocytes",
+          "bioorthogonal chemistry",
+          "blood-brain barrier",
+          "brain-body crosstalk",
+          "cholesterol efflux",
+          "plasma proteins",
+          "proteomics",
+          "receptor-mediated transcytosis"
+        ],
+        "weekly_match": true,
+        "score": 26.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.10.039",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42971203",
+        "title": "TECR palmitoylation triggers a necrotic cell death program driving acute liver injury.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "Acute liver injury caused by drug toxicity or immune activation remains a major clinical challenge with limited mechanistic understanding and few effective therapies. Here, we identify a previously unrecognized form of regulated cell death driven by palmitoylation of the endoplasmic reticulum (ER)-resident enzyme trans-2,3-enoyl-coenzyme A (CoA) reductase (TECR). We show that multi-site palmitoylation of TECR, redundantly catalyzed by the palmitoyl acyltransferases ZDHHC5 and ZDHHC2 and dynamically reversed by the depalmitoylase ABHD10, activates PERK-dependent ER stress signaling to trigger cell death. This cell death pathway is a TECR-dependent, palmitoylation-induced, ER stress-mediated necrotic cell death program (TPNCD). TPNCD contributes to liver injury in mouse models of acetaminophen- and concanavalin A-induced hepatotoxicity and is attenuated by hepatocyte-specific TECR ablation or by pharmacological inhibition of palmitoylation or ER stress signaling. Together, these findings establish TPNCD as a distinct, necrotic cell death pathway underlying acute liver injury and highlight new therapeutic entry points for hepatoprotection.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.10.011",
+        "pmcid": null,
+        "authors": [
+          "Xiaoyan Ru",
+          "Xinran Li",
+          "Zhili Wu",
+          "Xinhua Ren",
+          "Yu Zong",
+          "Yazhong Cui",
+          "Yuhua Li",
+          "Zhangcheng Ding"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "ABHD10",
+          "PERK",
+          "TECR",
+          "TPNCD",
+          "ZDHHC2",
+          "ZDHHC5",
+          "liver injury",
+          "palmitoyl acyltransferase",
+          "palmitoylation"
+        ],
+        "weekly_match": true,
+        "score": 11.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.10.011",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42933389",
+        "title": "In vivo genome-editing therapy for Duchenne muscular dystrophy: Preclinical studies and first-in-human trial.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "We report the preclinical and early clinical evaluation of in vivo genome editing for Duchenne muscular dystrophy (DMD), delivered via a single AAV9 vector. In humanized DMD mice, systemic administration achieved targeted genome editing, partial dystrophin restoration, and improved muscle function. In non-human primates, efficient on-target editing was achieved with no dose-limiting toxicity identified under the conditions tested. In an open-label, dose-escalation, first-in-human clinical trial (NCT06594094), post-treatment muscle biopsies provided early molecular evidence of hfCas12Max-mediated genome editing and detectable dystrophin expression in participants with DMD. However, at the higher dose level (1.0 × 1014 vg/kg), one participant experienced a treatment-related fatal serious adverse event, characterized by marked complement activation and systemic cytokine response shortly after dosing. This work provides initial human proof-of-concept for muscle genome editing while crucially highlighting the critical role of immunologic risks and the narrow therapeutic window of systemic adeno-associated virus (AAV)-CRISPR therapies, underscoring the need to develop safer dosing and immunomodulation strategies.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.09.059",
+        "pmcid": null,
+        "authors": [
+          "Guoling Li",
+          "Feng Han",
+          "Cuijin Wang",
+          "Ming Jin",
+          "Jiajia Lin",
+          "Hainan Zhang",
+          "Xiudong Yan",
+          "Xing Wang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "AAV gene therapy",
+          "DMD",
+          "Duchenne muscular dystrophy",
+          "clinical trial",
+          "complement activation",
+          "genome editing",
+          "immunogenicity",
+          "innate immunity"
+        ],
+        "weekly_match": true,
+        "score": 23.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.09.059",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42906537",
+        "title": "Contrasting demographic impacts of Roman colonization and early medieval migrations in the Iberian Peninsula.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "It has been unclear how Roman and later Germanic political control shaped the demography of Iberia and how it differed from other parts of Europe. We report genetic data from 243 ancient individuals dating to 100-800 CE, analyzed alongside 58 previously published individuals. In Roman times, we document an influx of people with ancestry from the Eastern Mediterranean and an influx of North Africans, especially in the center and south. Beginning in the 5th century, Germanic and Alan (Sarmatian) groups assumed political control. Although we identify individuals with Central-Northern European-associated ancestry, including siblings buried ∼725 km apart, the Hispano-Roman population remained continuous in Iberia. These demographic patterns contrast sharply with those in Britain, where major demographic change followed Rome's collapse, and with those in the central Mediterranean, where both periods were associated with profound transformations. Together, these findings highlight regional variation in admixture and continuity across post-Roman Europe.",
+        "publication_types": [
+          "Journal Article",
+          "Historical Article"
+        ],
+        "doi": "10.1016/j.cell.2026.09.052",
+        "pmcid": null,
+        "authors": [
+          "Pablo Carrión",
+          "Iñigo Olalde",
+          "Michael McCormick",
+          "Kyle Harper",
+          "Maite I Garcia-Collado",
+          "Vanessa Villalba-Mouco",
+          "Juan Manuel Jiménez-Arenas",
+          "Neus Coromina"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "Iberian Peninsula",
+          "Mediterranean Sea",
+          "Roman Empire",
+          "admixture",
+          "ancient DNA",
+          "ancient migration",
+          "human genetics",
+          "human mobility",
+          "migration period",
+          "population genomics"
+        ],
+        "weekly_match": true,
+        "score": 0.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.09.052",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42790421",
+        "title": "In-cell discovery and characterization of a non-canonical bacterial protein translocation-folding complex.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "Cryo-electron tomography has emerged as a powerful technology for in-cell structural biology and, in combination with breakthroughs in protein structure prediction, offers a unique opportunity for illuminating functions of previously uncharacterized macromolecular complexes. Here, we used the genome-reduced bacterium Mycoplasma pneumoniae as a minimal cell model and determined in-cell maps of an unknown complex located at the cell surface. By combining proteomics, structure prediction, integrative modeling, and bioinformatics, we identified the complex to include the conserved Sec-translocon and an extracellular dome-like structure largely formed by three uncharacterized proteins (Mdps). The Mdps show structural homology to the periplasmic ATP-independent foldase PrsA, with Mdp444 retaining key catalytic residues and activity. Our study provides the first sub-nanometer-resolution maps of the complete bacterial Sec-translocation machinery, depicting its association in SecA-mediated co-translational translocation and its coordination with an extracellular protein-folding system.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.08.055",
+        "pmcid": null,
+        "authors": [
+          "Rasmus K Jensen",
+          "Liang Xue",
+          "Federico Marotta",
+          "Joseph C Somody",
+          "Joel Selkrig",
+          "Swantje Lenz",
+          "Juri Rappsilber",
+          "Mikhail M Savitski"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "Mycoplasma pneumoniae",
+          "Sec-translocon",
+          "co-translational translocation",
+          "crosslinking mass spectrometry",
+          "cryo-electron tomography",
+          "de novo protein identification",
+          "protein folding, cell surface",
+          "proteomics",
+          "subtomogram analysis"
+        ],
+        "weekly_match": true,
+        "score": 0.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.055",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42790420",
+        "title": "Single-cell visual proteomics of a minimal bacterium reveals structural coordination of gene expression machineries.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "Translation is a central process in gene expression. Its regulation is complex, depends on factors that include cell state and the subcellular environment, and is subject to modulation via crosstalk to processes such as transcription or translocation. Here, we used cryo-electron tomography of native and antibiotic-perturbed Mycoplasma pneumoniae cells to resolve 140 maps that recapitulate bacterial translation during the initiation, elongation, and recycling phases. We visualized multiple transcription-translation complexes, allowing us to propose a threading-based translation reinitiation mechanism and to provide structural evidence for a long-hypothesized supercomplex that coordinates transcription, translation, and membrane attachment. We resolved abundant membrane-associated large ribosomal subunits and suggest that dissociation from membranes depends on the conditional initiation of new translation, consistent with a potentially conserved mechanism in mammalian cells. This work visualizes the multilayered control of bacterial translation and demonstrates the power of in-cell structural biology to investigate regulatory circuits in gene expression.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.08.054",
+        "pmcid": null,
+        "authors": [
+          "Joseph M Dobbs",
+          "Rasmus K Jensen",
+          "Julia Mahamid"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "Mycoplasma pneumoniae",
+          "RNA polymerase",
+          "SecDF",
+          "cryo-electron tomography",
+          "expressome",
+          "ribosome",
+          "subtomogram analysis",
+          "transcription-translation coupling",
+          "transertion"
+        ],
+        "weekly_match": true,
+        "score": 0.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.054",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42785300",
+        "title": "A pericyte-to-myofibroblast transition links APOE4 to cerebrovascular degeneration.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "Cerebrovascular disease is a major but poorly understood feature of Alzheimer's disease (AD). The strongest genetic AD risk factor, apolipoprotein E4 (APOE4), is associated with cerebrovascular degeneration, including vascular amyloid deposition and fibrosis. To uncover how APOE4 promotes cerebrovascular pathology, we assembled a single-cell transcriptomic atlas of human brain vasculature. In APOE4 carriers, pericyte abundance was significantly reduced and accompanied by the emergence of a myofibroblast-like cell population co-expressing contraction and extracellular matrix genes. Immunostaining confirmed non-vascular myofibroblasts in APOE4 human and mouse brains. We show that APOE4 pericytes transition into myofibroblasts that secrete fibronectin, which promotes vascular amyloid accumulation. Computational and experimental analyses identified elevated transforming growth factor β (TGF-β) signaling as the driver of this pericyte-to-myofibroblast transition. Inhibition of TGF-β restored pericyte coverage and reduced vascular fibrosis and amyloid to APOE3 levels, revealing a targetable mechanism linking APOE4 to cerebrovascular pathology in AD.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.08.058",
+        "pmcid": "PMC13698807",
+        "authors": [
+          "Braxton R Schuldt",
+          "Dominic Haworth-Staines",
+          "Andrea Perez-Arevalo",
+          "Diede W M Broekaart",
+          "Ashley Harlock",
+          "Leon Wang",
+          "Anna Bright",
+          "Georgia Gallagher"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "APOE4",
+          "Alzheimer’s disease",
+          "TGF-β",
+          "cerebral amyloid angiopathy",
+          "cerebrovascular degeneration",
+          "fibronectin",
+          "fibrosis",
+          "iPSC modeling",
+          "myofibroblast",
+          "pericyte"
+        ],
+        "weekly_match": true,
+        "score": 17.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.058",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42785299",
+        "title": "Shifts in embryonic oxygen levels cue heterochrony in limb initiation.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "Heterochrony, or the alteration of developmental timing, is an important mechanism of evolutionary change. Avian species display synchronized growth of the forelimbs and hindlimbs, while mammalian species show delayed hindlimb development. We find that mammalian limb heterochrony is evident from the start of limb bud formation and is associated with heterochronic expression of T-box transcription factors. This heterochronic shift is not due to changes in cis-regulatory sequences controlling T-box gene expression but, unexpectedly, is dependent upon the differential oxygen levels to which avian and mammalian embryos are exposed prior to limb initiation. This is mediated, at least partially, by cRel, a transcription factor in the nuclear factor κB (NF-κB) family, and by the oxygen-sensing transcription factor hypoxia-inducible factor alpha (Hif1a). Together, these results provide a mechanistic understanding of an important example of developmental heterochrony and exemplify how the maternal environment can regulate timing during embryonic development.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.08.051",
+        "pmcid": "PMC13636768",
+        "authors": [
+          "Meng Zhu",
+          "ChangHee Lee",
+          "Rinaldo Catta-Preta",
+          "Clifford J Tabin"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "Hif1a",
+          "Tbx4",
+          "cRel",
+          "heterochrony",
+          "hypoxia",
+          "limb development"
+        ],
+        "weekly_match": true,
+        "score": 3.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.051",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42777708",
+        "title": "CD4 T cells convert transient responses to KRAS inhibition to durable remissions in pancreatic cancer.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is refractory to most therapies, including immunotherapies, for which reinvigoration of CD8 T cells through immune checkpoint blockade is insufficient to induce long-term, durable remissions. Direct KRAS inhibitors (KRASi) have shown clinical promise, although acquired resistance is common. We modeled KRASi response and relapse in mice and demonstrated that, unlike chemotherapy or combinations with checkpoint blockade, an interleukin (IL)-21 cytokine mimic (21h10) induced long-term, durable remissions. Its efficacy depends on T helper 1 (Th1)-polarized CD4 T cells, but not on CD8 T cells or tumor cell expression of major histocompatibility complex class I (MHC class I). Specifically, CD4 T cells primed by type 2 conventional dendritic cells (cDC2s) produce interferon γ (IFN-γ), which promotes macrophage-mediated phagocytosis of tumor cells. Ex vivo treatment of human PDAC specimens with 21h10 induces IFN-γ production by infiltrating T cells. Thus, IL-21-elicited CD4 T cells exert antitumor activity in mice and potentially in humans, converting transient responses to KRAS inhibition into durable remissions.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.08.045",
+        "pmcid": "PMC13695992",
+        "authors": [
+          "Li Qiang",
+          "Megan T Hoffman",
+          "Jung-Ho Chun",
+          "Brendan Parent",
+          "Felix Hambitzer",
+          "Frank Peprah",
+          "Courtney T S Kureshi",
+          "Birkley S Lim"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "CD4 T cells",
+          "IL-21",
+          "KRAS",
+          "MRTX1133",
+          "Th1 cells",
+          "cDC2",
+          "cytokines",
+          "daraxonrasib",
+          "designed proteins",
+          "immunotherapy",
+          "pancreatic cancer"
+        ],
+        "weekly_match": true,
+        "score": 34.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.045",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42759513",
+        "title": "Chloroplasts balance energy production and stress resilience via a cold-induced signaling pathway.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "Chloroplasts are plant-specific organelles for photosynthesis and play crucial roles in stress response. However, how chloroplasts respond to cold stress remains unclear. Here, we identify an rapidly accelerated fifibrosarcoma (RAF)-like bi-kinase module, RAF3/6, as key mediators in chloroplast cold-stress responses. RAF3/6 separately localize to the cytoplasm and plasma membrane under growth conditions. Upon cold stress, RAF3/6 translocate into chloroplasts mediated by the chaperone HSP70-1, where they phosphorylate the PSII components D1 and LHCB1, promoting their redistribution across thylakoid membranes and subsequent degradation, thereby suppressing photosynthetic activity. Concurrently, RAF3/6 phosphorylate the chloroplast-to-nucleus shuttling protein WHY1, promoting its nuclear accumulation and cold-defense gene activation. Notably, the natural variation of RAF6 contains a latitude-correlated SNP that affects its chloroplast import, suggesting an evolutionary cold adaptation. Together, these findings reveal a cold-induced outside-in signaling pathway that links cytoplasmic cold perception to chloroplast remodeling and nuclear defense, establishing a conceptual framework that balances energy production with stress resilience.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.08.041",
+        "pmcid": null,
+        "authors": [
+          "Sujuan Duan",
+          "Yajun Zeng",
+          "Shuang Lin",
+          "Meihui Shi",
+          "Xiyan Chen",
+          "Pengxiang Zhang",
+          "Liu Hong",
+          "Jiayi Pan"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "RAF-like kinase",
+          "balance of growth and stress adaptation",
+          "chloroplast photosynthesis",
+          "chloroplast signaling pathway",
+          "cold",
+          "cold defense"
+        ],
+        "weekly_match": true,
+        "score": 0.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.041",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42753734",
+        "title": "Phosphate backbone epitranscriptomics: Discovery of natural RNA phosphorothioates and their writer machinery.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "Over 150 modifications expand the RNA alphabet, yet all known natural modifications occur on nucleobases or ribose sugars, with none identified on the phosphate backbone. In contrast, phosphorothioates (PSs), in which a non-bridging phosphate oxygen is replaced with sulfur, are central to RNA therapeutics but have never been reliably detected in natural RNAs. Here, we develop sequencing- and mass spectrometry-based approaches to quantitatively map RNA PSs at single-nucleotide resolution. Across diverse archaeal species, we identify stereospecific PS modifications at rRNA and tRNA hotspots, which are dynamically regulated by sulfur availability and temperature. We uncover a diverse enzyme family that selectively modifies tRNA/rRNA substrates and whose evolutionary presence/absence matches the distribution of PSs. Enzyme loss causes inviability or temperature sensitivity, and functional analyses reveal that tRNA PSs enhance tRNA stability. These findings establish the first natural RNA phosphate-backbone modification and its enzymatic machinery, providing a foundation for mechanistic and functional exploration.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.08.034",
+        "pmcid": "PMC13674908",
+        "authors": [
+          "Alexander Maman",
+          "Yuko Nobe",
+          "Kristin A Fluke",
+          "Katrin Weidenbach",
+          "Alexandra N Harte",
+          "Brett W Burkhart",
+          "Jakub Nowak",
+          "Priyadarshini Mukherjee"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "RNA modifications",
+          "archaeal genomics",
+          "epitranscriptome",
+          "phosphorothioates",
+          "rRNA modifications",
+          "ribosome",
+          "tRNA modifications",
+          "tRNA stability"
+        ],
+        "weekly_match": true,
+        "score": 3.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.034",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42743927",
+        "title": "Single-cell-resolved genome atlas of prokaryoplankton inhabiting the ocean's interior.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "The ocean's aphotic interior harbors three-quarters of planktonic bacteria and archaea (prokaryoplankton), whose composition, ecology, and biotechnological potential remain poorly constrained. To address this knowledge gap, we created Global Oceans Reference Genomes (GORG)-Dark, a dataset of 9,698 genomes from individual prokaryoplankton cells sampled unselectively across a broad range of depths, geographic locations, and environmental conditions below the ocean's photic surface. Biogeographic analyses revealed prokaryoplankton vertical stratification extending to abyssal depths, the presence of particle-attached lineages of Pelagibacterales, and the previously overlooked abundance of Patescibacteria and Nanoarchaeota in the Baltic and Black Seas. We identified coding potential for chemolithoautotrophy, pharmacologically relevant secondary metabolisms, and a distinct type of proteorhodopsins in prokaryoplankton lineages prevalent throughout the aphotic ocean. This study offers a quantitative, global assessment of the composition and coding potential of microorganisms inhabiting the vast ocean's interior and contributes an extensive, single-cell-resolved dataset to microbial oceanography's cyberinfrastructure.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.08.036",
+        "pmcid": null,
+        "authors": [
+          "Tianyi Chang",
+          "Maria G Pachiadaki",
+          "Gregory S Gavelis",
+          "Nicole J Poulton",
+          "Brian Thompson",
+          "Corianna Mascena",
+          "Keir Macartney",
+          "Julia M Brown"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "biogeochemistry",
+          "biogeography",
+          "bioprospecting",
+          "biosynthetic gene cluster",
+          "chemolithoautotrophy",
+          "darobactin",
+          "ocean microbiome",
+          "prokaryoplankton diversity",
+          "proteorhodopsin",
+          "single-cell genomics"
+        ],
+        "weekly_match": true,
+        "score": 6.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.036",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42743925",
+        "title": "Programmed ribosomal frameshifting triggers translational stress to promote viral replication.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "Programmed ribosomal frameshifting (PRF) is a conserved viral strategy for expressing polyproteins from compact genomes. Although PRF is traditionally viewed as a structural mechanism, here we show that it functions as a regulatory signal that rewires host translation in favor of viral replication. A minimal SARS-CoV-2 PRF element is sufficient to activate the GCN2 arm of the integrated stress response (ISR) independently of the canonical ISR sensor ZAKα. This activation serves as a temporal switch during early infection to shut off host translation and is required for viral propagation in cells and human airway organoids. Proteomic and genetic screens identify DRG1 and IGF2BP3 as key mediators of PRF-induced GCN2 activation. We further show that this PRF-GCN2 axis is conserved in human immunodeficiency virus (HIV)-1 and West Nile virus, highlighting its broad relevance across RNA viruses. These findings reveal a sophisticated mechanism of viral translational control, highlighting PRF as a stress-inducing module that enhances viral replication.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.08.031",
+        "pmcid": null,
+        "authors": [
+          "Audrey Xavier",
+          "Melinda Kolling",
+          "Ashley M Bourke",
+          "Thorsten Mosler",
+          "Cristian Prieto-Garcia",
+          "Emil Karaulanov",
+          "Michaela Reissland",
+          "Michel Tassetto"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "RNA virus",
+          "cellular stress",
+          "host-pathogen interactions",
+          "integrated stress response",
+          "programmed ribosomal frameshifting",
+          "ribosome collision",
+          "translation",
+          "virology"
+        ],
+        "weekly_match": true,
+        "score": 6.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.031",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42727574",
+        "title": "Mitochondrial ATP promotes T cell differentiation through chromatin accessibility.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "Immune elimination of chronic infection or cancer requires cytotoxic CD8+ T cells that adopt and maintain an effector phenotype. Cytotoxic T cell function is a bioenergetically demanding process. Here, we report the ability of D-α-hydroxybutyrate (DAHB) to act as a signaling molecule that increases mitochondrial ATP production and drives the conversion of proliferating T cells into cytotoxic effector cells. DAHB signaling switches ATP production from glycolysis to oxidative phosphorylation supported by fatty acid oxidation. This conversion elevates the level of a phosphagen, phosphocreatine (PCr). Both the PCr bioenergetic reserve and oxidative phosphorylation were required for T cell effector differentiation. DAHB-induced CD8 effector gene transcription was coupled to bioenergetics by BAF-complex-dependent remodeling of chromatin at effector loci. DAHB-enhanced CD8+ T cell antitumor activity both in vitro and in vivo. Together, these findings link cellular bioenergetics to the regulation of chromatin accessibility and gene expression required to support effector function.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.08.023",
+        "pmcid": "PMC13678827",
+        "authors": [
+          "Charles Ng",
+          "Tak Shun Fung",
+          "Dayi Li",
+          "Korbinian N Kropp",
+          "Luis F Somarribas Patterson",
+          "Alexandria Markovitz",
+          "Daniel N Weinberg",
+          "Olivia Jones"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "BAF",
+          "CD8 T cell effector function",
+          "D-alpha-hydroxybutyrate",
+          "OXPHOS",
+          "chromatin remodeling",
+          "creatine",
+          "phosphocreatine",
+          "tumor immunology"
+        ],
+        "weekly_match": true,
+        "score": 32.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.023",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42679821",
+        "title": "Oxygen-responsive bacterial glycosphingolipid links symbiont fitness and immune development in neonatal host.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "Symbiotic gut bacteria must re-establish themselves in every host generation, yet the molecular strategies enabling this inheritance remain poorly understood. Here, we show that Bacteroides fragilis uses a membrane glycolipid, alpha-galactosylceramide (BfaGC), to colonize the neonatal gut. Genome-wide fitness profiling revealed that BfaGC biosynthesis is selectively required during early life, when transient oxygenation creates a physiological bottleneck for strict anaerobes. Mechanistically, BfaGC reduces membrane proton permeability, sustaining the proton-motive force that supports aerobic respiration. This oxygen-responsive adaptation simultaneously generates a host-facing immunomodulatory signal that calibrates neonatal natural killer T (NKT) cell development, linking bacterial fitness to immune maturation through a single metabolite. The same mechanism also enables niche expansion by enterotoxigenic strains, revealing context-dependent consequences. Notably, this strategy is distinct among gut Bacteroidales: other prominent members synthesize a different sphingolipid subclass supporting broader fitness, implying divergent evolutionary strategies. Our findings provide time-resolved insight into how bacterial metabolites shape host-microbiota symbiosis across development.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.08.011",
+        "pmcid": "PMC13573233",
+        "authors": [
+          "Kyoo Heo",
+          "Da-Jung Jung",
+          "Ji-Sun Yoo",
+          "Byoungsook Goh",
+          "Dennis L Kasper",
+          "Sungwhan F Oh"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "Bacteroides fragilis",
+          "alpha-galactosylceramide",
+          "host-microbe coadaptation",
+          "neonatal colonization",
+          "vertical transmission"
+        ],
+        "weekly_match": true,
+        "score": 23.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.011",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43078101",
+        "title": "A shared interbacterial membrane underlies mycobacterial cording.",
+        "journal": "Cell",
+        "pub_date": "2026-11-24",
+        "abstract": "Virulent mycobacteria grow into mechanically resilient serpentine cords, yet how individual cells coordinate growth, division, and adhesion to form cords remains unknown. Here, combining live-cell fluorescence microscopy with cryo-electron tomography, we show that snapping division generates a shared interbacterial membrane (IBM) between daughter cells, in which each bacterium contributes one leaflet continuous with the inner leaflet of the mycomembrane. During cord formation, the IBM extends laterally as the daughter cells align along a common axis, restricting the outer mycomembrane leaflet largely to the exterior. The increased IBM interleaflet spacing is consistent with the retention of trehalose mycolates in both leaflets. In Mycobacterium tuberculosis, an interleaflet density is associated with the secretion of phthiocerol dimycocerosate and ESX-1 substrates. Our results reveal a multi-bacterial membrane architecture that provides the structural basis for cording and for collective behaviors, including mechanical stability, molecular exchange, phage resistance, and the sequestration of surface-associated virulence factors within the cord interior.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.11.002",
+        "pmcid": null,
+        "authors": [
+          "Marlen Petersen",
+          "Richa Mishra",
+          "Miriam S Weber",
+          "Anna Rafalik",
+          "Bibek Acharya",
+          "Turner P Brown",
+          "Vera Lechner",
+          "Clément Bousquet"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "Mycobacterium abscessus",
+          "Mycobacterium tuberculosis",
+          "antibiotic tolerance",
+          "bacterial multicellularity",
+          "cryo-focused ion beam milling",
+          "molecular dynamics simulation",
+          "mycobacterial cording",
+          "mycobacteriophage Lysin B",
+          "orthogonal labeling"
+        ],
+        "weekly_match": true,
+        "score": 0.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.11.002",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43078100",
+        "title": "Cardiomyocyte-derived circulating extracellular vesicles enable a non-invasive liquid biopsy of human myocardium.",
+        "journal": "Cell",
+        "pub_date": "2026-11-23",
+        "abstract": "Non-invasive interrogation of difficult-to-sample tissues remains a central challenge in human health. Here, we identify and characterize cardiomyocyte-derived extracellular vesicles (EVs; \"cardiovesicles\") as a liquid interface to the myocardium. Integrating induced pluripotent stem cell-derived cardiomyocytes, genetic models, and multi-omics, we identify two cardiomyocyte-enriched surface markers (POPDC2 and CHRNE), enabling antibody-based cardiovesicle immunocapture from human plasma. Cardiovesicles are enriched for cardiomyocyte transcripts, exhibiting disease-specific transcriptional signatures in heart failure and myocardial infarction. Paired human myocardial tissue-plasma analyses demonstrate cardiac enrichment (versus bulk EVs) and concordance with myocardial single-nucleus transcriptional profiles. In patients undergoing cardiopulmonary bypass, cardiovesicles capture rapid, dynamic transcriptional changes that parallel cardiomyocyte (not fibroblast, endothelial, and myeloid) responses to ischemic stress. Functional genomics implicates cardiovesicle transcripts in cardiomyocyte cell-specific cardiovascular disease liability in large human populations. Cardiovesicles may capture dynamic cardiomyocyte states in humans that reflect genetic disease liability, supporting an EV-based approach to non-invasive liquid biopsy of the myocardium.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.10.050",
+        "pmcid": null,
+        "authors": [
+          "Priyanka Gokulnath",
+          "Michail Spanos",
+          "Elizabeth Hutchins",
+          "Bessie Meechoovet",
+          "Quanhu Sheng",
+          "Phillip Lin",
+          "Michael J Betti",
+          "Kaushik V Amancherla"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "GWAS",
+          "RNA sequencing",
+          "aortic stenosis",
+          "cardiopulmonary bypass",
+          "heart failure",
+          "heart tissue",
+          "liquid biopsy",
+          "myocardial infarction",
+          "single-nucleus RNA sequencing",
+          "tissue-specific extracellular vesicles"
+        ],
+        "weekly_match": true,
+        "score": 13.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.10.050",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43072372",
+        "title": "Fate patterns self-organize through the coupling of structures across cell and supracellular levels of organization.",
+        "journal": "Cell",
+        "pub_date": "2026-11-23",
+        "abstract": "How patterns of cell state emerge across a tissue field is a fundamental question brought into renewed focus by spatial omics tools that map molecular states onto tissue organization. Here, we investigate how a field of limb progenitor mesenchyme transforms into distinct, adjacent cartilage and soft tissue compartments. We find that mesenchymal tissue fields self-organize their own differentiation through co-constitutive relationships between cell and supracellular structures, which produce cell-extracellular matrix (ECM) or cell-cell-based supracellular cues that canalize cartilage or soft tissue cell fate change, respectively. At the tissue level, bifurcation in intrinsically generated supracellular structures guides the specification of tissue compartment size. We find that Wnt secreted from neighboring epithelial tissue influences mesenchymal cell fate and patterning by functioning as a modulator of cell-supracellular structural coupling. Taken together, our results provide insight into how mesenchymal self-organization interfaces with epithelial signaling to robustly enable a tissue compartmentalization process that initiates the skeleton.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.11.003",
+        "pmcid": null,
+        "authors": [
+          "Clint S Ko",
+          "Ruonan Chen",
+          "Nina T Magid",
+          "Katharine Courtemanche",
+          "Pearson W Miller",
+          "Alan R Rodrigues",
+          "Amy E Shyer"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "Wnt signaling",
+          "cell fate specification",
+          "ex vivo reconstitution",
+          "mechanotransduction",
+          "morphogenesis",
+          "multiscale modeling",
+          "organicism",
+          "symmetry breaking",
+          "tissue architecture"
+        ],
+        "weekly_match": true,
+        "score": 0.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.11.003",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43072371",
+        "title": "Autoantibody origins in lupus and upon recurrence post CAR-T therapy.",
+        "journal": "Cell",
+        "pub_date": "2026-11-23",
+        "abstract": "Anti-CD19 chimeric antigen receptor (CAR)-T therapy induces profound remissions in lupus by depleting B cells, challenging the view that disease is sustained by long-lived plasma cells. Using molecular antibody tagging in mouse models of monogenic childhood-onset lupus, we show that autoantibody-producing plasma cells are short-lived and require continuous replenishment from T-bet-dependent precursors derived from long-lived B cell cohorts. The spleen is a major plasma cell reservoir, with perivascular enrichment observed in patients with lupus. Both anti-CD19 and anti-B-cell maturation antigen (BCMA) CAR-T therapies eliminate anti-DNA antibodies. Recurrent autoantibodies after anti-CD19 CAR-T therapy derive exclusively from newly generated B cells, whereas those following anti-BCMA CAR-T therapy also arise from treatment-resistant clones. Thus, ongoing B cell-to-plasma cell differentiation, rather than plasma cell longevity, can sustain pathogenic antibody responses in lupus and provides a mechanistic framework for optimizing CAR-T therapies.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.10.045",
+        "pmcid": null,
+        "authors": [
+          "Amalie Grenov",
+          "Jongwon Yoon",
+          "Vasileios A Samelis",
+          "Daniel M Snell",
+          "Anna Mikolajczak",
+          "Hao Wang",
+          "Erdem Gürel",
+          "Ana Rodriguez-Ronchel"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "B cells",
+          "BCMA",
+          "CAR-T cells",
+          "CAR-T therapy",
+          "CD19",
+          "SLE",
+          "antibodies",
+          "autoantibodies",
+          "autoimmunity",
+          "lupus",
+          "plasma cells",
+          "plasmablasts",
+          "relapse",
+          "tolerance"
+        ],
+        "weekly_match": true,
+        "score": 19.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.10.045",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43072370",
+        "title": "Neural correlates of facial recognition in a social wasp.",
+        "journal": "Cell",
+        "pub_date": "2026-11-23",
+        "abstract": "In humans and other primates, faces are special visual objects that are encoded by circuits selective to faces. If specialized circuits are the most efficient way to encode and discriminate among similar-looking objects of high relevance, then we expect that analogous circuits should evolve in other taxa with specialized visual individual recognition abilities. Thus, we surveyed the neural responses to visual objects across the brain of a wasp that has independently evolved specialized facial recognition, Polistes fuscatus. We found a localized population of neurons analogous to face cells, which we term \"wasp cells,\" that selectively fire to front-facing wasp images. Some of these wasp cells encode information about facial patterns, which possibly underlie the unique visual recognition abilities of these wasps. These findings demonstrate high-level feature-selective tuning in an invertebrate and suggest that specialized circuits are an adaptive feature for nervous systems requiring complex visual recognition.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.10.052",
+        "pmcid": "PMC13795034",
+        "authors": [
+          "Christopher M Jernigan",
+          "Lorenz C C Mammen",
+          "Winrich A Freiwald",
+          "Michael J Sheehan"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "Polistes fuscatus",
+          "electrophysiology",
+          "face cell",
+          "identity recognition",
+          "insect vision",
+          "neurophysiology",
+          "paper wasp",
+          "wasp cell"
+        ],
+        "weekly_match": true,
+        "score": 9.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.10.052",
+        "supplement_reason": null
+      }
+    ],
+    "Cell metabolism": [
+      {
+        "pmid": "43085358",
+        "title": "Imidazole-4-acetic acid targets the histamine H3 receptor on AgRP neurons to suppress appetite and induce weight loss.",
+        "journal": "Cell metabolism",
+        "pub_date": "2026-11-25",
+        "abstract": "Appetite suppression is an effective strategy for combating obesity and its associated metabolic disorders. While hypothalamic neurons play a central role in sensing and integrating appetite-regulating signals, the underlying mechanisms remain incompletely understood. Here, we identify imidazole-4-acetic acid (4-IAA) as a potent anorexigenic regulator that targets histamine receptor H3 (HRH3) on agouti-related peptide (AgRP) neurons to suppress appetite. Circulating 4-IAA levels correlate positively with body weight in both mice and humans. Strikingly, chronic administration of 4-IAA prevents diet-induced obesity and induces a 21.9% weight loss in obese mice within 4 weeks. Cryoelectron microscopy analysis reveals that 4-IAA directly binds HRH3, triggering Gαo-mediated inhibitory signaling in AgRP neurons. Conversely, blocking or knockdown of HRH3 in AgRP neurons eliminates the appetite-suppressive effect of 4-IAA. Our findings unveil a metabolite-controlled signaling pathway in appetite regulation and shed light on the development of an anti-obesity strategy by targeting the 4-IAA-HRH3 axis.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cmet.2026.11.002",
+        "pmcid": null,
+        "authors": [
+          "Xu Wang",
+          "Shen-Ying Liu",
+          "Hui Lin",
+          "Xin Wen",
+          "Hao Nie",
+          "Jifei Han",
+          "Kuang-Zheng Li",
+          "Jin Huang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "AgRP neuron",
+          "HRH3",
+          "appetite control",
+          "imidazole-4-acetic acid",
+          "obesity",
+          "weight loss"
+        ],
+        "weekly_match": true,
+        "score": 15.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cmet.2026.11.002",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43078097",
+        "title": "Uridine monophosphate boosts B cell immunity and inhibits tumor glycolysis to enhance chemosensitivity.",
+        "journal": "Cell metabolism",
+        "pub_date": "2026-11-24",
+        "abstract": "Chemotherapy is undermined by drug resistance and inadequate antitumor immunity, yet the metabolic mechanism that coordinates these two processes remains unclear. Here, we show that chemotherapy-induced depletion of uridine monophosphate (UMP) promotes chemoresistance by suppressing B cell immunity and enhancing tumor glycolysis. Mechanistically, UMP is imported into B cells via solute carrier family 28 member 2, activating adenosine kinase-dependent tyrosine-protein kinase SYK phosphorylation to promote plasma cell differentiation and enhance CD8+ T cell cytotoxicity. In tumor cells, UMP allosterically inhibits the histone acetyltransferase KAT5, thereby reducing histone H4 acetylation and glycolytic gene transcription. However, chemotherapy activates mitogen-activated protein kinase 8 to phosphorylate uridine-cytidine kinase 1 at serine 11, disrupting UMP synthesis and relieving KAT5 inhibition. Pharmacological UMP supplementation restores chemosensitivity in murine models. Clinically, circulating UMP correlates with better therapeutic responses and prolonged survival. These findings highlight UMP as a metabolic modulator and a potential biomarker for evaluating chemotherapy response.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cmet.2026.10.019",
+        "pmcid": null,
+        "authors": [
+          "Yuqin Di",
+          "Ziyang Wang",
+          "Ye Liu",
+          "Xiaoqian Jing",
+          "Guohui Li",
+          "Hongwen Zhu",
+          "Huiying Chu",
+          "Tiezhu Shi"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "B cell immunity",
+          "UMP",
+          "chemoimmunotherapy",
+          "epigenetics",
+          "metabolic immunomodulator"
+        ],
+        "weekly_match": true,
+        "score": 26.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cmet.2026.10.019",
+        "supplement_reason": null
+      }
+    ],
+    "Nature Metabolism": [
+      {
+        "pmid": "43104061",
+        "title": "Age-dependent progenitor switching shapes adult brown adipose tissue heterogeneity.",
+        "journal": "Nature metabolism",
+        "pub_date": "2026-11-27",
+        "abstract": "Brown adipose tissue (BAT) burns chemical energy to generate heat and supports whole-body metabolism. BAT is continuously renewed from adipose progenitor cells (APCs), yet which progenitors sustain the tissue during adulthood, and how this changes with age, remain unclear. Here we show that Pdgfra+ APCs, which build BAT early in life, contribute little to its renewal in adult mice. Using single-cell analysis and lineage tracing, we identify a previously unrecognized population of Myl1-expressing APCs that emerges with age and becomes the major source of new brown fat cells in adult and middle-aged mice. These Myl1+ APC-derived adipocytes adopt a distinct metabolic state, favouring oxidative phosphorylation over glycolysis, which contributes to the metabolic heterogeneity of adult BAT. Ablating Myl1+ APC-derived adipocytes, or blocking their differentiation, reduces BAT mass and impairs glucose control. Our findings reveal an age-dependent 'progenitor switch' that drives the renewal and functional heterogeneity of adult brown fat.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s42255-026-01669-8",
+        "pmcid": null,
+        "authors": [
+          "Chenxin Gu",
+          "Zengdi Zhang",
+          "Shaolei Xiong",
+          "Jiawen Ma",
+          "Zuoxiao Shi",
+          "Zan Huang",
+          "Sunhye Shin",
+          "Xuechun Chang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 8.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s42255-026-01669-8",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43086360",
+        "title": "Metabolic memory in adipose tissue.",
+        "journal": "Nature metabolism",
+        "pub_date": "2026-11-25",
+        "abstract": "Long-term studies of diabetes complications established the concept of metabolic memory and inspired a broader search for forms of biological memory across metabolically active tissues. Here, we propose that adipose tissue serves as a tissue-level hub of metabolic memory, retaining molecular and cellular imprints of past physiological states that shape future responses. We discuss evidence that cold exposure and thermogenic remodelling prime adipose tissue for enhanced adaptation to subsequent challenges, and examine the emerging concept of obesity memory, including whether adipose tissue preserves a record of prior obesity after weight loss and whether this memory can be erased over time. Finally, we consider the clinical implications of this framework for childhood obesity and the growing population of patients cycling on and off incretin-based therapies, highlighting key opportunities for mechanistic and translational discovery.",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.1038/s42255-026-01665-y",
+        "pmcid": null,
+        "authors": [
+          "Olga T Gupta",
+          "Rana K Gupta"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 12.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s42255-026-01665-y",
+        "supplement_reason": null
+      }
+    ],
+    "immunity": [
+      {
+        "pmid": "43085348",
+        "title": "ZMYND8 acts as an epigenetic rheostat restraining TGF-β-induced Foxp3 transcription and peripheral Treg cell differentiation.",
+        "journal": "Immunity",
+        "pub_date": "2026-11-25",
+        "abstract": "Transforming growth factor β (TGF-β) drives Foxp3 induction and peripheral regulatory T (pTreg) cell differentiation, yet how pTreg cell commitment is restricted under suboptimal TGF-β remains unclear. Through sequential genome-wide in vitro and sub-library in vivo CRISPR-Cas9 screens, we identified Zmynd8 as a key negative regulator of pTreg cell differentiation. Zmynd8 deficiency enhanced induced Treg cell differentiation in vitro, particularly at low TGF-β concentrations. In vivo, loss of ZMYND8 skewed T cell fate toward pTreg cells at the expense of Th17 and Th1 populations. Mechanistically, ZMYND8 forms co-repressor complexes with NuRD, LSD1, and KDM5 demethylases. TGF-β-SMAD2/3 signaling recruits these complexes to the Foxp3 super-enhancer to restrain enhancer activity and Foxp3 expression, establishing an epigenetic threshold for pTreg cell commitment. This intrinsic counter-regulatory arm within TGF-β signaling is conserved in human CD4+ T cells. Zmynd8-deficient induced Treg cells showed improved lineage stability and superior control of graft-versus-host disease, suggesting therapeutic potential for ZMYND8 modulation.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.immuni.2026.11.002",
+        "pmcid": null,
+        "authors": [
+          "Zhen Zhao",
+          "Wenxuan Gong",
+          "Yuxuan Liu",
+          "Zixuan Fan",
+          "Yuxuan Gao",
+          "Lin Li",
+          "She Chen",
+          "Dali Han"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "CRISPR screen",
+          "Foxp3 expression",
+          "T cell fate control",
+          "TGF-β signaling",
+          "ZMYND8",
+          "epigenetic regulation",
+          "iTreg therapy",
+          "peripheral tolerance",
+          "regulatory T cells",
+          "super-enhancer"
+        ],
+        "weekly_match": true,
+        "score": 6.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.immuni.2026.11.002",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43085347",
+        "title": "Intestinal macrophages and dendritic cells have coordinated roles in commensal-specific Th17 cell differentiation.",
+        "journal": "Immunity",
+        "pub_date": "2026-11-25",
+        "abstract": "Commensal microbes shape intestinal CD4+ T cell responses and mucosal immunity. Using segmented filamentous bacteria (SFB) as a model symbiont in mice, we investigated how various myeloid populations contribute to the development and maintenance of commensal-specific CD4+ T cells. Macrophage depletion before or after SFB colonization revealed that macrophages were required for the initial acquisition of SFB-derived antigens from the gut lumen but dispensable for T cell priming. DC depletion and DC-specific deletion of MHC class II showed that DCs were essential for antigen presentation and for initiating SFB-specific T cell responses. Specifically, a migratory CD103-CD11blo cDC2 population carried SFB antigens to the lymph node and drove T cell proliferation. Following priming, intestinal macrophages supported Th17 cell expansion and terminal differentiation in the intestinal lamina propria through MHC class II-dependent interactions. Together, these findings reveal a division of labor in which macrophages and DCs orchestrate distinct aspects of commensal-specific T cell differentiation that supports intestinal homeostasis.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.immuni.2026.11.001",
+        "pmcid": null,
+        "authors": [
+          "Junjie Ma",
+          "Madeline Edwards",
+          "Yoshinaga Kawano",
+          "Jie Yin",
+          "Leandro P Araujo",
+          "Xiaodi Wu",
+          "Kenneth M Murphy",
+          "Florent Ginhoux"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "CD103− dendritic cells",
+          "Th17 cells",
+          "antigen-presenting cells",
+          "commensal antigens",
+          "commensal-specific T cells",
+          "intestinal dendritic cells",
+          "intestinal macrophages",
+          "microbiota",
+          "mucosal immunity",
+          "segmented filamentous bacteria"
+        ],
+        "weekly_match": true,
+        "score": 8.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.immuni.2026.11.001",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43078094",
+        "title": "Systemic inflammation reprograms dendritic cells at a critical decision point for CD8+ T cell exhaustion.",
+        "journal": "Immunity",
+        "pub_date": "2026-11-24",
+        "abstract": "CD8+ T cell differentiation is shaped by iterative interactions with dendritic cells (DCs). We examined how changes in DC function influence T cell fate in a model of persistent viral infection that allowed comparison with resolving acute infection. Infection induced the emergence of functionally refractory conventional type 1 DCs (cDC1), characterized by impaired responsiveness to subsequent inflammatory stimulation, from day 5 onward. cDC1 depletion during this phase prevented CD8+ T cell exhaustion despite persistent antigen exposure, resulting in sustained effector function and fatal immunopathology. Refractory cDC1 were induced by transient systemic inflammation and elicited a distinct CD8+ T cell activation program compared with tolerogenic cDC1. Mechanistically, type I interferon signaling acted on bone marrow pre-DCs to promote a wave of refractory cDC1, in which increased expression of the phosphatase DUSP1 limited intracellular signal propagation and activation. Thus, systemic inflammation programs developing DCs that subsequently instruct CD8+ T cell exhaustion, revealing a feedback mechanism that limits immunopathology during persistent infection, with relevance in humans.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.immuni.2026.10.018",
+        "pmcid": null,
+        "authors": [
+          "Anfei Huang",
+          "Milas Ugur",
+          "Annerose Wirsching",
+          "Xiaoli Yang",
+          "Tianhan Li",
+          "Liaoxun Lu",
+          "Augusto Velozo Gonçalves",
+          "Deeksha Seetharama"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "T cell exhaustion",
+          "adaptive immunity",
+          "cellular differentiation",
+          "chronic infection",
+          "dendritic cell",
+          "emergency myelopoiesis",
+          "innate immunity"
+        ],
+        "weekly_match": true,
+        "score": 20.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.immuni.2026.10.018",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43072369",
+        "title": "Longitudinal mapping reveals stromal-immune mechanisms underlying reversal of bone marrow fibrosis in myelofibrosis.",
+        "journal": "Immunity",
+        "pub_date": "2026-11-23",
+        "abstract": "Myelofibrosis (MF) is characterized by progressive bone marrow (BM) fibrosis that can regress following allogeneic hematopoietic stem cell transplantation (allo-HSCT). To investigate how the human BM microenvironment is remodeled in this unique setting of fibrosis reversal, we generated a longitudinal single-cell atlas of 29 BM biopsies before and after allo-HSCT. Adipogenic CXCL12-abundant reticular (Adipo-CAR) cells were the predominant fibrosis-associated stromal population, with inflammatory reprogramming involving SPP1+ macrophages. Allo-HSCT reversed TGF-β-associated Adipo-CAR-megakaryocyte crosstalk before histological fibrosis regression. Fibrotic cellular neighborhoods were dismantled early, preceding extracellular matrix remodeling, alongside restoration of hematopoietic and immune homeostasis. Across JAK2- and CALR-mutant disease, shared interactions between malignant hematopoietic progenitors, SPP1+ macrophages and Adipo-CARs converged on identifying CD93 as a mediator of mutant-stromal crosstalk. Expression of phosphodiesterase-5A (PDE5A) marked fibrotic stromal activation, and genetic or pharmacological targeting of PDE5A attenuated fibrosis in experimental models. Together, these findings define mechanisms of human fibrosis reversal and reveal actionable targets for non-transplant antifibrotic therapies.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.immuni.2026.10.017",
+        "pmcid": null,
+        "authors": [
+          "Adam Benabid",
+          "Martin Grasshoff",
+          "Juliette E Pearce",
+          "Vanessa Klöker",
+          "Niclas Flosdorf",
+          "Lukas Rösch",
+          "Katharina C Reimer",
+          "Katrin Götz"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "allogeneic hematopoietic stem cell transplantation",
+          "drug target",
+          "fibrosis",
+          "fibrosis reversal",
+          "immune-stromal interactions",
+          "myeloid malignancy",
+          "myeloproliferative neoplasms",
+          "single-cell RNA sequencing",
+          "single-cell genotyping",
+          "spatial proteomics"
+        ],
+        "weekly_match": true,
+        "score": 23.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.immuni.2026.10.017",
+        "supplement_reason": null
+      }
+    ],
+    "Nature Immunology": [
+      {
+        "pmid": "43073401",
+        "title": "Expression of GPX4 and redox balance are critical for intestinal intraepithelial lymphocytes homeostasis.",
+        "journal": "Nature immunology",
+        "pub_date": "2026-12-01",
+        "abstract": "Intestinal intraepithelial lymphocytes (IELs) provide frontline mucosal defense while functioning within a hypoxic epithelial niche characterized by sustained oxidative stress. Their distinctive mitochondrial and metabolic features may predispose them to oxidative damage; however, how IELs maintain viability under these conditions remains unclear. Here we showed that IELs engaged robust antioxidant transcriptional programs and identified glutathione peroxidase 4 (GPX4) as a cell-intrinsic factor selectively required for IEL maintenance. Conditional deletion of Gpx4 in CD8+ T cells or TCRαβ+ T cells caused profound loss of IELs, without affecting peripheral T cell compartments. Gpx4-deficient IELs accumulated reactive oxygen species, underwent lipid peroxidation and succumbed to ferroptotic cell death, a phenotype rescued by vitamin E supplementation. Functionally, loss of Gpx4 increased susceptibility to enteric infection in mice, while reduced GPX4 expression was associated with pathology of inflammatory bowel disease in humans, establishing GPX4-dependent control of ferroptosis as a central mechanism sustaining IEL survival and intestinal barrier immunity.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41590-026-02707-z",
+        "pmcid": null,
+        "authors": [
+          "Santosh K Panda",
+          "Patrick F Rodrigues",
+          "Jose L Fachi",
+          "Yizhou A Liu",
+          "Shitong Wu",
+          "Raki Sudan",
+          "Hao-Wei Chang",
+          "Wandy L Beatty"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 26.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41590-026-02707-z",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43073400",
+        "title": "Chimeric antigen receptor-engineered ILC2s for targeted immune regulation.",
+        "journal": "Nature immunology",
+        "pub_date": "2026-12-01",
+        "abstract": "Chimeric antigen receptor (CAR) engineering has transformed cellular immunotherapies, yet whether CAR signaling can direct innate lymphoid cell functions for therapeutic applications has not been established. IL-10-producing ILC2s (ILC210) suppress pathogenic T cell responses in preclinical transplant models, making them attractive candidates for engineered regulatory cell therapies. Here we show that CD28 and CD3z are endogenous signaling modules with distinct expression kinetics in ILC2 activation. We engineered human ILC210 with CARs incorporating these domains and demonstrate that CAR activation via CD3z, CD28 or both induces robust proliferation and cytokine production, with each domain inducing distinct transcriptional programs, and combined CD3z and CD28 signaling uniquely inducing cytotoxic programs. In a xenogeneic graft-versus-host disease model, CAR-ILC210 more effectively inhibited human T cell engraftment and activity, displayed enhanced persistence and trafficked to sites of T cell-mediated injury. These findings establish CAR-ILC2s as programmable cellular therapies, with CAR signaling architecture shaping distinct ILC2 effector programs.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41590-026-02705-1",
+        "pmcid": "PMC13792928",
+        "authors": [
+          "Siavash Mashhouri",
+          "Sinthuja Jegatheeswaran",
+          "Sarah J Colpitts",
+          "Jessica A Mathews",
+          "Kyle T Reid",
+          "Megan K Levings",
+          "Sarah Q Crome"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 29.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41590-026-02705-1",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43073398",
+        "title": "Diverse lung challenges elicit a conserved monocyte-to-macrophage differentiation blueprint.",
+        "journal": "Nature immunology",
+        "pub_date": "2026-12-01",
+        "abstract": "Alveolar macrophages (AMs) form a first line of defense to lung insults. These insults often lead to replacement of fetal-derived tissue-resident AMs (fAMs) by monocyte-derived AMs (mono-AMs) with different functionality, which impacts lung immunity during future lung challenges. However, whether these alterations are conserved or insult specific is not well understood. Here we show that respiratory syncytial virus (RSV) infection remodels the AM compartment long term. We perform comparative analyses of fAMs and mono-AMs after RSV infection, influenza A virus infection or clodronate liposome administration and identify a crucial tissue integration checkpoint of CD11b+ mono-AMs that involves acquisition of proliferative capacity and requires EGR2-mediated transcriptional rewiring. Mono-AMs elicited by RSV, influenza A virus or clodronate liposomes have a hardwired ontogeny-dependent stereotypical profile of transcription, proliferation, metabolism and enhanced immunoreactivity despite a substantially different inflammatory environment during differentiation; accordingly, mono-AMs elicited by sterile or infectious insult protect from subsequent Streptococcus pneumoniae infection. By contrast, fAMs display context-dependent transcriptional alterations. Our findings highlight that long-term changes in the AM compartment show origin-dependent phenotypic divergence and that mono-AM integration follows a hardwired trajectory fine-tuned by environmental factors.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41590-026-02718-w",
+        "pmcid": "PMC13792966",
+        "authors": [
+          "Chrysante S Iliakis",
+          "Wouter T'Jonck",
+          "Isobel C Mouat",
+          "Jack McCowan",
+          "Zoe Burden",
+          "Lizi M Hegarty",
+          "Sam Bankole",
+          "Jiawei Liang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 22.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41590-026-02718-w",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43073397",
+        "title": "Gut-bacteria-specific CD4+ T cells contribute to HIV persistence during ART.",
+        "journal": "Nature immunology",
+        "pub_date": "2026-12-01",
+        "abstract": "Antigen specificities of most HIV reservoir cells remain poorly defined. We examined whether CD4+ T cells specific for gut bacterial antigens contribute to HIV replication and persistence. Gut-bacteria-specific CD4+ T cells were markedly reduced in viremic people living with HIV (PWH) and remained incompletely restored despite antiretroviral therapy (ART), with those expressing markers of HIV permissiveness being preferentially depleted. Circulating gut-bacteria-specific CD4+ T cells from PWH on ART displayed lower TCR β diversity and persistent functional disruption, characterized by attenuation of canonical effector programs and a higher proportion of cells with cytotoxic features. By contrast, rectum-localized bacteria-specific CD4+ T cells from the same individuals exhibited a tolerogenic profile, highlighting the compartment-specific function of these cells. Near-full-length proviral sequencing revealed clonal expansions of HIV genomes within circulating gut-bacteria-specific CD4+ T cells from ART-treated participants, with evidence of cross-reactivity across multiple bacterial species. Genetically intact proviruses were enriched in Salmonella Typhimurium-specific CD4+ T cells. These findings suggest that gut-bacteria-specific CD4+ T cells are preferentially targeted during untreated HIV infection and incompletely restored by ART, harboring genetically intact HIV genomes and constituting an antigen-driven reservoir in which chronic stimulation by gut microbial antigens promotes clonal proliferation and long-term HIV persistence during ART.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41590-026-02706-0",
+        "pmcid": "PMC13792946",
+        "authors": [
+          "Armando Espinosa Ortiz",
+          "Thibaut Dagand",
+          "Stéphane Isnard",
+          "Audrée Lemieux",
+          "Amélie Pagliuzza",
+          "Rémi Fromentin",
+          "Jonathan Dias",
+          "Jared Stern"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 19.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41590-026-02706-0",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43073393",
+        "title": "A TNF-producing neutrophil subset drives age-dependent hepatotoxicity in mice.",
+        "journal": "Nature immunology",
+        "pub_date": "2026-12-01",
+        "abstract": "The mechanisms by which aging contributes to the detrimental effect of cancer therapy are unclear. Here we show that while a synthetic double-stranded RNA (poly-inosinic:cytidylic acid (polyIC)) suppresses liver tumors in young mice, it induces lethal liver damage in aged mice. Single-cell and functional analyses show a CD14+ neutrophil subset that has robust TNF induction by polyIC in the aged liver. Impaired expression of nuclear receptors (including NR3C1) and elevated NF-κB and AP-1 signaling drive a skewing toward Tnf+ over Saa1+ neutrophils in the aged liver. TNF neutralization rescued polyIC-induced mortality, while enhancing its anti-tumor effect in aged mice. Expression of TNF+SAA1- neutrophil signature genes is associated with reduced survival in patients with liver cancer aged >60 years. This study identifies a detrimental mechanism in the aged liver, which is undetectable under basal conditions. We also provide a strategy to improve therapeutic outcomes in older patients by mitigating treatment-associated toxicity.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41590-026-02715-z",
+        "pmcid": "PMC13792943",
+        "authors": [
+          "Jin Lee",
+          "Yiming Gao",
+          "Yufei Zhang",
+          "Dan Yang",
+          "Aaron Havas",
+          "Peter Adams",
+          "Gerald S Shadel",
+          "Susan M Kaech"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 21.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41590-026-02715-z",
+        "supplement_reason": null
+      }
+    ],
+    "Science Immunology": [
+      {
+        "pmid": "43102910",
+        "title": "An epithelium-intrinsic zinc sensor maintains gut homeostasis by regulating Paneth and tuft cell differentiation.",
+        "journal": "Science immunology",
+        "pub_date": "2026-11-27",
+        "abstract": "Zinc (Zn) is an essential micronutrient required for cell proliferation, differentiation, and apoptosis, yet how epithelial Zn sensing governs the constantly renewing intestinal barrier remains unclear. We disrupted Zn homeostasis by deleting metal response element-binding transcription factor-1 (MTF1), a Zn-sensitive master regulator of intracellular metal homeostasis, specifically in intestinal epithelial cells (MTF1ΔIEC). This allowed us to probe how impaired Zn sensing affects epithelial function. MTF1ΔIEC mice showed altered metal homeostasis, heightened sensitivity to dietary Zn, and exaggerated inflammatory profile. Loss of MTF1 depleted Paneth and tuft cell lineages, weakening epithelial defenses against commensal and pathogenic microbes. Using cell type-specific and inducible MTF1 deletion with lineage tracing, we show that MTF1-dependent Zn homeostasis was required for differentiation rather than lineage persistence. Organoids derived from MTF1ΔIEC mice confirmed that loss of MTF1 increases proliferation while reducing tuft and Paneth cells in a Zn-dependent manner, underscoring the role of Zn in maintaining intestinal immune homeostasis.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1126/sciimmunol.adv8839",
+        "pmcid": null,
+        "authors": [
+          "Rebecca Yunker",
+          "Geongoo Han",
+          "Jorhenis Vasquez",
+          "Kellie Baldaro",
+          "Li Zhang",
+          "Sanghyun Lee",
+          "Shipra Vaishnava"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 18.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1126/sciimmunol.adv8839",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43102909",
+        "title": "ACOD1 counteracts inflammatory programming in intestinal monocyte-derived cells during inflammatory bowel disease.",
+        "journal": "Science immunology",
+        "pub_date": "2026-11-27",
+        "abstract": "Monocytes not only replenish intestinal macrophages in health but also accumulate in diseases such as inflammatory bowel disease (IBD). The heterogeneity of intestinal monocyte-derived cells and the molecular pathways governing their behavior across these contexts remain unclear. Here, we identify a discrete monocyte-derived population expanded in human IBD that is marked by CD319, CD274, and CCRL2 expression, is enriched for IBD susceptibility genes, and exhibits hyperinflammatory behavior. We demonstrate concurrent induction of regulatory features within this population, including selective expression of aconitate decarboxylase 1 (ACOD1), which restrained inflammatory behavior. We identify that this regulatory program was induced locally in the inflamed intestine through cell-intrinsic IFN-γ receptor signaling. Loss of Acod1 in mice led to heightened proinflammatory responses within monocytic cells and increased susceptibility to colitis. Thus, IFN-γ instructs elicited monocyte-derived cells to mount simultaneous proinflammatory and regulatory programs, with ACOD1 acting as an intrinsic brake to prevent excessive responses.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1126/sciimmunol.aec6061",
+        "pmcid": null,
+        "authors": [
+          "Gareth-Rhys Jones",
+          "Broc Drury",
+          "Tobi Alegbe",
+          "Bradley T Harris",
+          "Monika Krzak",
+          "Elizabeth Thompson",
+          "Lizi M Hegarty",
+          "Sam Benson"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 16.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1126/sciimmunol.aec6061",
+        "supplement_reason": null
+      }
+    ],
+    "Bioinformatics": [
+      {
+        "pmid": "43081947",
+        "title": "Pathway-Transformer: Integrating Transcript Variants and Biological Pathways for Cancer Phenotype Prediction.",
+        "journal": "Bioinformatics (Oxford, England)",
+        "pub_date": "2026-11-24",
+        "abstract": "MOTIVATION: Understanding the biological functions and regulatory mechanisms that shape cancer outcomes is critical for explaining cancer progression and guiding targeted therapies. Integrative analysis of multi-omics data has become widely used to provide a more complete molecular view of cancer. However, many phenotype changes driven by protein abnormalities arise from upstream regulatory processes, and existing methods often ignore transcript variants generated by post-transcriptional events such as alternative splicing and alternative polyadenylation. To address this limitation, we propose Pathway-Transformer, a computational framework that integrates transcript variants and gene expression derived from the same RNA-seq data to predict cancer phenotypes using biological pathways as prior knowledge. Pathway-Transformer encodes the structural properties of pathway networks and uses a transformer encoder to learn pathway-specific representations of transcriptional regulation, which are then aggregated across pathways for phenotype prediction.\nRESULTS: We evaluate Pathway-Transformer on TCGA breast cancer patient samples using multiple cancer-related KEGG pathways. Results from both individual pathways and integrated pathway sets consistently show that transcript variants derived from alternative splicing and alternative polyadenylation provide more informative molecular signatures and lead to improved clinical outcome prediction compared with gene expression profiles alone. Applying the same experimental setup to the METABRIC breast cancer cohort yields comparable performance for cancer status prediction, indicating that the framework is not specific to a single cohort. In addition, analysis of the highest performing pathways and of attention scores computed from the learned parameters identified biologically relevant hormone receptor and signaling programs, supporting the interpretability of the proposed framework.\nAVAILABILITY AND IMPLEMENTATION: Source code is available at: https://github.com/compbiolabucf/PathwayTransformer.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1093/bioinformatics/btag864",
+        "pmcid": null,
+        "authors": [
+          "Sudipto Baul",
+          "Jiao Sun",
+          "Naima Ahmed Fahmi",
+          "Wei Zhang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "gene expression",
+          "interpretation",
+          "pathway",
+          "pathway-encoded attention",
+          "transcript variants",
+          "transformer"
+        ],
+        "weekly_match": true,
+        "score": 20.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1093/bioinformatics/btag864",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43081929",
+        "title": "UniPanSurv: zero- and few-shot pan-cancer survival analysis with multi-omics data.",
+        "journal": "Bioinformatics (Oxford, England)",
+        "pub_date": "2026-11-24",
+        "abstract": "MOTIVATION: Incomplete molecular assays and small labelled cancer cohorts limit survival prediction and transfer.\nRESULTS: We present UniPanSurv, a model that shares a backbone across cancers and scores directed relations among retained, observed molecules. It pools these relations into separate summaries while leaving molecular tokens unchanged. A discrete-time head predicts survival curves. The model uses an Unknown context for zero-shot prediction and lightweight updates for few-shot adaptation. The common-input cancer-macro C-index was 0.752. In matched 10- and 20-shot comparisons with MMOSurv, C-index differences were 0.019 (95% CI, 0.0091 to 0.0296) and 0.018 (95% CI, 0.0088 to 0.0278), respectively. Patient-level bootstrap intervals are conditional on the fitted models. The confidence interval for the C-index difference from the closest common-input comparator includes zero. Database support does not establish causal molecular interactions.\nAVAILABILITY AND IMPLEMENTATION: https://github.com/zhangYueNefu2023/UniPanSurv; revision archive: https://doi.org/10.5281/zenodo.23879097.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1093/bioinformatics/btag855",
+        "pmcid": null,
+        "authors": [
+          "Shumei Zhang",
+          "Yue Zhang",
+          "Weiwei Du",
+          "Wen Yang",
+          "Guohua Wang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 14.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1093/bioinformatics/btag855",
+        "supplement_reason": null
+      }
+    ],
+    "Nature Protocols": []
+  },
+  "selected_papers": {
+    "Nature": [
+      {
+        "pmid": "43086445",
+        "title": "Heterogeneity co-evolves with architecture to determine colon cancer outcome.",
+        "journal": "Nature",
+        "pub_date": "2026-11-25",
+        "abstract": "Intratumoural heterogeneity, originating from genetic, epigenetic and phenotypic diversity, is pervasive in cancer and a fundamental barrier to curative treatment1,2. How these heterogeneous cell states emerge and co-evolve within tumours remains poorly understood. Here we develop a deep-learning framework that quantifies colorectal cancer tissue architecture and nuclear morphology at subcellular resolution to predict patient outcome. Integrating this with spatial transcriptomics, multiplex immunofluorescence and patient-derived organoids, we identify a co-evolutionary relationship between tumour architecture and cancer cell states. We identify architectural interfaces in colorectal cancer that drive cell state diversification by promoting distinct cancer stem cell programmes. Specifically, tissue fragmentation generates compressive forces that activate YAP, suppressing classical stem cell programmes and inducing fetal/regenerative stem cell states that initially manifest as hybrid states with features of partial epithelial-to-mesenchymal transition (EMT). Subsequent tumour-stroma communication through TGFβ diversifies these into distinct stem cell and EMT states. Reciprocally, β-catenin activity tunes tumour cell responsiveness to architectural cues. Collectively, this work identifies a feedforward loop between cell states and tissue architecture that drives cancer heterogeneity and cell state diversification. Machine-learning-based analyses harness this co-dependency, independently of mutational status or cancer stage, to predict patient outcome.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41586-026-11301-0",
+        "pmcid": null,
+        "authors": [
+          "Fabien Bertillot",
+          "Solène Hervé",
+          "Zuzana Outla",
+          "Tolga Sever",
+          "Nelly Drobjazko",
+          "Mona El Gendi",
+          "Mirjam Binner",
+          "Maria O Hernandez"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 20.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41586-026-11301-0",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43086428",
+        "title": "De novo design of high-potency dual-target therapeutic peptides with ORIDTP.",
+        "journal": "Nature",
+        "pub_date": "2026-11-25",
+        "abstract": "Peptides capable of modulating two therapeutic targets offer opportunities for treating complex diseases1,2. However, the development of such peptides at both targets is challenging, limited primarily by low design success rates and weak bioactivity. Here we present ORIDTP, an artificial intelligence platform that integrates single-target knowledge transfer and dual-target reinforcement to enable the rational design of high-potency peptides. ORIDTP successfully designed dual-target co-agonists for the GLP-1R and glucagon receptor (GCGR, also known as GLR), six of which surpassed the strongest natural binders of each receptor in bioactivity. Notably, the lead peptide GA-Dual.R5.S3 induced substantial weight loss and glycaemic improvement in diet-induced obese mice, and exhibited pronounced antidiabetic effects in db/db mice, without inducing nausea or aversion. Furthermore, ORIDTP demonstrated generalizability through successful zero-shot design of dual-target co-inhibitors for structurally and mechanistically distinct immune checkpoints, PD-1 and CTLA-4. Out of 15 designed peptides, 8 blocked both checkpoint interactions and 3 further exhibited in vivo antitumour efficacy in human checkpoint knock-in tumour-bearing mice. The lead peptide IC-Dual.P3 achieved the strongest tumour growth suppression, reducing tumour volume by 94.2% relative to controls. Together, these findings establish ORIDTP as a powerful and generalizable platform for de novo dual-target peptide discovery.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41586-026-11338-1",
+        "pmcid": null,
+        "authors": [
+          "Tianxu Lv",
+          "Bing He",
+          "Lei Guan",
+          "Yao Chen",
+          "Yiru Pu",
+          "Chenchen Qin",
+          "Fang Wang",
+          "Yuran Jia"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 14.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41586-026-11338-1",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43086442",
+        "title": "A gut-brain sensory-motor circuit regulates sugar ingestion in Drosophila.",
+        "journal": "Nature",
+        "pub_date": "2026-11-25",
+        "abstract": "Bidirectional communication between the brain and digestive tract is critical for optimizing nutrient preference and food intake, yet the neural mechanisms that couple gut nutrient sensing with ingestive motor control remain poorly understood. Here we identify a gut-brain sensory-motor circuit that regulates sugar ingestion in flies. We show that the brain neurons that regulate food ingestion, IN1s1, receive excitatory input from enteric sensory neurons that penetrate the foregut epithelium and detect sugars in the gut lumen during ingestion. Functional imaging and connectome analyses reveal that IN1s integrate excitatory input from multiple sugar-sensing neurons, including enteric sensory neurons, and provide inhibitory output to enteric motor neurons that control the muscles at the entry of the crop-a stomach-like organ. During ingestion, IN1 activation suppresses these enteric motor neurons, relaxes the crop duct and promotes rapid transfer of food into the crop, thereby enabling sustained food intake. Together, our findings describe a gut-brain circuit that controls the motor activity of digestive tract muscles during feeding and suggest a circuit mechanism by which nutrient signals from the gut contribute to the dynamic regulation of food intake across metabolic states.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41586-026-11315-8",
+        "pmcid": null,
+        "authors": [
+          "Xinyue Cui",
+          "Matthew R Meiselman",
+          "Staci N Thornton",
+          "Sophia Gustin",
+          "Jennifer Jeter",
+          "Geoffrey W Meissner",
+          "Nilay Yapici"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 13.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41586-026-11315-8",
+        "supplement_reason": null
+      }
+    ],
+    "Science": [
+      {
+        "pmid": "43097621",
+        "title": "Mitochondrial profiling links tumor genotype to metabolic and immune vulnerabilities in liver cancer.",
+        "journal": "Science (New York, N.Y.)",
+        "pub_date": "2026-11-26",
+        "abstract": "Although oncogenic alterations influence tumor metabolism, how they impose distinct metabolic programs within a shared tissue remains poorly defined. We developed mitochondrial profiling platforms comparing metabolites and proteins in primary liver cancer (PLC) models. Analysis of six PLCs revealed that mitochondrial metabolism is dictated by oncogene identity. Kras-driven tumors required creatine metabolism to buffer energy, whereas c-MYC-driven tumors relied on oxidative phosphorylation. Among c-MYC-driven PLCs, Pten-deficient tumors accumulated mitochondrial phosphoethanolamine, a precursor of phosphatidylethanolamine (PE). Inhibition of PE synthesis selectively impaired Pten-deficient tumor growth and extended survival, partly through CD8+ T cell infiltration and sensitization to tumor necrosis factor (TNF)-α-mediated cytotoxicity. Mechanistically, PE depletion increased the level of surface TNF receptors, promoting proinflammatory responses. These findings uncover genotype-specific metabolic liabilities and establish PE synthesis as a mechanism of immune evasion in PLC.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1126/science.aeb7608",
+        "pmcid": null,
+        "authors": [
+          "Gokhan Unlu",
+          "Alon Millet",
+          "Khando Wangdu",
+          "Romain Donné",
+          "Ranya Erdal",
+          "Nicole L DelGaudio",
+          "Beste Uygur",
+          "Vyom Shah"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 48.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1126/science.aeb7608",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43097622",
+        "title": "Priming of AGO2 by type I interferons balances inflammation and antiviral immunity.",
+        "journal": "Science (New York, N.Y.)",
+        "pub_date": "2026-11-26",
+        "abstract": "Argonaute-2 (AGO2)-mediated RNA silencing contributes to antiviral defenses in plants and insects and may contribute to mammalian immunity, too. However, it is unknown whether AGO2 is modified upon infection or inflammation in mammals. We identified that the ubiquitin ligase RING-finger protein 126 (RNF126) interacts with and ubiquitinates AGO2 to enhance its small interfering RNA or microRNA loading. Using data from cells in vitro and mouse tissues, we propose that RNF126 is induced by type I interferon (IFN-I) signaling and promotes the ability of AGO2 to silence proinflammatory genes and inhibit viral replication. Lipid nanoparticle delivery of RNF126 mRNA to mice inhibited inflammation and viral replication. These findings identify cross-talk of IFN-based immune signaling and AGO2-mediated RNA silencing and suggest that the RNF126-AGO2 axis helps to balance inflammatory and antiviral immune protection.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1126/science.adx9551",
+        "pmcid": null,
+        "authors": [
+          "Yujie Ren",
+          "Xiao-Xu Zhu",
+          "Yaxin Wang",
+          "An Wang",
+          "Bowen Zhang",
+          "Jing Lou",
+          "Cheng Zhu",
+          "Dawei Jiang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 25.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1126/science.adx9551",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43097611",
+        "title": "AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer.",
+        "journal": "Science (New York, N.Y.)",
+        "pub_date": "2026-11-26",
+        "abstract": "The invasive tumor border in triple-negative breast cancer (TNBC) is currently poorly understood. We integrated digital pathology and spatial multi-omics to define border ecosystems in TNBC. AI-based digital pathology identified five border ecosystems, three associated with prognosis. Spatial multi-omics analyses further resolved the spatial niche, molecular mechanisms and clinical relevance of these ecosystems. Immune-infiltrated borders contain a triadic immune niche associated with favorable prognosis and immunotherapy sensitivity. Tumor-stroma borders harbor a MIF+ fibroblast exclusion niche that blocks immune infiltration and suppresses T cells function, predicting poor prognosis. Tumor-adipose borders, featured an FLT1+ endothelial niche, promote hypoxia, vascular leakage, and tumor dissemination. Targeting this niche inhibits tumor progression. Collectively, these findings establish a spatial resource that might enable border-directed therapeutic strategies in TNBC.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1126/science.aei6252",
+        "pmcid": null,
+        "authors": [
+          "Hang Zhang",
+          "Fan Yang",
+          "Pu Tian",
+          "Han Wang",
+          "Ying Xu",
+          "Xiao-Hui Zhu",
+          "Xue-Pei Li",
+          "Shen Zhao"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 25.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1126/science.aei6252",
+        "supplement_reason": null
+      }
+    ],
+    "Cell": [
+      {
+        "pmid": "42777708",
+        "title": "CD4 T cells convert transient responses to KRAS inhibition to durable remissions in pancreatic cancer.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is refractory to most therapies, including immunotherapies, for which reinvigoration of CD8 T cells through immune checkpoint blockade is insufficient to induce long-term, durable remissions. Direct KRAS inhibitors (KRASi) have shown clinical promise, although acquired resistance is common. We modeled KRASi response and relapse in mice and demonstrated that, unlike chemotherapy or combinations with checkpoint blockade, an interleukin (IL)-21 cytokine mimic (21h10) induced long-term, durable remissions. Its efficacy depends on T helper 1 (Th1)-polarized CD4 T cells, but not on CD8 T cells or tumor cell expression of major histocompatibility complex class I (MHC class I). Specifically, CD4 T cells primed by type 2 conventional dendritic cells (cDC2s) produce interferon γ (IFN-γ), which promotes macrophage-mediated phagocytosis of tumor cells. Ex vivo treatment of human PDAC specimens with 21h10 induces IFN-γ production by infiltrating T cells. Thus, IL-21-elicited CD4 T cells exert antitumor activity in mice and potentially in humans, converting transient responses to KRAS inhibition into durable remissions.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.08.045",
+        "pmcid": "PMC13695992",
+        "authors": [
+          "Li Qiang",
+          "Megan T Hoffman",
+          "Jung-Ho Chun",
+          "Brendan Parent",
+          "Felix Hambitzer",
+          "Frank Peprah",
+          "Courtney T S Kureshi",
+          "Birkley S Lim"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "CD4 T cells",
+          "IL-21",
+          "KRAS",
+          "MRTX1133",
+          "Th1 cells",
+          "cDC2",
+          "cytokines",
+          "daraxonrasib",
+          "designed proteins",
+          "immunotherapy",
+          "pancreatic cancer"
+        ],
+        "weekly_match": true,
+        "score": 34.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.045",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "42727574",
+        "title": "Mitochondrial ATP promotes T cell differentiation through chromatin accessibility.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "Immune elimination of chronic infection or cancer requires cytotoxic CD8+ T cells that adopt and maintain an effector phenotype. Cytotoxic T cell function is a bioenergetically demanding process. Here, we report the ability of D-α-hydroxybutyrate (DAHB) to act as a signaling molecule that increases mitochondrial ATP production and drives the conversion of proliferating T cells into cytotoxic effector cells. DAHB signaling switches ATP production from glycolysis to oxidative phosphorylation supported by fatty acid oxidation. This conversion elevates the level of a phosphagen, phosphocreatine (PCr). Both the PCr bioenergetic reserve and oxidative phosphorylation were required for T cell effector differentiation. DAHB-induced CD8 effector gene transcription was coupled to bioenergetics by BAF-complex-dependent remodeling of chromatin at effector loci. DAHB-enhanced CD8+ T cell antitumor activity both in vitro and in vivo. Together, these findings link cellular bioenergetics to the regulation of chromatin accessibility and gene expression required to support effector function.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.08.023",
+        "pmcid": "PMC13678827",
+        "authors": [
+          "Charles Ng",
+          "Tak Shun Fung",
+          "Dayi Li",
+          "Korbinian N Kropp",
+          "Luis F Somarribas Patterson",
+          "Alexandria Markovitz",
+          "Daniel N Weinberg",
+          "Olivia Jones"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "BAF",
+          "CD8 T cell effector function",
+          "D-alpha-hydroxybutyrate",
+          "OXPHOS",
+          "chromatin remodeling",
+          "creatine",
+          "phosphocreatine",
+          "tumor immunology"
+        ],
+        "weekly_match": true,
+        "score": 32.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.08.023",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43014307",
+        "title": "The blood-brain barrier imports diverse neuroprotective proteins through pathways impaired early in Alzheimer's disease models.",
+        "journal": "Cell",
+        "pub_date": "2026-11-25",
+        "abstract": "The blood-brain barrier (BBB) has been defined primarily by what it excludes, yet the scale and function of physiological blood-to-brain protein transport remain largely unknown. Using bioorthogonal proteomics, we find that the healthy BBB samples 191 plasma proteins and permits 92 into the brain parenchyma. Enriched for carrier and metabolic functions, these proteins home to distinct brain cell types, such as apolipoprotein A1 (APOA1) to astrocytes and alpha-1 antitrypsin (SERPINA1) to microglia. This cell-type tropism relies on a BBB-parenchyma receptor hand-off: APOA1 crosses the BBB via SR-B1 and engages astrocytic ATP-binding cassette transporter A1 (ABCA1), a key Alzheimer's risk gene, driving cholesterol efflux that supports synapse integrity. Unlike LPS-induced nonspecific leakage, early-stage 5xFAD mice show selective BBB transport remodeling, with reduced APOA1 and increased SERPINA1 uptake. Hepatic APOA1 overexpression restores APOA1 in the 5xFAD brain, rescuing astrocytic, synaptic, and behavioral deficits. These findings recast the BBB as a selective interface that recruits neuroprotective circulatory proteins for brain health.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cell.2026.10.039",
+        "pmcid": null,
+        "authors": [
+          "Haoyue Zhou",
+          "Jason C Maynard",
+          "Alexander J Pennacchio",
+          "Amanda Apolonio",
+          "Xi Liu",
+          "Lei Yao",
+          "Mina Negahban",
+          "Zimo Zhang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "Alzheimer’s disease",
+          "astrocytes",
+          "bioorthogonal chemistry",
+          "blood-brain barrier",
+          "brain-body crosstalk",
+          "cholesterol efflux",
+          "plasma proteins",
+          "proteomics",
+          "receptor-mediated transcytosis"
+        ],
+        "weekly_match": true,
+        "score": 26.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cell.2026.10.039",
+        "supplement_reason": null
+      }
+    ],
+    "Cell metabolism": [
+      {
+        "pmid": "43078097",
+        "title": "Uridine monophosphate boosts B cell immunity and inhibits tumor glycolysis to enhance chemosensitivity.",
+        "journal": "Cell metabolism",
+        "pub_date": "2026-11-24",
+        "abstract": "Chemotherapy is undermined by drug resistance and inadequate antitumor immunity, yet the metabolic mechanism that coordinates these two processes remains unclear. Here, we show that chemotherapy-induced depletion of uridine monophosphate (UMP) promotes chemoresistance by suppressing B cell immunity and enhancing tumor glycolysis. Mechanistically, UMP is imported into B cells via solute carrier family 28 member 2, activating adenosine kinase-dependent tyrosine-protein kinase SYK phosphorylation to promote plasma cell differentiation and enhance CD8+ T cell cytotoxicity. In tumor cells, UMP allosterically inhibits the histone acetyltransferase KAT5, thereby reducing histone H4 acetylation and glycolytic gene transcription. However, chemotherapy activates mitogen-activated protein kinase 8 to phosphorylate uridine-cytidine kinase 1 at serine 11, disrupting UMP synthesis and relieving KAT5 inhibition. Pharmacological UMP supplementation restores chemosensitivity in murine models. Clinically, circulating UMP correlates with better therapeutic responses and prolonged survival. These findings highlight UMP as a metabolic modulator and a potential biomarker for evaluating chemotherapy response.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cmet.2026.10.019",
+        "pmcid": null,
+        "authors": [
+          "Yuqin Di",
+          "Ziyang Wang",
+          "Ye Liu",
+          "Xiaoqian Jing",
+          "Guohui Li",
+          "Hongwen Zhu",
+          "Huiying Chu",
+          "Tiezhu Shi"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "B cell immunity",
+          "UMP",
+          "chemoimmunotherapy",
+          "epigenetics",
+          "metabolic immunomodulator"
+        ],
+        "weekly_match": true,
+        "score": 26.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cmet.2026.10.019",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43085358",
+        "title": "Imidazole-4-acetic acid targets the histamine H3 receptor on AgRP neurons to suppress appetite and induce weight loss.",
+        "journal": "Cell metabolism",
+        "pub_date": "2026-11-25",
+        "abstract": "Appetite suppression is an effective strategy for combating obesity and its associated metabolic disorders. While hypothalamic neurons play a central role in sensing and integrating appetite-regulating signals, the underlying mechanisms remain incompletely understood. Here, we identify imidazole-4-acetic acid (4-IAA) as a potent anorexigenic regulator that targets histamine receptor H3 (HRH3) on agouti-related peptide (AgRP) neurons to suppress appetite. Circulating 4-IAA levels correlate positively with body weight in both mice and humans. Strikingly, chronic administration of 4-IAA prevents diet-induced obesity and induces a 21.9% weight loss in obese mice within 4 weeks. Cryoelectron microscopy analysis reveals that 4-IAA directly binds HRH3, triggering Gαo-mediated inhibitory signaling in AgRP neurons. Conversely, blocking or knockdown of HRH3 in AgRP neurons eliminates the appetite-suppressive effect of 4-IAA. Our findings unveil a metabolite-controlled signaling pathway in appetite regulation and shed light on the development of an anti-obesity strategy by targeting the 4-IAA-HRH3 axis.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.cmet.2026.11.002",
+        "pmcid": null,
+        "authors": [
+          "Xu Wang",
+          "Shen-Ying Liu",
+          "Hui Lin",
+          "Xin Wen",
+          "Hao Nie",
+          "Jifei Han",
+          "Kuang-Zheng Li",
+          "Jin Huang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "AgRP neuron",
+          "HRH3",
+          "appetite control",
+          "imidazole-4-acetic acid",
+          "obesity",
+          "weight loss"
+        ],
+        "weekly_match": true,
+        "score": 15.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.cmet.2026.11.002",
+        "supplement_reason": null
+      }
+    ],
+    "Nature Metabolism": [
+      {
+        "pmid": "43086360",
+        "title": "Metabolic memory in adipose tissue.",
+        "journal": "Nature metabolism",
+        "pub_date": "2026-11-25",
+        "abstract": "Long-term studies of diabetes complications established the concept of metabolic memory and inspired a broader search for forms of biological memory across metabolically active tissues. Here, we propose that adipose tissue serves as a tissue-level hub of metabolic memory, retaining molecular and cellular imprints of past physiological states that shape future responses. We discuss evidence that cold exposure and thermogenic remodelling prime adipose tissue for enhanced adaptation to subsequent challenges, and examine the emerging concept of obesity memory, including whether adipose tissue preserves a record of prior obesity after weight loss and whether this memory can be erased over time. Finally, we consider the clinical implications of this framework for childhood obesity and the growing population of patients cycling on and off incretin-based therapies, highlighting key opportunities for mechanistic and translational discovery.",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "doi": "10.1038/s42255-026-01665-y",
+        "pmcid": null,
+        "authors": [
+          "Olga T Gupta",
+          "Rana K Gupta"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 12.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s42255-026-01665-y",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43104061",
+        "title": "Age-dependent progenitor switching shapes adult brown adipose tissue heterogeneity.",
+        "journal": "Nature metabolism",
+        "pub_date": "2026-11-27",
+        "abstract": "Brown adipose tissue (BAT) burns chemical energy to generate heat and supports whole-body metabolism. BAT is continuously renewed from adipose progenitor cells (APCs), yet which progenitors sustain the tissue during adulthood, and how this changes with age, remain unclear. Here we show that Pdgfra+ APCs, which build BAT early in life, contribute little to its renewal in adult mice. Using single-cell analysis and lineage tracing, we identify a previously unrecognized population of Myl1-expressing APCs that emerges with age and becomes the major source of new brown fat cells in adult and middle-aged mice. These Myl1+ APC-derived adipocytes adopt a distinct metabolic state, favouring oxidative phosphorylation over glycolysis, which contributes to the metabolic heterogeneity of adult BAT. Ablating Myl1+ APC-derived adipocytes, or blocking their differentiation, reduces BAT mass and impairs glucose control. Our findings reveal an age-dependent 'progenitor switch' that drives the renewal and functional heterogeneity of adult brown fat.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s42255-026-01669-8",
+        "pmcid": null,
+        "authors": [
+          "Chenxin Gu",
+          "Zengdi Zhang",
+          "Shaolei Xiong",
+          "Jiawen Ma",
+          "Zuoxiao Shi",
+          "Zan Huang",
+          "Sunhye Shin",
+          "Xuechun Chang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 8.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s42255-026-01669-8",
+        "supplement_reason": null
+      }
+    ],
+    "immunity": [
+      {
+        "pmid": "43072369",
+        "title": "Longitudinal mapping reveals stromal-immune mechanisms underlying reversal of bone marrow fibrosis in myelofibrosis.",
+        "journal": "Immunity",
+        "pub_date": "2026-11-23",
+        "abstract": "Myelofibrosis (MF) is characterized by progressive bone marrow (BM) fibrosis that can regress following allogeneic hematopoietic stem cell transplantation (allo-HSCT). To investigate how the human BM microenvironment is remodeled in this unique setting of fibrosis reversal, we generated a longitudinal single-cell atlas of 29 BM biopsies before and after allo-HSCT. Adipogenic CXCL12-abundant reticular (Adipo-CAR) cells were the predominant fibrosis-associated stromal population, with inflammatory reprogramming involving SPP1+ macrophages. Allo-HSCT reversed TGF-β-associated Adipo-CAR-megakaryocyte crosstalk before histological fibrosis regression. Fibrotic cellular neighborhoods were dismantled early, preceding extracellular matrix remodeling, alongside restoration of hematopoietic and immune homeostasis. Across JAK2- and CALR-mutant disease, shared interactions between malignant hematopoietic progenitors, SPP1+ macrophages and Adipo-CARs converged on identifying CD93 as a mediator of mutant-stromal crosstalk. Expression of phosphodiesterase-5A (PDE5A) marked fibrotic stromal activation, and genetic or pharmacological targeting of PDE5A attenuated fibrosis in experimental models. Together, these findings define mechanisms of human fibrosis reversal and reveal actionable targets for non-transplant antifibrotic therapies.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.immuni.2026.10.017",
+        "pmcid": null,
+        "authors": [
+          "Adam Benabid",
+          "Martin Grasshoff",
+          "Juliette E Pearce",
+          "Vanessa Klöker",
+          "Niclas Flosdorf",
+          "Lukas Rösch",
+          "Katharina C Reimer",
+          "Katrin Götz"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "allogeneic hematopoietic stem cell transplantation",
+          "drug target",
+          "fibrosis",
+          "fibrosis reversal",
+          "immune-stromal interactions",
+          "myeloid malignancy",
+          "myeloproliferative neoplasms",
+          "single-cell RNA sequencing",
+          "single-cell genotyping",
+          "spatial proteomics"
+        ],
+        "weekly_match": true,
+        "score": 23.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.immuni.2026.10.017",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43078094",
+        "title": "Systemic inflammation reprograms dendritic cells at a critical decision point for CD8+ T cell exhaustion.",
+        "journal": "Immunity",
+        "pub_date": "2026-11-24",
+        "abstract": "CD8+ T cell differentiation is shaped by iterative interactions with dendritic cells (DCs). We examined how changes in DC function influence T cell fate in a model of persistent viral infection that allowed comparison with resolving acute infection. Infection induced the emergence of functionally refractory conventional type 1 DCs (cDC1), characterized by impaired responsiveness to subsequent inflammatory stimulation, from day 5 onward. cDC1 depletion during this phase prevented CD8+ T cell exhaustion despite persistent antigen exposure, resulting in sustained effector function and fatal immunopathology. Refractory cDC1 were induced by transient systemic inflammation and elicited a distinct CD8+ T cell activation program compared with tolerogenic cDC1. Mechanistically, type I interferon signaling acted on bone marrow pre-DCs to promote a wave of refractory cDC1, in which increased expression of the phosphatase DUSP1 limited intracellular signal propagation and activation. Thus, systemic inflammation programs developing DCs that subsequently instruct CD8+ T cell exhaustion, revealing a feedback mechanism that limits immunopathology during persistent infection, with relevance in humans.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.immuni.2026.10.018",
+        "pmcid": null,
+        "authors": [
+          "Anfei Huang",
+          "Milas Ugur",
+          "Annerose Wirsching",
+          "Xiaoli Yang",
+          "Tianhan Li",
+          "Liaoxun Lu",
+          "Augusto Velozo Gonçalves",
+          "Deeksha Seetharama"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "T cell exhaustion",
+          "adaptive immunity",
+          "cellular differentiation",
+          "chronic infection",
+          "dendritic cell",
+          "emergency myelopoiesis",
+          "innate immunity"
+        ],
+        "weekly_match": true,
+        "score": 20.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.immuni.2026.10.018",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43085347",
+        "title": "Intestinal macrophages and dendritic cells have coordinated roles in commensal-specific Th17 cell differentiation.",
+        "journal": "Immunity",
+        "pub_date": "2026-11-25",
+        "abstract": "Commensal microbes shape intestinal CD4+ T cell responses and mucosal immunity. Using segmented filamentous bacteria (SFB) as a model symbiont in mice, we investigated how various myeloid populations contribute to the development and maintenance of commensal-specific CD4+ T cells. Macrophage depletion before or after SFB colonization revealed that macrophages were required for the initial acquisition of SFB-derived antigens from the gut lumen but dispensable for T cell priming. DC depletion and DC-specific deletion of MHC class II showed that DCs were essential for antigen presentation and for initiating SFB-specific T cell responses. Specifically, a migratory CD103-CD11blo cDC2 population carried SFB antigens to the lymph node and drove T cell proliferation. Following priming, intestinal macrophages supported Th17 cell expansion and terminal differentiation in the intestinal lamina propria through MHC class II-dependent interactions. Together, these findings reveal a division of labor in which macrophages and DCs orchestrate distinct aspects of commensal-specific T cell differentiation that supports intestinal homeostasis.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1016/j.immuni.2026.11.001",
+        "pmcid": null,
+        "authors": [
+          "Junjie Ma",
+          "Madeline Edwards",
+          "Yoshinaga Kawano",
+          "Jie Yin",
+          "Leandro P Araujo",
+          "Xiaodi Wu",
+          "Kenneth M Murphy",
+          "Florent Ginhoux"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "CD103− dendritic cells",
+          "Th17 cells",
+          "antigen-presenting cells",
+          "commensal antigens",
+          "commensal-specific T cells",
+          "intestinal dendritic cells",
+          "intestinal macrophages",
+          "microbiota",
+          "mucosal immunity",
+          "segmented filamentous bacteria"
+        ],
+        "weekly_match": true,
+        "score": 8.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1016/j.immuni.2026.11.001",
+        "supplement_reason": null
+      }
+    ],
+    "Nature Immunology": [
+      {
+        "pmid": "43073400",
+        "title": "Chimeric antigen receptor-engineered ILC2s for targeted immune regulation.",
+        "journal": "Nature immunology",
+        "pub_date": "2026-12-01",
+        "abstract": "Chimeric antigen receptor (CAR) engineering has transformed cellular immunotherapies, yet whether CAR signaling can direct innate lymphoid cell functions for therapeutic applications has not been established. IL-10-producing ILC2s (ILC210) suppress pathogenic T cell responses in preclinical transplant models, making them attractive candidates for engineered regulatory cell therapies. Here we show that CD28 and CD3z are endogenous signaling modules with distinct expression kinetics in ILC2 activation. We engineered human ILC210 with CARs incorporating these domains and demonstrate that CAR activation via CD3z, CD28 or both induces robust proliferation and cytokine production, with each domain inducing distinct transcriptional programs, and combined CD3z and CD28 signaling uniquely inducing cytotoxic programs. In a xenogeneic graft-versus-host disease model, CAR-ILC210 more effectively inhibited human T cell engraftment and activity, displayed enhanced persistence and trafficked to sites of T cell-mediated injury. These findings establish CAR-ILC2s as programmable cellular therapies, with CAR signaling architecture shaping distinct ILC2 effector programs.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41590-026-02705-1",
+        "pmcid": "PMC13792928",
+        "authors": [
+          "Siavash Mashhouri",
+          "Sinthuja Jegatheeswaran",
+          "Sarah J Colpitts",
+          "Jessica A Mathews",
+          "Kyle T Reid",
+          "Megan K Levings",
+          "Sarah Q Crome"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 29.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41590-026-02705-1",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43073401",
+        "title": "Expression of GPX4 and redox balance are critical for intestinal intraepithelial lymphocytes homeostasis.",
+        "journal": "Nature immunology",
+        "pub_date": "2026-12-01",
+        "abstract": "Intestinal intraepithelial lymphocytes (IELs) provide frontline mucosal defense while functioning within a hypoxic epithelial niche characterized by sustained oxidative stress. Their distinctive mitochondrial and metabolic features may predispose them to oxidative damage; however, how IELs maintain viability under these conditions remains unclear. Here we showed that IELs engaged robust antioxidant transcriptional programs and identified glutathione peroxidase 4 (GPX4) as a cell-intrinsic factor selectively required for IEL maintenance. Conditional deletion of Gpx4 in CD8+ T cells or TCRαβ+ T cells caused profound loss of IELs, without affecting peripheral T cell compartments. Gpx4-deficient IELs accumulated reactive oxygen species, underwent lipid peroxidation and succumbed to ferroptotic cell death, a phenotype rescued by vitamin E supplementation. Functionally, loss of Gpx4 increased susceptibility to enteric infection in mice, while reduced GPX4 expression was associated with pathology of inflammatory bowel disease in humans, establishing GPX4-dependent control of ferroptosis as a central mechanism sustaining IEL survival and intestinal barrier immunity.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41590-026-02707-z",
+        "pmcid": null,
+        "authors": [
+          "Santosh K Panda",
+          "Patrick F Rodrigues",
+          "Jose L Fachi",
+          "Yizhou A Liu",
+          "Shitong Wu",
+          "Raki Sudan",
+          "Hao-Wei Chang",
+          "Wandy L Beatty"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 26.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41590-026-02707-z",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43073398",
+        "title": "Diverse lung challenges elicit a conserved monocyte-to-macrophage differentiation blueprint.",
+        "journal": "Nature immunology",
+        "pub_date": "2026-12-01",
+        "abstract": "Alveolar macrophages (AMs) form a first line of defense to lung insults. These insults often lead to replacement of fetal-derived tissue-resident AMs (fAMs) by monocyte-derived AMs (mono-AMs) with different functionality, which impacts lung immunity during future lung challenges. However, whether these alterations are conserved or insult specific is not well understood. Here we show that respiratory syncytial virus (RSV) infection remodels the AM compartment long term. We perform comparative analyses of fAMs and mono-AMs after RSV infection, influenza A virus infection or clodronate liposome administration and identify a crucial tissue integration checkpoint of CD11b+ mono-AMs that involves acquisition of proliferative capacity and requires EGR2-mediated transcriptional rewiring. Mono-AMs elicited by RSV, influenza A virus or clodronate liposomes have a hardwired ontogeny-dependent stereotypical profile of transcription, proliferation, metabolism and enhanced immunoreactivity despite a substantially different inflammatory environment during differentiation; accordingly, mono-AMs elicited by sterile or infectious insult protect from subsequent Streptococcus pneumoniae infection. By contrast, fAMs display context-dependent transcriptional alterations. Our findings highlight that long-term changes in the AM compartment show origin-dependent phenotypic divergence and that mono-AM integration follows a hardwired trajectory fine-tuned by environmental factors.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1038/s41590-026-02718-w",
+        "pmcid": "PMC13792966",
+        "authors": [
+          "Chrysante S Iliakis",
+          "Wouter T'Jonck",
+          "Isobel C Mouat",
+          "Jack McCowan",
+          "Zoe Burden",
+          "Lizi M Hegarty",
+          "Sam Bankole",
+          "Jiawei Liang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 22.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1038/s41590-026-02718-w",
+        "supplement_reason": null
+      }
+    ],
+    "Science Immunology": [
+      {
+        "pmid": "43102910",
+        "title": "An epithelium-intrinsic zinc sensor maintains gut homeostasis by regulating Paneth and tuft cell differentiation.",
+        "journal": "Science immunology",
+        "pub_date": "2026-11-27",
+        "abstract": "Zinc (Zn) is an essential micronutrient required for cell proliferation, differentiation, and apoptosis, yet how epithelial Zn sensing governs the constantly renewing intestinal barrier remains unclear. We disrupted Zn homeostasis by deleting metal response element-binding transcription factor-1 (MTF1), a Zn-sensitive master regulator of intracellular metal homeostasis, specifically in intestinal epithelial cells (MTF1ΔIEC). This allowed us to probe how impaired Zn sensing affects epithelial function. MTF1ΔIEC mice showed altered metal homeostasis, heightened sensitivity to dietary Zn, and exaggerated inflammatory profile. Loss of MTF1 depleted Paneth and tuft cell lineages, weakening epithelial defenses against commensal and pathogenic microbes. Using cell type-specific and inducible MTF1 deletion with lineage tracing, we show that MTF1-dependent Zn homeostasis was required for differentiation rather than lineage persistence. Organoids derived from MTF1ΔIEC mice confirmed that loss of MTF1 increases proliferation while reducing tuft and Paneth cells in a Zn-dependent manner, underscoring the role of Zn in maintaining intestinal immune homeostasis.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1126/sciimmunol.adv8839",
+        "pmcid": null,
+        "authors": [
+          "Rebecca Yunker",
+          "Geongoo Han",
+          "Jorhenis Vasquez",
+          "Kellie Baldaro",
+          "Li Zhang",
+          "Sanghyun Lee",
+          "Shipra Vaishnava"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 18.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1126/sciimmunol.adv8839",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43102909",
+        "title": "ACOD1 counteracts inflammatory programming in intestinal monocyte-derived cells during inflammatory bowel disease.",
+        "journal": "Science immunology",
+        "pub_date": "2026-11-27",
+        "abstract": "Monocytes not only replenish intestinal macrophages in health but also accumulate in diseases such as inflammatory bowel disease (IBD). The heterogeneity of intestinal monocyte-derived cells and the molecular pathways governing their behavior across these contexts remain unclear. Here, we identify a discrete monocyte-derived population expanded in human IBD that is marked by CD319, CD274, and CCRL2 expression, is enriched for IBD susceptibility genes, and exhibits hyperinflammatory behavior. We demonstrate concurrent induction of regulatory features within this population, including selective expression of aconitate decarboxylase 1 (ACOD1), which restrained inflammatory behavior. We identify that this regulatory program was induced locally in the inflamed intestine through cell-intrinsic IFN-γ receptor signaling. Loss of Acod1 in mice led to heightened proinflammatory responses within monocytic cells and increased susceptibility to colitis. Thus, IFN-γ instructs elicited monocyte-derived cells to mount simultaneous proinflammatory and regulatory programs, with ACOD1 acting as an intrinsic brake to prevent excessive responses.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1126/sciimmunol.aec6061",
+        "pmcid": null,
+        "authors": [
+          "Gareth-Rhys Jones",
+          "Broc Drury",
+          "Tobi Alegbe",
+          "Bradley T Harris",
+          "Monika Krzak",
+          "Elizabeth Thompson",
+          "Lizi M Hegarty",
+          "Sam Benson"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 16.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1126/sciimmunol.aec6061",
+        "supplement_reason": null
+      }
+    ],
+    "Bioinformatics": [
+      {
+        "pmid": "43081947",
+        "title": "Pathway-Transformer: Integrating Transcript Variants and Biological Pathways for Cancer Phenotype Prediction.",
+        "journal": "Bioinformatics (Oxford, England)",
+        "pub_date": "2026-11-24",
+        "abstract": "MOTIVATION: Understanding the biological functions and regulatory mechanisms that shape cancer outcomes is critical for explaining cancer progression and guiding targeted therapies. Integrative analysis of multi-omics data has become widely used to provide a more complete molecular view of cancer. However, many phenotype changes driven by protein abnormalities arise from upstream regulatory processes, and existing methods often ignore transcript variants generated by post-transcriptional events such as alternative splicing and alternative polyadenylation. To address this limitation, we propose Pathway-Transformer, a computational framework that integrates transcript variants and gene expression derived from the same RNA-seq data to predict cancer phenotypes using biological pathways as prior knowledge. Pathway-Transformer encodes the structural properties of pathway networks and uses a transformer encoder to learn pathway-specific representations of transcriptional regulation, which are then aggregated across pathways for phenotype prediction.\nRESULTS: We evaluate Pathway-Transformer on TCGA breast cancer patient samples using multiple cancer-related KEGG pathways. Results from both individual pathways and integrated pathway sets consistently show that transcript variants derived from alternative splicing and alternative polyadenylation provide more informative molecular signatures and lead to improved clinical outcome prediction compared with gene expression profiles alone. Applying the same experimental setup to the METABRIC breast cancer cohort yields comparable performance for cancer status prediction, indicating that the framework is not specific to a single cohort. In addition, analysis of the highest performing pathways and of attention scores computed from the learned parameters identified biologically relevant hormone receptor and signaling programs, supporting the interpretability of the proposed framework.\nAVAILABILITY AND IMPLEMENTATION: Source code is available at: https://github.com/compbiolabucf/PathwayTransformer.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1093/bioinformatics/btag864",
+        "pmcid": null,
+        "authors": [
+          "Sudipto Baul",
+          "Jiao Sun",
+          "Naima Ahmed Fahmi",
+          "Wei Zhang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [
+          "gene expression",
+          "interpretation",
+          "pathway",
+          "pathway-encoded attention",
+          "transcript variants",
+          "transformer"
+        ],
+        "weekly_match": true,
+        "score": 20.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1093/bioinformatics/btag864",
+        "supplement_reason": null
+      },
+      {
+        "pmid": "43081929",
+        "title": "UniPanSurv: zero- and few-shot pan-cancer survival analysis with multi-omics data.",
+        "journal": "Bioinformatics (Oxford, England)",
+        "pub_date": "2026-11-24",
+        "abstract": "MOTIVATION: Incomplete molecular assays and small labelled cancer cohorts limit survival prediction and transfer.\nRESULTS: We present UniPanSurv, a model that shares a backbone across cancers and scores directed relations among retained, observed molecules. It pools these relations into separate summaries while leaving molecular tokens unchanged. A discrete-time head predicts survival curves. The model uses an Unknown context for zero-shot prediction and lightweight updates for few-shot adaptation. The common-input cancer-macro C-index was 0.752. In matched 10- and 20-shot comparisons with MMOSurv, C-index differences were 0.019 (95% CI, 0.0091 to 0.0296) and 0.018 (95% CI, 0.0088 to 0.0278), respectively. Patient-level bootstrap intervals are conditional on the fitted models. The confidence interval for the C-index difference from the closest common-input comparator includes zero. Database support does not establish causal molecular interactions.\nAVAILABILITY AND IMPLEMENTATION: https://github.com/zhangYueNefu2023/UniPanSurv; revision archive: https://doi.org/10.5281/zenodo.23879097.",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "doi": "10.1093/bioinformatics/btag855",
+        "pmcid": null,
+        "authors": [
+          "Shumei Zhang",
+          "Yue Zhang",
+          "Weiwei Du",
+          "Wen Yang",
+          "Guohua Wang"
+        ],
+        "corresponding_authors": [],
+        "keywords": [],
+        "weekly_match": true,
+        "score": 14.0,
+        "source": "pubmed",
+        "publisher_url": "https://doi.org/10.1093/bioinformatics/btag855",
+        "supplement_reason": null
+      }
+    ],
+    "Nature Protocols": []
+  },
+  "fulltext_cache": {}
+}

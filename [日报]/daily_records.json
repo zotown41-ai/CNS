@@ -16,10 +16,10 @@
     "journals_uncovered": [],
     "failed_feed_attempts": 0
   },
-  "generated_at": "2026-11-28T20:00:16.207815+00:00",
+  "generated_at": "2026-11-29T20:00:13.990229+00:00",
   "date_range": {
-    "start": "2026-11-28",
-    "end": "2026-11-28"
+    "start": "2026-11-29",
+    "end": "2026-11-29"
   },
   "inputs": {
     "journals_file": "D:\\vibecoding\\文献追踪项目\\paper-overview-extractor-RSS\\配置\\目标期刊.txt",
@@ -167,7 +167,7 @@
         {
           "url": "https://www.nature.com/natmetab.rss",
           "ok": true,
-          "final_url": "https://www.nature.com/natmetab.rss?error=cookies_not_supported&code=640e1d6c-4a75-488e-a973-9e5db54dac81",
+          "final_url": "https://www.nature.com/natmetab.rss",
           "status_code": 200,
           "error": "",
           "item_count": 8
