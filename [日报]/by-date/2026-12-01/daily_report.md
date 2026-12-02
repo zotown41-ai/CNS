@@ -1,7 +1,7 @@
 ﻿# 文献追踪日报｜2026-12-01
 
 - 正式论文与综述：8 条 · 重点研究：0 条 · 期刊覆盖：11/11
-- 有摘要：0 · 仅摘要摘录：0 · 仅期刊导读：7 · 正文待补：1 · 类型待核（未收录）：2
+- 有摘要：0 · 仅摘要摘录：1 · 仅期刊导读：7 · 正文待补：0 · 类型待核（未收录）：2
 - 期刊覆盖指已成功读取 feed，不代表当天发文收全。
 - 追踪主题：免疫代谢、代谢表观调控、单细胞算法、单细胞图谱、流感、HSV、H1N1、肺损伤、肺组织修复、皮肤免疫
 
@@ -10,6 +10,15 @@
 - 本期没有已核实类型、命中主题且有可读内容的条目。
 
 ## 其他研究与综述
+
+### Nature（1）
+
+#### 掺孔与掺电子的无限层铜氧化物超导体 / Hole- and electron-doped infinite-layer cuprate superconductors
+- Nature · 2026-12-01 · 有摘要摘录
+- 作者：Fengzhe Wang, Yueying Li, Heng Wang, Lizhi Xu, Xianfeng Wu, Lixiang Xu, Guangdi Zhou, Jin-Feng Jia, Peng Li, Haoliang Huang, Qi-Kun Xue, Zhuoyu Chen
+- 论文摘要摘录（PubMed 摘要 · 中文摘译）：从那些复杂的电荷储存层结构中提炼出CuO2超导平面所蕴含的物理本质，是高温超导研究领域面临的一项关键挑战。1–3
+- 英文原文：Distilling the intrinsic physics of the superconducting CuO2 plane from the complexities of charge-reservoir layers is a defining challenge in high-temperature superconductivity1-3.
+- [查看来源](<https://www.nature.com/articles/s41586-026-11486-4>)
 
 ### Nature methods（6）
 
@@ -62,11 +71,3 @@
 - 期刊导读（期刊 RSS · 中文译文）：这篇综述为临床应用、即时检测以及家庭使用场景中的一锅法CRISPR诊断平台的选型、优化与开发提供了指导。它根据世界卫生组织的REASSURED框架，对比了各种反应体系的设计、样本处理方法、信号检测方式以及这些技术的成熟度等级。
 - 英文原文：This Review guides the selection, optimization and development of one-pot CRISPR diagnostic platforms for clinical, point-of-care and at-home use. It compares reaction architectures, sample-handling strategies, signal readout modalities and technology readiness levels with the WHO REASSURED framework
 - [查看来源](<https://www.nature.com/articles/s41596-026-01456-5>)
-
-## 待补详情
-
-#### 掺孔与掺电子的无限层铜氧化物超导体 / Hole- and electron-doped infinite-layer cuprate superconductors
-- Nature · 2026-12-01 · 待补详情
-- 作者：Fengzhe Wang, Yueying Li, Heng Wang, Lizhi Xu, Xianfeng Wu, Lixiang Xu, Guangdi Zhou, Jin-Feng Jia, Peng Li, Haoliang Huang, Qi-Kun Xue, Zhuoyu Chen
-- 补查未成功，可稍后重试
-- [查看来源](<https://www.nature.com/articles/s41586-026-11486-4>)
