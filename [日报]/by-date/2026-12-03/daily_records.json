@@ -3,9 +3,11 @@
   "presentation_version": "daily-reader-8",
   "detail_quality": {
     "total": 1,
-    "readable": 0,
-    "pending": 1,
-    "readable_sources": {}
+    "readable": 1,
+    "pending": 0,
+    "readable_sources": {
+      "pubmed_retry_abstract": 1
+    }
   },
   "task": "paper-overview-extractor-rss",
   "status": "success",
@@ -121,11 +123,20 @@
           "source_types": [],
           "match_evidence": [],
           "publisher_detail": {
-            "status": "unavailable",
-            "url": "https://www.nature.com/articles/s41586-026-11500-9"
+            "status": "found",
+            "kind": "pubmed_retry_abstract",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43132409/",
+            "text": "Substitution patterns in pyridines are typically established either during heteroarene assembly or through functionalization of pre-existing substrates.1-6 Direct conversion of a constitutional pyridine isomer into another has remained largely unexplored because it would require access to reactive intermediates capable of reorganizing the aromatic…",
+            "method": "publisher_excerpt",
+            "language": "en",
+            "content_types": [
+              "Journal Article"
+            ],
+            "text_zh": "吡啶类化合物中的取代基构型通常是在杂环化合物的合成过程中形成的，或者通过对现有的底物进行功能化修饰来获得的。1-6 将一种结构固定的吡啶异构体直接转化为另一种异构体这一过程至今仍鲜有研究，因为这需要使用那些能够重新排列芳香环结构的活性中间体……"
           },
           "verified_content_types": [
-            "Article"
+            "Article",
+            "Journal Article"
           ],
           "content_type_evidence": [
             {
@@ -134,14 +145,14 @@
               "source": "https://www.nature.com/nature/articles"
             }
           ],
-          "primary_summary": "",
-          "primary_summary_source": "none",
-          "primary_summary_language": "none",
-          "preferred_summary_source": "none",
-          "primary_summary_raw": "",
-          "primary_summary_zh": "",
+          "primary_summary": "吡啶类化合物中的取代基构型通常是在杂环化合物的合成过程中形成的，或者通过对现有的底物进行功能化修饰来获得的。1-6 将一种结构固定的吡啶异构体直接转化为另一种异构体这一过程至今仍鲜有研究，因为这需要使用那些能够重新排列芳香环结构的活性中间体……",
+          "primary_summary_source": "pubmed_retry_abstract",
+          "primary_summary_language": "zh",
+          "preferred_summary_source": "pubmed_retry_abstract",
+          "primary_summary_raw": "Substitution patterns in pyridines are typically established either during heteroarene assembly or through functionalization of pre-existing substrates.1-6 Direct conversion of a constitutional pyridine isomer into another has remained largely unexplored because it would require access to reactive intermediates capable of reorganizing the aromatic…",
+          "primary_summary_zh": "吡啶类化合物中的取代基构型通常是在杂环化合物的合成过程中形成的，或者通过对现有的底物进行功能化修饰来获得的。1-6 将一种结构固定的吡啶异构体直接转化为另一种异构体这一过程至今仍鲜有研究，因为这需要使用那些能够重新排列芳香环结构的活性中间体……",
           "presentation": {
-            "kind": "title_only",
+            "kind": "abstract",
             "admission": "research",
             "title_en": "Photochemical isomerization of alkyl pyridines",
             "title_zh": "",
@@ -153,19 +164,19 @@
               "Daniele Leonori"
             ],
             "date": "2026-12-03",
-            "source": "",
-            "notes_label": "期刊导读",
-            "notes": "",
-            "teaser": "",
-            "source_label": "",
-            "source_method": "",
-            "depth": "pending",
-            "original_notes": "",
+            "source": "pubmed_retry_abstract",
+            "notes_label": "论文摘要摘录",
+            "notes": "吡啶类化合物中的取代基构型通常是在杂环化合物的合成过程中形成的，或者通过对现有的底物进行功能化修饰来获得的。1-6 将一种结构固定的吡啶异构体直接转化为另一种异构体这一过程至今仍鲜有研究，因为这需要使用那些能够重新排列芳香环结构的活性中间体……",
+            "teaser": "吡啶类化合物中的取代基构型通常是在杂环化合物的合成过程中形成的，或者通过对现有的底物进行功能化修饰来获得的。1-6 将一种结构固定的吡啶异构体直接转化为另一种异构体这一过程至今仍鲜有研究，因为这需要使用那些能够重新排列芳香环结构的活性中间体……",
+            "source_label": "PubMed 摘要",
+            "source_method": "publisher_excerpt",
+            "depth": "abstract_excerpt",
+            "original_notes": "Substitution patterns in pyridines are typically established either during heteroarene assembly or through functionalization of pre-existing substrates.1-6 Direct conversion of a constitutional pyridine isomer into another has remained largely unexplored because it would require access to reactive intermediates capable of reorganizing the aromatic…",
             "translation_corrected": false,
             "related_url": "",
-            "pending_reason": "补查未成功，可稍后重试",
-            "notes_language": "",
-            "translation_status": "",
+            "pending_reason": "",
+            "notes_language": "zh",
+            "translation_status": "error",
             "findings": [],
             "findings_language": "",
             "focus": false,
@@ -478,11 +489,20 @@
       "source_types": [],
       "match_evidence": [],
       "publisher_detail": {
-        "status": "unavailable",
-        "url": "https://www.nature.com/articles/s41586-026-11500-9"
+        "status": "found",
+        "kind": "pubmed_retry_abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132409/",
+        "text": "Substitution patterns in pyridines are typically established either during heteroarene assembly or through functionalization of pre-existing substrates.1-6 Direct conversion of a constitutional pyridine isomer into another has remained largely unexplored because it would require access to reactive intermediates capable of reorganizing the aromatic…",
+        "method": "publisher_excerpt",
+        "language": "en",
+        "content_types": [
+          "Journal Article"
+        ],
+        "text_zh": "吡啶类化合物中的取代基构型通常是在杂环化合物的合成过程中形成的，或者通过对现有的底物进行功能化修饰来获得的。1-6 将一种结构固定的吡啶异构体直接转化为另一种异构体这一过程至今仍鲜有研究，因为这需要使用那些能够重新排列芳香环结构的活性中间体……"
       },
       "verified_content_types": [
-        "Article"
+        "Article",
+        "Journal Article"
       ],
       "content_type_evidence": [
         {
@@ -491,14 +511,14 @@
           "source": "https://www.nature.com/nature/articles"
         }
       ],
-      "primary_summary": "",
-      "primary_summary_source": "none",
-      "primary_summary_language": "none",
-      "preferred_summary_source": "none",
-      "primary_summary_raw": "",
-      "primary_summary_zh": "",
+      "primary_summary": "吡啶类化合物中的取代基构型通常是在杂环化合物的合成过程中形成的，或者通过对现有的底物进行功能化修饰来获得的。1-6 将一种结构固定的吡啶异构体直接转化为另一种异构体这一过程至今仍鲜有研究，因为这需要使用那些能够重新排列芳香环结构的活性中间体……",
+      "primary_summary_source": "pubmed_retry_abstract",
+      "primary_summary_language": "zh",
+      "preferred_summary_source": "pubmed_retry_abstract",
+      "primary_summary_raw": "Substitution patterns in pyridines are typically established either during heteroarene assembly or through functionalization of pre-existing substrates.1-6 Direct conversion of a constitutional pyridine isomer into another has remained largely unexplored because it would require access to reactive intermediates capable of reorganizing the aromatic…",
+      "primary_summary_zh": "吡啶类化合物中的取代基构型通常是在杂环化合物的合成过程中形成的，或者通过对现有的底物进行功能化修饰来获得的。1-6 将一种结构固定的吡啶异构体直接转化为另一种异构体这一过程至今仍鲜有研究，因为这需要使用那些能够重新排列芳香环结构的活性中间体……",
       "presentation": {
-        "kind": "title_only",
+        "kind": "abstract",
         "admission": "research",
         "title_en": "Photochemical isomerization of alkyl pyridines",
         "title_zh": "",
@@ -510,19 +530,19 @@
           "Daniele Leonori"
         ],
         "date": "2026-12-03",
-        "source": "",
-        "notes_label": "期刊导读",
-        "notes": "",
-        "teaser": "",
-        "source_label": "",
-        "source_method": "",
-        "depth": "pending",
-        "original_notes": "",
+        "source": "pubmed_retry_abstract",
+        "notes_label": "论文摘要摘录",
+        "notes": "吡啶类化合物中的取代基构型通常是在杂环化合物的合成过程中形成的，或者通过对现有的底物进行功能化修饰来获得的。1-6 将一种结构固定的吡啶异构体直接转化为另一种异构体这一过程至今仍鲜有研究，因为这需要使用那些能够重新排列芳香环结构的活性中间体……",
+        "teaser": "吡啶类化合物中的取代基构型通常是在杂环化合物的合成过程中形成的，或者通过对现有的底物进行功能化修饰来获得的。1-6 将一种结构固定的吡啶异构体直接转化为另一种异构体这一过程至今仍鲜有研究，因为这需要使用那些能够重新排列芳香环结构的活性中间体……",
+        "source_label": "PubMed 摘要",
+        "source_method": "publisher_excerpt",
+        "depth": "abstract_excerpt",
+        "original_notes": "Substitution patterns in pyridines are typically established either during heteroarene assembly or through functionalization of pre-existing substrates.1-6 Direct conversion of a constitutional pyridine isomer into another has remained largely unexplored because it would require access to reactive intermediates capable of reorganizing the aromatic…",
         "translation_corrected": false,
         "related_url": "",
-        "pending_reason": "补查未成功，可稍后重试",
-        "notes_language": "",
-        "translation_status": "",
+        "pending_reason": "",
+        "notes_language": "zh",
+        "translation_status": "error",
         "findings": [],
         "findings_language": "",
         "focus": false,
@@ -537,7 +557,7 @@
     "research": 1,
     "review": 0,
     "excluded": 0,
-    "unconfirmed": 1
+    "unconfirmed": 0
   },
   "type_lookup": {
     "checked": 1,
@@ -550,9 +570,9 @@
   },
   "reader_coverage": {
     "abstract": 0,
-    "abstract_excerpt": 0,
+    "abstract_excerpt": 1,
     "journal_note": 0,
-    "pending": 1,
+    "pending": 0,
     "type_unconfirmed": 1
   },
   "focus_abstract_lookup": {
@@ -561,5 +581,20 @@
     "unavailable": 0,
     "no_abstract": 0,
     "type_conflict": 0
-  }
+  },
+  "initial_type_screening": {
+    "research": 1,
+    "review": 0,
+    "excluded": 0,
+    "unconfirmed": 1
+  },
+  "type_screening_scope": "records_in_revised_archive",
+  "detail_revisions": [
+    {
+      "kind": "automatic_detail_retry",
+      "run_date": "2026-12-05",
+      "records_recovered": 1,
+      "abstracts_upgraded": 0
+    }
+  ]
 }

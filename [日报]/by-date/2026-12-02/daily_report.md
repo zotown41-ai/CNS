@@ -1,7 +1,7 @@
 ﻿# 文献追踪日报｜2026-12-02
 
-- 正式论文与综述：23 条 · 重点研究：0 条 · 期刊覆盖：11/11
-- 有摘要：4 · 仅摘要摘录：0 · 仅期刊导读：19 · 正文待补：0 · 类型待核（未收录）：7
+- 正式论文与综述：24 条 · 重点研究：0 条 · 期刊覆盖：11/11
+- 有摘要：5 · 仅摘要摘录：0 · 仅期刊导读：19 · 正文待补：0 · 类型待核（未收录）：6
 - 期刊覆盖指已成功读取 feed，不代表当天发文收全。
 - 追踪主题：免疫代谢、代谢表观调控、单细胞算法、单细胞图谱、流感、HSV、H1N1、肺损伤、肺组织修复、皮肤免疫
 
@@ -11,7 +11,7 @@
 
 ## 其他研究与综述
 
-### Nature（22）
+### Nature（23）
 
 #### 用于模拟蛋白质随时间演变的通用框架 / A general framework for modelling realistic protein evolution in time
 - Nature · 2026-12-02 · 期刊导读
@@ -40,6 +40,13 @@
 - 期刊导读（期刊 RSS · 中文译文）：对微观及宏观生物与非生物因素的量化分析，揭示了这些因素之间的相互作用如何推动刚果盆地某国家公园内的雨林向稀树草原区域扩展。
 - 英文原文：Quantification of fine-scale and large-scale biotic and abiotic factors reveals how their interactions drive rainforest expansion into savannas in a Congo Basin national park
 - [查看来源](<https://www.nature.com/articles/s41586-026-11347-0>)
+
+#### 体内由分子机制诱导产生的反应性星形胶质细胞增生的后果 / Consequences of molecularly induced reactive astrogliosis in vivo
+- Nature · 2026-12-02 · 有摘要
+- 作者：Anna Yu-Szu Huang, Pengxiang Chen, Weihong Ge, Matthias Ollivier, Marta Alonso-Gardón, Ling Wu, Vijaya Pandey, Meifan Chen, James A. Wohlschlegel, Riki Kawaguchi, Aparna Bhaduri, Baljit S. Khakh
+- 论文摘要（出版社摘要 · 中文译文）：星形胶质细胞是一种神经胶质细胞，它们通过一种被称为“反应性星形胶质增生”的复杂生物学过程，与许多人类脑部疾病的发生密切相关1。虽然这种反应性星形胶质增生会改变星形胶质细胞的正常功能，但其具体机制如何导致中枢神经系统功能障碍仍不清楚——因为这一过程总是伴随着某种基础性疾病的发生，因此很难区分因果关系。为了在体内单独研究反应性星形胶质增生的影响，我们采用了一种名为“分子诱导型反应性星形胶质增生”（MIRA）的方法：通过特异性激活星形胶质细胞中负责调节这种增生的酶，从而模拟这一过程。实验结果显示，当纹状体中的星形胶质细胞发生MIRA反应时，mTOR和STAT3信号通路会被激活，蛋白质磷酸化谱会发生变化，GFAP和vimentin等蛋白的表达水平会上升，星形胶质细胞的分子特征也会发生改变，其细胞间的相互作用方式也会被重新调整，最终导致这些细胞出现形态上的肥大及生理功能的变化。患有纹状体MIRA的小鼠表现出神经元活动增强、行动能力增加，但运动表现却会受损；而当在整个大脑范围内诱导这种反应时，会出现更严重的行为障碍，这些症状明显反映了中枢神经系统的功能障碍，同时还会伴随神经免疫信号通路激活、细胞外基质重塑以及突触与代谢相关基因表达下调等分子层面的变化。实验中观察到的星形胶质细胞的这些分子特征，与人类神经退行性疾病的病理表现高度相似。综上所述，我们证明了反应性星形胶质增生这一在许多中枢神经系统疾病发病机制中普遍存在的过程，足以引发一系列分子和细胞层面的变化、神经回路功能障碍以及行为障碍。所揭示的这些机制，为针对多种中枢神经系统疾病寻找治疗策略和靶点提供了重要线索。
+- 英文原文：Astrocytes are glial cells that, through a complex cell biological response called reactive astrogliosis, are implicated in many human brain disorders1. Astrogliosis alters the functions of astrocytes, but how it contributes to central nervous system (CNS) dysfunction remains unclear. This is because the process invariably occurs alongside an underlying disease, which makes it difficult to disentangle cause and consequence. Here, to isolate the effects of reactive astrogliosis in vivo, we used astrocyte-specific expression of leucine-zipper-bearing kinase, a positive regulator of reactive astrogliosis2,3,4, in an approach we term molecularly induced reactive astrogliosis (MIRA). Striatal MIRA activated mTOR and STAT3 pathways, altered the phosphoproteome, upregulated GFAP and vimentin, triggered reactive-astrocyte molecular signatures, reconfigured astrocyte cell–cell interactions and led to morphological hypertrophy and physiological changes in astrocytes. Mice with striatal MIRA showed increased neuronal activity and ambulation, and impaired motor performance. Brain-wide MIRA—used as a model of diffuse neuroinflammation—induced further behavioural deficits that were indicative of CNS dysfunction, with accompanying molecular alterations related to heightened neuroimmune signalling, extracellular matrix remodelling and the downregulation of synaptic and metabolic gene programs. The molecular signatures of astrocytes with MIRA overlapped with those seen in human neurodegenerative disorders. In summary, we show that reactive astrogliosis—a process that is common to the pathogenesis of many CNS disorders—is sufficient to drive some molecular and cellular changes, neural circuit dysfunctions and behavioural deficits that accompany disease. The mechanisms uncovered could identify therapeutic strategies and targets for several CNS diseases.
+- [查看来源](<https://www.nature.com/articles/s41586-026-11316-7>)
 
 #### 多巴胺带来的奖励信号会通过后续试验中的信息更新来帮助个体调整动作的时机。 / Dopamine reward transients calibrate movement timing via next-trial updates
 - Nature · 2026-12-02 · 有摘要

@@ -2,12 +2,12 @@
   "schema_version": "1.1",
   "presentation_version": "daily-reader-8",
   "detail_quality": {
-    "total": 23,
-    "readable": 23,
+    "total": 24,
+    "readable": 24,
     "pending": 0,
     "readable_sources": {
       "rss": 19,
-      "publisher_abstract": 4
+      "publisher_abstract": 5
     }
   },
   "task": "paper-overview-extractor-rss",
@@ -49,9 +49,9 @@
   },
   "summary": {
     "journal_count": 11,
-    "paper_count": 23,
+    "paper_count": 24,
     "pubmed_enriched_count": 0,
-    "llm_enhanced_count": 23,
+    "llm_enhanced_count": 24,
     "llm_google_fallback_count": 0
   },
   "journals": [
@@ -77,7 +77,7 @@
         "Filtered non-paper items by papers-only rule: 46"
       ],
       "collection_status": "collected",
-      "paper_count": 22,
+      "paper_count": 23,
       "papers": [
         {
           "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
@@ -2590,6 +2590,135 @@
             "matches": [],
             "match_evidence": []
           }
+        },
+        {
+          "title": "Consequences of molecularly induced reactive astrogliosis in vivo",
+          "link": "https://www.nature.com/articles/s41586-026-11316-7",
+          "published_at": "2026-12-02T08:00:00+08:00",
+          "published_date": "2026-12-02",
+          "summary": "Molecularly induced reactive astrogliosis (MIRA) in mouse brains provides an experimental system with which to study reactive astrogliosis, and demonstrates that this process is sufficient to cause molecular, cellular and behavioural changes commonly observed in brain disorders",
+          "authors": [
+            "Anna Yu-Szu Huang",
+            "Pengxiang Chen",
+            "Weihong Ge",
+            "Matthias Ollivier",
+            "Marta Alonso-Gardón",
+            "Ling Wu",
+            "Vijaya Pandey",
+            "Meifan Chen",
+            "James A. Wohlschlegel",
+            "Riki Kawaguchi",
+            "Aparna Bhaduri",
+            "Baljit S. Khakh"
+          ],
+          "doi": "10.1038/s41586-026-11316-7",
+          "journal": "Nature",
+          "source_feed": "https://www.nature.com/nature.rss",
+          "entry_id": "doi:10.1038/s41586-026-11316-7",
+          "pmid": "",
+          "pubmed_url": "",
+          "abstract": "",
+          "affiliations": [],
+          "mesh_terms": [],
+          "paper_keywords": [],
+          "publication_types": [],
+          "pubmed_journal": "",
+          "pubmed_publication_date": "",
+          "pubmed_match_source": "doi",
+          "pubmed_status": "not_found",
+          "pubmed_warning": "No PubMed match found",
+          "llm_title_zh": "体内由分子机制诱导产生的反应性星形胶质细胞增生的后果",
+          "llm_title_bilingual": "体内由分子机制诱导产生的反应性星形胶质细胞增生的后果 / Consequences of molecularly induced reactive astrogliosis in vivo",
+          "llm_research_question_zh": "",
+          "llm_highlights_zh": [],
+          "llm_rss_summary_zh": "",
+          "llm_pubmed_abstract_zh": "",
+          "llm_paper_keywords_zh": [],
+          "llm_publication_types_zh": [],
+          "llm_status": "success",
+          "llm_warning": "",
+          "matched_keywords": [],
+          "keyword_score": 0,
+          "is_new_to_state": true,
+          "source_types": [],
+          "match_evidence": [],
+          "publisher_detail": {
+            "status": "found",
+            "kind": "publisher_abstract",
+            "url": "https://www.nature.com/articles/s41586-026-11316-7",
+            "text": "Astrocytes are glial cells that, through a complex cell biological response called reactive astrogliosis, are implicated in many human brain disorders1. Astrogliosis alters the functions of astrocytes, but how it contributes to central nervous system (CNS) dysfunction remains unclear. This is because the process invariably occurs alongside an underlying disease, which makes it difficult to disentangle cause and consequence. Here, to isolate the effects of reactive astrogliosis in vivo, we used astrocyte-specific expression of leucine-zipper-bearing kinase, a positive regulator of reactive astrogliosis2,3,4, in an approach we term molecularly induced reactive astrogliosis (MIRA). Striatal MIRA activated mTOR and STAT3 pathways, altered the phosphoproteome, upregulated GFAP and vimentin, triggered reactive-astrocyte molecular signatures, reconfigured astrocyte cell–cell interactions and led to morphological hypertrophy and physiological changes in astrocytes. Mice with striatal MIRA showed increased neuronal activity and ambulation, and impaired motor performance. Brain-wide MIRA—used as a model of diffuse neuroinflammation—induced further behavioural deficits that were indicative of CNS dysfunction, with accompanying molecular alterations related to heightened neuroimmune signalling, extracellular matrix remodelling and the downregulation of synaptic and metabolic gene programs. The molecular signatures of astrocytes with MIRA overlapped with those seen in human neurodegenerative disorders. In summary, we show that reactive astrogliosis—a process that is common to the pathogenesis of many CNS disorders—is sufficient to drive some molecular and cellular changes, neural circuit dysfunctions and behavioural deficits that accompany disease. The mechanisms uncovered could identify therapeutic strategies and targets for several CNS diseases.",
+            "method": "source_abstract",
+            "language": "en",
+            "content_types": [
+              "Article",
+              "OriginalPaper",
+              "Open access",
+              "Published: 02 December 2026",
+              "PubMed",
+              "Google Scholar"
+            ],
+            "text_zh": "星形胶质细胞是一种神经胶质细胞，它们通过一种被称为“反应性星形胶质增生”的复杂生物学过程，与许多人类脑部疾病的发生密切相关1。虽然这种反应性星形胶质增生会改变星形胶质细胞的正常功能，但其具体机制如何导致中枢神经系统功能障碍仍不清楚——因为这一过程总是伴随着某种基础性疾病的发生，因此很难区分因果关系。为了在体内单独研究反应性星形胶质增生的影响，我们采用了一种名为“分子诱导型反应性星形胶质增生”（MIRA）的方法：通过特异性激活星形胶质细胞中负责调节这种增生的酶，从而模拟这一过程。实验结果显示，当纹状体中的星形胶质细胞发生MIRA反应时，mTOR和STAT3信号通路会被激活，蛋白质磷酸化谱会发生变化，GFAP和vimentin等蛋白的表达水平会上升，星形胶质细胞的分子特征也会发生改变，其细胞间的相互作用方式也会被重新调整，最终导致这些细胞出现形态上的肥大及生理功能的变化。患有纹状体MIRA的小鼠表现出神经元活动增强、行动能力增加，但运动表现却会受损；而当在整个大脑范围内诱导这种反应时，会出现更严重的行为障碍，这些症状明显反映了中枢神经系统的功能障碍，同时还会伴随神经免疫信号通路激活、细胞外基质重塑以及突触与代谢相关基因表达下调等分子层面的变化。实验中观察到的星形胶质细胞的这些分子特征，与人类神经退行性疾病的病理表现高度相似。综上所述，我们证明了反应性星形胶质增生这一在许多中枢神经系统疾病发病机制中普遍存在的过程，足以引发一系列分子和细胞层面的变化、神经回路功能障碍以及行为障碍。所揭示的这些机制，为针对多种中枢神经系统疾病寻找治疗策略和靶点提供了重要线索。"
+          },
+          "verified_content_types": [
+            "Article",
+            "OriginalPaper",
+            "Open access",
+            "Published: 02 December 2026",
+            "PubMed",
+            "Google Scholar"
+          ],
+          "content_type_evidence": [
+            {
+              "type": "Article",
+              "doi": "10.1038/s41586-026-11316-7",
+              "source": "https://www.nature.com/articles/s41586-026-11316-7"
+            }
+          ],
+          "presentation": {
+            "kind": "abstract",
+            "admission": "research",
+            "title_en": "Consequences of molecularly induced reactive astrogliosis in vivo",
+            "title_zh": "体内由分子机制诱导产生的反应性星形胶质细胞增生的后果",
+            "authors": [
+              "Anna Yu-Szu Huang",
+              "Pengxiang Chen",
+              "Weihong Ge",
+              "Matthias Ollivier",
+              "Marta Alonso-Gardón",
+              "Ling Wu",
+              "Vijaya Pandey",
+              "Meifan Chen",
+              "James A. Wohlschlegel",
+              "Riki Kawaguchi",
+              "Aparna Bhaduri",
+              "Baljit S. Khakh"
+            ],
+            "date": "2026-12-02",
+            "source": "publisher_abstract",
+            "notes_label": "论文摘要",
+            "notes": "星形胶质细胞是一种神经胶质细胞，它们通过一种被称为“反应性星形胶质增生”的复杂生物学过程，与许多人类脑部疾病的发生密切相关1。虽然这种反应性星形胶质增生会改变星形胶质细胞的正常功能，但其具体机制如何导致中枢神经系统功能障碍仍不清楚——因为这一过程总是伴随着某种基础性疾病的发生，因此很难区分因果关系。为了在体内单独研究反应性星形胶质增生的影响，我们采用了一种名为“分子诱导型反应性星形胶质增生”（MIRA）的方法：通过特异性激活星形胶质细胞中负责调节这种增生的酶，从而模拟这一过程。实验结果显示，当纹状体中的星形胶质细胞发生MIRA反应时，mTOR和STAT3信号通路会被激活，蛋白质磷酸化谱会发生变化，GFAP和vimentin等蛋白的表达水平会上升，星形胶质细胞的分子特征也会发生改变，其细胞间的相互作用方式也会被重新调整，最终导致这些细胞出现形态上的肥大及生理功能的变化。患有纹状体MIRA的小鼠表现出神经元活动增强、行动能力增加，但运动表现却会受损；而当在整个大脑范围内诱导这种反应时，会出现更严重的行为障碍，这些症状明显反映了中枢神经系统的功能障碍，同时还会伴随神经免疫信号通路激活、细胞外基质重塑以及突触与代谢相关基因表达下调等分子层面的变化。实验中观察到的星形胶质细胞的这些分子特征，与人类神经退行性疾病的病理表现高度相似。综上所述，我们证明了反应性星形胶质增生这一在许多中枢神经系统疾病发病机制中普遍存在的过程，足以引发一系列分子和细胞层面的变化、神经回路功能障碍以及行为障碍。所揭示的这些机制，为针对多种中枢神经系统疾病寻找治疗策略和靶点提供了重要线索。",
+            "teaser": "星形胶质细胞是一种神经胶质细胞，它们通过一种被称为“反应性星形胶质增生”的复杂生物学过程，与许多人类脑部疾病的发生密切相关1。 虽然这种反应性星形胶质增生会改变星形胶质细胞的正常功能，但其具体机制如何导致中枢神经系统功能障碍仍不清楚——因为这一过程总是伴随着某种基础性疾病的发生，因此很难区分因果关系。",
+            "source_label": "出版社摘要",
+            "source_method": "source_abstract",
+            "depth": "abstract",
+            "original_notes": "Astrocytes are glial cells that, through a complex cell biological response called reactive astrogliosis, are implicated in many human brain disorders1. Astrogliosis alters the functions of astrocytes, but how it contributes to central nervous system (CNS) dysfunction remains unclear. This is because the process invariably occurs alongside an underlying disease, which makes it difficult to disentangle cause and consequence. Here, to isolate the effects of reactive astrogliosis in vivo, we used astrocyte-specific expression of leucine-zipper-bearing kinase, a positive regulator of reactive astrogliosis2,3,4, in an approach we term molecularly induced reactive astrogliosis (MIRA). Striatal MIRA activated mTOR and STAT3 pathways, altered the phosphoproteome, upregulated GFAP and vimentin, triggered reactive-astrocyte molecular signatures, reconfigured astrocyte cell–cell interactions and led to morphological hypertrophy and physiological changes in astrocytes. Mice with striatal MIRA showed increased neuronal activity and ambulation, and impaired motor performance. Brain-wide MIRA—used as a model of diffuse neuroinflammation—induced further behavioural deficits that were indicative of CNS dysfunction, with accompanying molecular alterations related to heightened neuroimmune signalling, extracellular matrix remodelling and the downregulation of synaptic and metabolic gene programs. The molecular signatures of astrocytes with MIRA overlapped with those seen in human neurodegenerative disorders. In summary, we show that reactive astrogliosis—a process that is common to the pathogenesis of many CNS disorders—is sufficient to drive some molecular and cellular changes, neural circuit dysfunctions and behavioural deficits that accompany disease. The mechanisms uncovered could identify therapeutic strategies and targets for several CNS diseases.",
+            "translation_corrected": false,
+            "related_url": "",
+            "pending_reason": "",
+            "notes_language": "zh",
+            "translation_status": "success",
+            "findings": [],
+            "findings_language": "",
+            "focus": false,
+            "matches": [],
+            "match_evidence": []
+          },
+          "primary_summary": "星形胶质细胞是一种神经胶质细胞，它们通过一种被称为“反应性星形胶质增生”的复杂生物学过程，与许多人类脑部疾病的发生密切相关1。虽然这种反应性星形胶质增生会改变星形胶质细胞的正常功能，但其具体机制如何导致中枢神经系统功能障碍仍不清楚——因为这一过程总是伴随着某种基础性疾病的发生，因此很难区分因果关系。为了在体内单独研究反应性星形胶质增生的影响，我们采用了一种名为“分子诱导型反应性星形胶质增生”（MIRA）的方法：通过特异性激活星形胶质细胞中负责调节这种增生的酶，从而模拟这一过程。实验结果显示，当纹状体中的星形胶质细胞发生MIRA反应时，mTOR和STAT3信号通路会被激活，蛋白质磷酸化谱会发生变化，GFAP和vimentin等蛋白的表达水平会上升，星形胶质细胞的分子特征也会发生改变，其细胞间的相互作用方式也会被重新调整，最终导致这些细胞出现形态上的肥大及生理功能的变化。患有纹状体MIRA的小鼠表现出神经元活动增强、行动能力增加，但运动表现却会受损；而当在整个大脑范围内诱导这种反应时，会出现更严重的行为障碍，这些症状明显反映了中枢神经系统的功能障碍，同时还会伴随神经免疫信号通路激活、细胞外基质重塑以及突触与代谢相关基因表达下调等分子层面的变化。实验中观察到的星形胶质细胞的这些分子特征，与人类神经退行性疾病的病理表现高度相似。综上所述，我们证明了反应性星形胶质增生这一在许多中枢神经系统疾病发病机制中普遍存在的过程，足以引发一系列分子和细胞层面的变化、神经回路功能障碍以及行为障碍。所揭示的这些机制，为针对多种中枢神经系统疾病寻找治疗策略和靶点提供了重要线索。",
+          "primary_summary_source": "publisher_abstract",
+          "primary_summary_language": "zh",
+          "preferred_summary_source": "publisher_abstract",
+          "primary_summary_raw": "Astrocytes are glial cells that, through a complex cell biological response called reactive astrogliosis, are implicated in many human brain disorders1. Astrogliosis alters the functions of astrocytes, but how it contributes to central nervous system (CNS) dysfunction remains unclear. This is because the process invariably occurs alongside an underlying disease, which makes it difficult to disentangle cause and consequence. Here, to isolate the effects of reactive astrogliosis in vivo, we used astrocyte-specific expression of leucine-zipper-bearing kinase, a positive regulator of reactive astrogliosis2,3,4, in an approach we term molecularly induced reactive astrogliosis (MIRA). Striatal MIRA activated mTOR and STAT3 pathways, altered the phosphoproteome, upregulated GFAP and vimentin, triggered reactive-astrocyte molecular signatures, reconfigured astrocyte cell–cell interactions and led to morphological hypertrophy and physiological changes in astrocytes. Mice with striatal MIRA showed increased neuronal activity and ambulation, and impaired motor performance. Brain-wide MIRA—used as a model of diffuse neuroinflammation—induced further behavioural deficits that were indicative of CNS dysfunction, with accompanying molecular alterations related to heightened neuroimmune signalling, extracellular matrix remodelling and the downregulation of synaptic and metabolic gene programs. The molecular signatures of astrocytes with MIRA overlapped with those seen in human neurodegenerative disorders. In summary, we show that reactive astrogliosis—a process that is common to the pathogenesis of many CNS disorders—is sufficient to drive some molecular and cellular changes, neural circuit dysfunctions and behavioural deficits that accompany disease. The mechanisms uncovered could identify therapeutic strategies and targets for several CNS diseases.",
+          "primary_summary_zh": "星形胶质细胞是一种神经胶质细胞，它们通过一种被称为“反应性星形胶质增生”的复杂生物学过程，与许多人类脑部疾病的发生密切相关1。虽然这种反应性星形胶质增生会改变星形胶质细胞的正常功能，但其具体机制如何导致中枢神经系统功能障碍仍不清楚——因为这一过程总是伴随着某种基础性疾病的发生，因此很难区分因果关系。为了在体内单独研究反应性星形胶质增生的影响，我们采用了一种名为“分子诱导型反应性星形胶质增生”（MIRA）的方法：通过特异性激活星形胶质细胞中负责调节这种增生的酶，从而模拟这一过程。实验结果显示，当纹状体中的星形胶质细胞发生MIRA反应时，mTOR和STAT3信号通路会被激活，蛋白质磷酸化谱会发生变化，GFAP和vimentin等蛋白的表达水平会上升，星形胶质细胞的分子特征也会发生改变，其细胞间的相互作用方式也会被重新调整，最终导致这些细胞出现形态上的肥大及生理功能的变化。患有纹状体MIRA的小鼠表现出神经元活动增强、行动能力增加，但运动表现却会受损；而当在整个大脑范围内诱导这种反应时，会出现更严重的行为障碍，这些症状明显反映了中枢神经系统的功能障碍，同时还会伴随神经免疫信号通路激活、细胞外基质重塑以及突触与代谢相关基因表达下调等分子层面的变化。实验中观察到的星形胶质细胞的这些分子特征，与人类神经退行性疾病的病理表现高度相似。综上所述，我们证明了反应性星形胶质增生这一在许多中枢神经系统疾病发病机制中普遍存在的过程，足以引发一系列分子和细胞层面的变化、神经回路功能障碍以及行为障碍。所揭示的这些机制，为针对多种中枢神经系统疾病寻找治疗策略和靶点提供了重要线索。"
         }
       ]
     },
@@ -5575,15 +5704,144 @@
         "matches": [],
         "match_evidence": []
       }
+    },
+    {
+      "title": "Consequences of molecularly induced reactive astrogliosis in vivo",
+      "link": "https://www.nature.com/articles/s41586-026-11316-7",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "published_date": "2026-12-02",
+      "summary": "Molecularly induced reactive astrogliosis (MIRA) in mouse brains provides an experimental system with which to study reactive astrogliosis, and demonstrates that this process is sufficient to cause molecular, cellular and behavioural changes commonly observed in brain disorders",
+      "authors": [
+        "Anna Yu-Szu Huang",
+        "Pengxiang Chen",
+        "Weihong Ge",
+        "Matthias Ollivier",
+        "Marta Alonso-Gardón",
+        "Ling Wu",
+        "Vijaya Pandey",
+        "Meifan Chen",
+        "James A. Wohlschlegel",
+        "Riki Kawaguchi",
+        "Aparna Bhaduri",
+        "Baljit S. Khakh"
+      ],
+      "doi": "10.1038/s41586-026-11316-7",
+      "journal": "Nature",
+      "source_feed": "https://www.nature.com/nature.rss",
+      "entry_id": "doi:10.1038/s41586-026-11316-7",
+      "pmid": "",
+      "pubmed_url": "",
+      "abstract": "",
+      "affiliations": [],
+      "mesh_terms": [],
+      "paper_keywords": [],
+      "publication_types": [],
+      "pubmed_journal": "",
+      "pubmed_publication_date": "",
+      "pubmed_match_source": "doi",
+      "pubmed_status": "not_found",
+      "pubmed_warning": "No PubMed match found",
+      "llm_title_zh": "体内由分子机制诱导产生的反应性星形胶质细胞增生的后果",
+      "llm_title_bilingual": "体内由分子机制诱导产生的反应性星形胶质细胞增生的后果 / Consequences of molecularly induced reactive astrogliosis in vivo",
+      "llm_research_question_zh": "",
+      "llm_highlights_zh": [],
+      "llm_rss_summary_zh": "",
+      "llm_pubmed_abstract_zh": "",
+      "llm_paper_keywords_zh": [],
+      "llm_publication_types_zh": [],
+      "llm_status": "success",
+      "llm_warning": "",
+      "matched_keywords": [],
+      "keyword_score": 0,
+      "is_new_to_state": true,
+      "source_types": [],
+      "match_evidence": [],
+      "publisher_detail": {
+        "status": "found",
+        "kind": "publisher_abstract",
+        "url": "https://www.nature.com/articles/s41586-026-11316-7",
+        "text": "Astrocytes are glial cells that, through a complex cell biological response called reactive astrogliosis, are implicated in many human brain disorders1. Astrogliosis alters the functions of astrocytes, but how it contributes to central nervous system (CNS) dysfunction remains unclear. This is because the process invariably occurs alongside an underlying disease, which makes it difficult to disentangle cause and consequence. Here, to isolate the effects of reactive astrogliosis in vivo, we used astrocyte-specific expression of leucine-zipper-bearing kinase, a positive regulator of reactive astrogliosis2,3,4, in an approach we term molecularly induced reactive astrogliosis (MIRA). Striatal MIRA activated mTOR and STAT3 pathways, altered the phosphoproteome, upregulated GFAP and vimentin, triggered reactive-astrocyte molecular signatures, reconfigured astrocyte cell–cell interactions and led to morphological hypertrophy and physiological changes in astrocytes. Mice with striatal MIRA showed increased neuronal activity and ambulation, and impaired motor performance. Brain-wide MIRA—used as a model of diffuse neuroinflammation—induced further behavioural deficits that were indicative of CNS dysfunction, with accompanying molecular alterations related to heightened neuroimmune signalling, extracellular matrix remodelling and the downregulation of synaptic and metabolic gene programs. The molecular signatures of astrocytes with MIRA overlapped with those seen in human neurodegenerative disorders. In summary, we show that reactive astrogliosis—a process that is common to the pathogenesis of many CNS disorders—is sufficient to drive some molecular and cellular changes, neural circuit dysfunctions and behavioural deficits that accompany disease. The mechanisms uncovered could identify therapeutic strategies and targets for several CNS diseases.",
+        "method": "source_abstract",
+        "language": "en",
+        "content_types": [
+          "Article",
+          "OriginalPaper",
+          "Open access",
+          "Published: 02 December 2026",
+          "PubMed",
+          "Google Scholar"
+        ],
+        "text_zh": "星形胶质细胞是一种神经胶质细胞，它们通过一种被称为“反应性星形胶质增生”的复杂生物学过程，与许多人类脑部疾病的发生密切相关1。虽然这种反应性星形胶质增生会改变星形胶质细胞的正常功能，但其具体机制如何导致中枢神经系统功能障碍仍不清楚——因为这一过程总是伴随着某种基础性疾病的发生，因此很难区分因果关系。为了在体内单独研究反应性星形胶质增生的影响，我们采用了一种名为“分子诱导型反应性星形胶质增生”（MIRA）的方法：通过特异性激活星形胶质细胞中负责调节这种增生的酶，从而模拟这一过程。实验结果显示，当纹状体中的星形胶质细胞发生MIRA反应时，mTOR和STAT3信号通路会被激活，蛋白质磷酸化谱会发生变化，GFAP和vimentin等蛋白的表达水平会上升，星形胶质细胞的分子特征也会发生改变，其细胞间的相互作用方式也会被重新调整，最终导致这些细胞出现形态上的肥大及生理功能的变化。患有纹状体MIRA的小鼠表现出神经元活动增强、行动能力增加，但运动表现却会受损；而当在整个大脑范围内诱导这种反应时，会出现更严重的行为障碍，这些症状明显反映了中枢神经系统的功能障碍，同时还会伴随神经免疫信号通路激活、细胞外基质重塑以及突触与代谢相关基因表达下调等分子层面的变化。实验中观察到的星形胶质细胞的这些分子特征，与人类神经退行性疾病的病理表现高度相似。综上所述，我们证明了反应性星形胶质增生这一在许多中枢神经系统疾病发病机制中普遍存在的过程，足以引发一系列分子和细胞层面的变化、神经回路功能障碍以及行为障碍。所揭示的这些机制，为针对多种中枢神经系统疾病寻找治疗策略和靶点提供了重要线索。"
+      },
+      "verified_content_types": [
+        "Article",
+        "OriginalPaper",
+        "Open access",
+        "Published: 02 December 2026",
+        "PubMed",
+        "Google Scholar"
+      ],
+      "content_type_evidence": [
+        {
+          "type": "Article",
+          "doi": "10.1038/s41586-026-11316-7",
+          "source": "https://www.nature.com/articles/s41586-026-11316-7"
+        }
+      ],
+      "presentation": {
+        "kind": "abstract",
+        "admission": "research",
+        "title_en": "Consequences of molecularly induced reactive astrogliosis in vivo",
+        "title_zh": "体内由分子机制诱导产生的反应性星形胶质细胞增生的后果",
+        "authors": [
+          "Anna Yu-Szu Huang",
+          "Pengxiang Chen",
+          "Weihong Ge",
+          "Matthias Ollivier",
+          "Marta Alonso-Gardón",
+          "Ling Wu",
+          "Vijaya Pandey",
+          "Meifan Chen",
+          "James A. Wohlschlegel",
+          "Riki Kawaguchi",
+          "Aparna Bhaduri",
+          "Baljit S. Khakh"
+        ],
+        "date": "2026-12-02",
+        "source": "publisher_abstract",
+        "notes_label": "论文摘要",
+        "notes": "星形胶质细胞是一种神经胶质细胞，它们通过一种被称为“反应性星形胶质增生”的复杂生物学过程，与许多人类脑部疾病的发生密切相关1。虽然这种反应性星形胶质增生会改变星形胶质细胞的正常功能，但其具体机制如何导致中枢神经系统功能障碍仍不清楚——因为这一过程总是伴随着某种基础性疾病的发生，因此很难区分因果关系。为了在体内单独研究反应性星形胶质增生的影响，我们采用了一种名为“分子诱导型反应性星形胶质增生”（MIRA）的方法：通过特异性激活星形胶质细胞中负责调节这种增生的酶，从而模拟这一过程。实验结果显示，当纹状体中的星形胶质细胞发生MIRA反应时，mTOR和STAT3信号通路会被激活，蛋白质磷酸化谱会发生变化，GFAP和vimentin等蛋白的表达水平会上升，星形胶质细胞的分子特征也会发生改变，其细胞间的相互作用方式也会被重新调整，最终导致这些细胞出现形态上的肥大及生理功能的变化。患有纹状体MIRA的小鼠表现出神经元活动增强、行动能力增加，但运动表现却会受损；而当在整个大脑范围内诱导这种反应时，会出现更严重的行为障碍，这些症状明显反映了中枢神经系统的功能障碍，同时还会伴随神经免疫信号通路激活、细胞外基质重塑以及突触与代谢相关基因表达下调等分子层面的变化。实验中观察到的星形胶质细胞的这些分子特征，与人类神经退行性疾病的病理表现高度相似。综上所述，我们证明了反应性星形胶质增生这一在许多中枢神经系统疾病发病机制中普遍存在的过程，足以引发一系列分子和细胞层面的变化、神经回路功能障碍以及行为障碍。所揭示的这些机制，为针对多种中枢神经系统疾病寻找治疗策略和靶点提供了重要线索。",
+        "teaser": "星形胶质细胞是一种神经胶质细胞，它们通过一种被称为“反应性星形胶质增生”的复杂生物学过程，与许多人类脑部疾病的发生密切相关1。 虽然这种反应性星形胶质增生会改变星形胶质细胞的正常功能，但其具体机制如何导致中枢神经系统功能障碍仍不清楚——因为这一过程总是伴随着某种基础性疾病的发生，因此很难区分因果关系。",
+        "source_label": "出版社摘要",
+        "source_method": "source_abstract",
+        "depth": "abstract",
+        "original_notes": "Astrocytes are glial cells that, through a complex cell biological response called reactive astrogliosis, are implicated in many human brain disorders1. Astrogliosis alters the functions of astrocytes, but how it contributes to central nervous system (CNS) dysfunction remains unclear. This is because the process invariably occurs alongside an underlying disease, which makes it difficult to disentangle cause and consequence. Here, to isolate the effects of reactive astrogliosis in vivo, we used astrocyte-specific expression of leucine-zipper-bearing kinase, a positive regulator of reactive astrogliosis2,3,4, in an approach we term molecularly induced reactive astrogliosis (MIRA). Striatal MIRA activated mTOR and STAT3 pathways, altered the phosphoproteome, upregulated GFAP and vimentin, triggered reactive-astrocyte molecular signatures, reconfigured astrocyte cell–cell interactions and led to morphological hypertrophy and physiological changes in astrocytes. Mice with striatal MIRA showed increased neuronal activity and ambulation, and impaired motor performance. Brain-wide MIRA—used as a model of diffuse neuroinflammation—induced further behavioural deficits that were indicative of CNS dysfunction, with accompanying molecular alterations related to heightened neuroimmune signalling, extracellular matrix remodelling and the downregulation of synaptic and metabolic gene programs. The molecular signatures of astrocytes with MIRA overlapped with those seen in human neurodegenerative disorders. In summary, we show that reactive astrogliosis—a process that is common to the pathogenesis of many CNS disorders—is sufficient to drive some molecular and cellular changes, neural circuit dysfunctions and behavioural deficits that accompany disease. The mechanisms uncovered could identify therapeutic strategies and targets for several CNS diseases.",
+        "translation_corrected": false,
+        "related_url": "",
+        "pending_reason": "",
+        "notes_language": "zh",
+        "translation_status": "success",
+        "findings": [],
+        "findings_language": "",
+        "focus": false,
+        "matches": [],
+        "match_evidence": []
+      },
+      "primary_summary": "星形胶质细胞是一种神经胶质细胞，它们通过一种被称为“反应性星形胶质增生”的复杂生物学过程，与许多人类脑部疾病的发生密切相关1。虽然这种反应性星形胶质增生会改变星形胶质细胞的正常功能，但其具体机制如何导致中枢神经系统功能障碍仍不清楚——因为这一过程总是伴随着某种基础性疾病的发生，因此很难区分因果关系。为了在体内单独研究反应性星形胶质增生的影响，我们采用了一种名为“分子诱导型反应性星形胶质增生”（MIRA）的方法：通过特异性激活星形胶质细胞中负责调节这种增生的酶，从而模拟这一过程。实验结果显示，当纹状体中的星形胶质细胞发生MIRA反应时，mTOR和STAT3信号通路会被激活，蛋白质磷酸化谱会发生变化，GFAP和vimentin等蛋白的表达水平会上升，星形胶质细胞的分子特征也会发生改变，其细胞间的相互作用方式也会被重新调整，最终导致这些细胞出现形态上的肥大及生理功能的变化。患有纹状体MIRA的小鼠表现出神经元活动增强、行动能力增加，但运动表现却会受损；而当在整个大脑范围内诱导这种反应时，会出现更严重的行为障碍，这些症状明显反映了中枢神经系统的功能障碍，同时还会伴随神经免疫信号通路激活、细胞外基质重塑以及突触与代谢相关基因表达下调等分子层面的变化。实验中观察到的星形胶质细胞的这些分子特征，与人类神经退行性疾病的病理表现高度相似。综上所述，我们证明了反应性星形胶质增生这一在许多中枢神经系统疾病发病机制中普遍存在的过程，足以引发一系列分子和细胞层面的变化、神经回路功能障碍以及行为障碍。所揭示的这些机制，为针对多种中枢神经系统疾病寻找治疗策略和靶点提供了重要线索。",
+      "primary_summary_source": "publisher_abstract",
+      "primary_summary_language": "zh",
+      "preferred_summary_source": "publisher_abstract",
+      "primary_summary_raw": "Astrocytes are glial cells that, through a complex cell biological response called reactive astrogliosis, are implicated in many human brain disorders1. Astrogliosis alters the functions of astrocytes, but how it contributes to central nervous system (CNS) dysfunction remains unclear. This is because the process invariably occurs alongside an underlying disease, which makes it difficult to disentangle cause and consequence. Here, to isolate the effects of reactive astrogliosis in vivo, we used astrocyte-specific expression of leucine-zipper-bearing kinase, a positive regulator of reactive astrogliosis2,3,4, in an approach we term molecularly induced reactive astrogliosis (MIRA). Striatal MIRA activated mTOR and STAT3 pathways, altered the phosphoproteome, upregulated GFAP and vimentin, triggered reactive-astrocyte molecular signatures, reconfigured astrocyte cell–cell interactions and led to morphological hypertrophy and physiological changes in astrocytes. Mice with striatal MIRA showed increased neuronal activity and ambulation, and impaired motor performance. Brain-wide MIRA—used as a model of diffuse neuroinflammation—induced further behavioural deficits that were indicative of CNS dysfunction, with accompanying molecular alterations related to heightened neuroimmune signalling, extracellular matrix remodelling and the downregulation of synaptic and metabolic gene programs. The molecular signatures of astrocytes with MIRA overlapped with those seen in human neurodegenerative disorders. In summary, we show that reactive astrogliosis—a process that is common to the pathogenesis of many CNS disorders—is sufficient to drive some molecular and cellular changes, neural circuit dysfunctions and behavioural deficits that accompany disease. The mechanisms uncovered could identify therapeutic strategies and targets for several CNS diseases.",
+      "primary_summary_zh": "星形胶质细胞是一种神经胶质细胞，它们通过一种被称为“反应性星形胶质增生”的复杂生物学过程，与许多人类脑部疾病的发生密切相关1。虽然这种反应性星形胶质增生会改变星形胶质细胞的正常功能，但其具体机制如何导致中枢神经系统功能障碍仍不清楚——因为这一过程总是伴随着某种基础性疾病的发生，因此很难区分因果关系。为了在体内单独研究反应性星形胶质增生的影响，我们采用了一种名为“分子诱导型反应性星形胶质增生”（MIRA）的方法：通过特异性激活星形胶质细胞中负责调节这种增生的酶，从而模拟这一过程。实验结果显示，当纹状体中的星形胶质细胞发生MIRA反应时，mTOR和STAT3信号通路会被激活，蛋白质磷酸化谱会发生变化，GFAP和vimentin等蛋白的表达水平会上升，星形胶质细胞的分子特征也会发生改变，其细胞间的相互作用方式也会被重新调整，最终导致这些细胞出现形态上的肥大及生理功能的变化。患有纹状体MIRA的小鼠表现出神经元活动增强、行动能力增加，但运动表现却会受损；而当在整个大脑范围内诱导这种反应时，会出现更严重的行为障碍，这些症状明显反映了中枢神经系统的功能障碍，同时还会伴随神经免疫信号通路激活、细胞外基质重塑以及突触与代谢相关基因表达下调等分子层面的变化。实验中观察到的星形胶质细胞的这些分子特征，与人类神经退行性疾病的病理表现高度相似。综上所述，我们证明了反应性星形胶质增生这一在许多中枢神经系统疾病发病机制中普遍存在的过程，足以引发一系列分子和细胞层面的变化、神经回路功能障碍以及行为障碍。所揭示的这些机制，为针对多种中枢神经系统疾病寻找治疗策略和靶点提供了重要线索。"
     }
   ],
   "warnings": [],
   "errors": [],
   "type_screening": {
-    "research": 22,
+    "research": 23,
     "review": 1,
-    "excluded": 4,
-    "unconfirmed": 7
+    "excluded": 0,
+    "unconfirmed": 0
   },
   "type_lookup": {
     "checked": 8,
@@ -5595,11 +5853,11 @@
     }
   },
   "reader_coverage": {
-    "abstract": 4,
+    "abstract": 5,
     "abstract_excerpt": 0,
     "journal_note": 19,
     "pending": 0,
-    "type_unconfirmed": 7
+    "type_unconfirmed": 6
   },
   "focus_abstract_lookup": {
     "attempted": 0,
@@ -5607,5 +5865,20 @@
     "unavailable": 0,
     "no_abstract": 0,
     "type_conflict": 0
-  }
+  },
+  "initial_type_screening": {
+    "research": 22,
+    "review": 1,
+    "excluded": 4,
+    "unconfirmed": 7
+  },
+  "type_screening_scope": "records_in_revised_archive",
+  "detail_revisions": [
+    {
+      "kind": "automatic_type_retry",
+      "run_date": "2026-12-05",
+      "records_recovered": 1,
+      "records_excluded": 0
+    }
+  ]
 }
