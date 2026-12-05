@@ -1,7 +1,7 @@
 ﻿# 文献追踪日报｜2026-12-02
 
-- 正式论文与综述：24 条 · 重点研究：0 条 · 期刊覆盖：11/11
-- 有摘要：5 · 仅摘要摘录：0 · 仅期刊导读：19 · 正文待补：0 · 类型待核（未收录）：6
+- 正式论文与综述：26 条 · 重点研究：0 条 · 期刊覆盖：11/11
+- 有摘要：7 · 仅摘要摘录：0 · 仅期刊导读：19 · 正文待补：0 · 类型待核（未收录）：4
 - 期刊覆盖指已成功读取 feed，不代表当天发文收全。
 - 追踪主题：免疫代谢、代谢表观调控、单细胞算法、单细胞图谱、流感、HSV、H1N1、肺损伤、肺组织修复、皮肤免疫
 
@@ -11,7 +11,14 @@
 
 ## 其他研究与综述
 
-### Nature（23）
+### Nature（25）
+
+#### 大脑皮层在感知肠道内部感觉中的作用机制 / A cortical basis for perception of internal gut sensations
+- Nature · 2026-12-02 · 有摘要
+- 作者：Omer Rafael, Stav Shtiglitz, Juliet Miller, Yael Prilutski, Itay Talpir, Ayal Lavi, Yoav Livneh
+- 论文摘要（出版社摘要 · 中文译文）：内感受是指对体内信号进行感知的能力，这种能力对于大脑与身体的相互作用至关重要，并且会影响情绪、认知及行为1,2,3,4,5。那些潜意识中的体内信号，比如心跳或胃部饱腹感，也可以被提升到意识层面，而这一过程通过练习可以得到改善。研究发现，在多种精神疾病中，内感受能力的受损已成为一种常见的现象2,6,7。然而，我们目前仍缺乏对内感受的神经生物学基础及其如何被意识所感知的深入理解。为此，我们将针对特定内感受初级传入神经的基因研究方法与小鼠的非侵入性光遗传学技术相结合，建立了一个用于研究内感受的定量分析框架。具体而言，我们设计了一种行为实验：让小鼠报告是否能够检测到通过非侵入性光遗传学手段激活的迷走神经机械感觉神经元，从而建立起内感受的心理物理学模型。进一步结合细胞分辨率成像技术及相关操作，我们揭示了岛叶皮层在感知这些体内信号过程中所发挥的神经机制。虽然在不同实验任务中，岛叶皮层都会对感官刺激产生反应，但只有在进行较为复杂的心理物理学测试时，这些感知信息才会被真正编码并形成意识报告；而在简单的检测任务中，则不会出现这种现象。通过对岛叶皮层活动的调控实验，我们发现：尽管岛叶皮层对于将体内信号转化为行为反馈至关重要，但在面对不确定性情境时，它还承担着辅助感知的重要功能。这些研究结果为内感受的神经机制提供了重要线索，也为未来对其他类型的内感受现象进行定量分析奠定了基础。
+- 英文原文：Interoception, the sensing of internal bodily signals, is essential for brain–body interactions and shapes emotion, cognition and behaviour1,2,3,4,5. Subconscious internal signals, including heartbeats or stomach fullness, can rise to conscious awareness, and this process can improve with practice. Disrupted interoception is emerging as a common deficit in diverse psychiatric disorders2,6,7. Nevertheless, we still lack a fundamental understanding of the neurobiological basis of perception and conscious reporting of internal sensations. Here we combine genetic access to specific interoceptive primary afferents with non-invasive optogenetics in mice to establish a quantitative framework for studying internal perception. Specifically, we develop a behavioural task in which mice report detecting non-invasive optogenetic activation of vagal mechanosensory neurons, establishing interoceptive psychophysics. We combine this approach with cellular-resolution imaging and manipulations to reveal the neuronal basis for perception of these internal sensations in the interoceptive insular cortex. While representations of sensory stimuli were consistently observed in insular cortex across different tasks, perceptual reports were encoded only during a more difficult psychophysics task, and not during simple detection. Accordingly, manipulations of insular cortex activity revealed that, although it is generally required for behavioural reports of internal signals, it has an additional role in supporting perception under conditions of uncertainty. These findings reveal a neural basis for perception of internal sensations and provide a blueprint for future quantitative exploration of other interoceptive modalities.
+- [查看来源](<https://www.nature.com/articles/s41586-026-11340-7>)
 
 #### 用于模拟蛋白质随时间演变的通用框架 / A general framework for modelling realistic protein evolution in time
 - Nature · 2026-12-02 · 期刊导读
@@ -40,6 +47,13 @@
 - 期刊导读（期刊 RSS · 中文译文）：对微观及宏观生物与非生物因素的量化分析，揭示了这些因素之间的相互作用如何推动刚果盆地某国家公园内的雨林向稀树草原区域扩展。
 - 英文原文：Quantification of fine-scale and large-scale biotic and abiotic factors reveals how their interactions drive rainforest expansion into savannas in a Congo Basin national park
 - [查看来源](<https://www.nature.com/articles/s41586-026-11347-0>)
+
+#### 冷凝物动态变化促进了METTL3抑制剂的适应性耐药性的形成。 / Condensate dynamics drive adaptive METTL3 inhibitor resistance
+- Nature · 2026-12-02 · 有摘要
+- 作者：Xuejing Yang, Maria Eleftheriou, Eliza Yankova, Isaac Wakiro, Theodore M. Nelson, Shino Murakami, Siân Evans, Emily Batchelor, Kathryn Chang, Joao M. L. Dias, Aspen Pierson, Genevieve Girard, Rhoshini Raghuraman, Evangelia Stamou, Ajay Edakkara, Jingyi Zhang, Judith López-Luis, Ben Topham, Demetrios Aspris, Vidur Tandon, Grace Han, Lydia P. Tsamouri, Hanzhi Luo, James Russell, Maria T. Bejar, Maria P. Alcolea, Muxin Gu, Rupert Öllinger, Malgorzata Gozdecka, Brian J. P. Huntly, Roland Rad, Lina Vasiliauskaitė, Yaara Ofir-Rosenfeld, George S. Vassiliou, Yuanming Cheng, Mansi Arora, Richard C. Centore, Tuomas Knowles, Samie R. Jaffrey, Christopher E. Mason, Oliver Rausch, Shilpi Arora, Konstantinos Tzelepis, Michael G. Kharas
+- 论文摘要（出版社摘要 · 中文译文）：RNA甲基转移酶METTL3会在mRNA上添加N6-甲基腺苷（m6A）修饰，这一机制已成为癌症治疗的新靶点。然而，细胞如何应对m6A甲基化机制的紊乱，以及是什么因素导致肿瘤对METTL3抑制作用产生抗性，目前仍不清楚。通过全基因组范围的CRISPR敏感性及抗性筛选，我们发现核内蛋白YTHDC1是决定癌细胞对METTL3抑制剂反应的关键因子：YTHDC1缺失会显著增强癌细胞对METTL3抑制作用的敏感性，而其过表达则会引发抗性。在敏感的癌细胞模型及患者样本中，METTL3的催化活性被阻断后，YTHDC1形成的凝聚结构会发生改变；而在健康的人类血细胞中，这种凝聚结构依然存在，而那些具有内在抗性的癌细胞则不会发生这种变化。综合运用直接RNA纳米孔检测技术、单核苷酸分辨率的紫外交联免疫沉淀技术以及定量蛋白质组学分析，我们发现：在METTL3抑制剂的作用下，残余的m6A修饰会增强YTHDC1与转录本之间的结合能力，进而促进METTL3、MYC及BCL2相关基因表达的恢复。从治疗角度来看，在临床相关模型中，同时使用新开发的YTHDC1抑制剂或已获批准的BCL2抑制剂venetoclax，能够显著提升METTL3抑制剂的疗效。这些研究结果共同揭示了m6A甲基化机制所具有的适应性重组能力；YTHDC1通路及其形成的凝聚结构，可作为预测METTL3靶向癌症治疗效果的生物标志物，并有助于提高治疗效果。
+- 英文原文：The RNA methyltransferase METTL3 installs N6-methyladenosine (m6A) on mRNA1,2 and is an emerging therapeutic target in cancer3,4,5,6,7,8,9. However, how cells fundamentally and dynamically respond to disruption of the m6A RNA methylation machinery and what drives resistance to the catalytic inhibition of METTL310,11 remains unclear. Here, using genome-wide CRISPR sensitization and resistance screens, we identify the nuclear m6A reader YTHDC1 as a key determinant of METTL3 inhibitor response. YTHDC1 loss markedly sensitizes cancer cells to METTL3 inhibition, whereas its overexpression confers resistance. Catalytic blockade of METTL3 reduces the biophysical dynamics of YTHDC1 condensates in sensitive cancer models and patient samples, whereas healthy human blood cells retain dynamic condensates and intrinsically resistant cancers remain static. Integrated direct RNA nanopore m6A mapping, individual-nucleotide-resolution ultraviolet cross-linking and immunoprecipitation (iCLIP) and quantitative proteomics reveal residual m6A, enhanced YTHDC1 binding on transcripts and YTHDC1-driven restoration of METTL3, MYC and BCL2 programs in response to METTL3 inhibition. Therapeutically, co-targeting with a newly developed YTHDC1 inhibitor or the clinically approved BCL2 inhibitor venetoclax synergistically enhances METTL3-inhibitor efficacy in vitro and in vivo in clinically relevant models. Together, these findings identify an adaptive reorganization of the m6A machinery. The YTHDC1 pathway and its condensate state act as candidate biomarkers and enhancers of therapeutic efficacy in METTL3-targeted cancers.
+- [查看来源](<https://www.nature.com/articles/s41586-026-11357-y>)
 
 #### 体内由分子机制诱导产生的反应性星形胶质细胞增生的后果 / Consequences of molecularly induced reactive astrogliosis in vivo
 - Nature · 2026-12-02 · 有摘要
