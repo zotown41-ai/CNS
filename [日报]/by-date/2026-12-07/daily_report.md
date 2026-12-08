@@ -1,7 +1,7 @@
 ﻿# 文献追踪日报｜2026-12-07
 
 - 正式论文与综述：6 条 · 重点研究：0 条 · 期刊覆盖：11/11
-- 有摘要：0 · 仅摘要摘录：0 · 仅期刊导读：4 · 正文待补：2 · 类型待核（未收录）：4
+- 有摘要：0 · 仅摘要摘录：2 · 仅期刊导读：4 · 正文待补：0 · 类型待核（未收录）：2
 - 期刊覆盖指已成功读取 feed，不代表当天发文收全。
 - 追踪主题：免疫代谢、代谢表观调控、单细胞算法、单细胞图谱、流感、HSV、H1N1、肺损伤、肺组织修复、皮肤免疫
 
@@ -10,6 +10,22 @@
 - 本期没有已核实类型、命中主题且有可读内容的条目。
 
 ## 其他研究与综述
+
+### Nature（2）
+
+#### 模块化、便携式的高端显微镜，适用于实验室内外使用。 / Modular, portable, high-end microscopy inside and outside the lab
+- Nature · 2026-12-07 · 有摘要摘录
+- 作者：Michael Weber, Rory M. Power, Joe Li, Todd Bakken, Kurt R. Weiss, Paul L. Maier, Gesine F. Müller, Mostafa Aakhte, Tabea Quilitz, Carsten Wolff, Kana Ishimatsu, Elizabeth M. Haynes, Ani Michaud, Mette Handberg-Thorsager, Torben Göpel, Jiaye He, Olivier Pourquié, Michel Bagnat, Caroline B. Albertin, Mary C. Halloran, William M. Bement, Kevin W. Eliceiri, Jan Huisken
+- 论文摘要摘录（PubMed 摘要 · 中文摘译）：生物成像技术的进步极大地改变了我们对生命系统的认知，然而，对于许多研究人员来说，使用最先进的显微镜设备仍然是一项难以实现的目标。尤其是那些无法直接进入专业光学实验室的研究人员，或是那些从事非模式生物研究的人员，他们更是面临这一困境。
+- 英文原文：Advances in biological imaging have transformed our understanding of living systems, yet access to state-of-the-art microscopy remains out of reach for many researchers1. This is especially true for those without direct access to specialized optics laboratories or those working with non-model organisms2.
+- [查看来源](<https://www.nature.com/articles/s41586-026-11504-5>)
+
+#### 烯烃通过光化学反应被分解为可用于烷基化反应的试剂 / Photochemical deconstruction of alkenes into alkylating reagents
+- Nature · 2026-12-07 · 有摘要摘录
+- 作者：Xiaohua Luo, Cheng-Long Ji, Jianhua Wu, Chen-Fei Liu, Songge Li, Kian Ping Loh, Ming Joo Koh
+- 论文摘要摘录（PubMed 摘要 · 中文摘译）：碳-碳键的形成是有机合成中的基础性步骤。尽管这一领域取得了显著进展，但通过催化偶联反应引入烷基团的经典方法仍然依赖于C(sp3)杂化的底物，而这些底物存在稳定性差、难以合成以及需要预先活化等缺点2-6。
+- 英文原文：Carbon-carbon (C-C) bond formation is a cornerstone of organic synthesis1. Despite intense developments in this field, the classical paradigm for installing alkyl groups through catalytic cross-coupling still relies on C(sp3)-hybridized substrates that pose challenges such as instability, synthetic inaccessibility and the need for preactivation2-6.
+- [查看来源](<https://www.nature.com/articles/s41586-026-11502-7>)
 
 ### Nature methods（4）
 
@@ -40,17 +56,3 @@
 - 期刊导读（期刊 RSS · 中文译文）：NA-MPNN是一种深度学习模型，它能够设计出与目标三维结构相匹配的核酸序列，并预测蛋白质与DNA之间的结合特异性。
 - 英文原文：NA-MPNN is a deep learning model that designs nucleic acid sequences compatible with target three-dimensional structures and predicts protein–DNA binding specificity
 - [查看来源](<https://www.nature.com/articles/s41592-026-03313-5>)
-
-## 待补详情
-
-#### 模块化、便携式的高端显微镜，适用于实验室内外使用。 / Modular, portable, high-end microscopy inside and outside the lab
-- Nature · 2026-12-07 · 待补详情
-- 作者：Michael Weber, Rory M. Power, Joe Li, Todd Bakken, Kurt R. Weiss, Paul L. Maier, Gesine F. Müller, Mostafa Aakhte, Tabea Quilitz, Carsten Wolff, Kana Ishimatsu, Elizabeth M. Haynes, Ani Michaud, Mette Handberg-Thorsager, Torben Göpel, Jiaye He, Olivier Pourquié, Michel Bagnat, Caroline B. Albertin, Mary C. Halloran, William M. Bement, Kevin W. Eliceiri, Jan Huisken
-- 补查未成功，可稍后重试
-- [查看来源](<https://www.nature.com/articles/s41586-026-11504-5>)
-
-#### 烯烃通过光化学反应被分解为可用于烷基化反应的试剂 / Photochemical deconstruction of alkenes into alkylating reagents
-- Nature · 2026-12-07 · 待补详情
-- 作者：Xiaohua Luo, Cheng-Long Ji, Jianhua Wu, Chen-Fei Liu, Songge Li, Kian Ping Loh, Ming Joo Koh
-- 补查未成功，可稍后重试
-- [查看来源](<https://www.nature.com/articles/s41586-026-11502-7>)

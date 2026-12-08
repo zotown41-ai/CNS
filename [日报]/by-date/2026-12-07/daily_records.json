@@ -3,9 +3,10 @@
   "presentation_version": "daily-reader-8",
   "detail_quality": {
     "total": 6,
-    "readable": 4,
-    "pending": 2,
+    "readable": 6,
+    "pending": 0,
     "readable_sources": {
+      "pubmed_retry_abstract": 2,
       "rss": 4
     }
   },
@@ -125,11 +126,20 @@
           "source_types": [],
           "match_evidence": [],
           "publisher_detail": {
-            "status": "unavailable",
-            "url": "https://www.nature.com/articles/s41586-026-11502-7"
+            "status": "found",
+            "kind": "pubmed_retry_abstract",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43148978/",
+            "text": "Carbon-carbon (C-C) bond formation is a cornerstone of organic synthesis1. Despite intense developments in this field, the classical paradigm for installing alkyl groups through catalytic cross-coupling still relies on C(sp3)-hybridized substrates that pose challenges such as instability, synthetic inaccessibility and the need for preactivation2-6.",
+            "method": "publisher_excerpt",
+            "language": "en",
+            "content_types": [
+              "Journal Article"
+            ],
+            "text_zh": "碳-碳键的形成是有机合成中的基础性步骤。尽管这一领域取得了显著进展，但通过催化偶联反应引入烷基团的经典方法仍然依赖于C(sp3)杂化的底物，而这些底物存在稳定性差、难以合成以及需要预先活化等缺点2-6。"
           },
           "verified_content_types": [
-            "Article"
+            "Article",
+            "Journal Article"
           ],
           "content_type_evidence": [
             {
@@ -138,14 +148,14 @@
               "source": "https://www.nature.com/nature/articles"
             }
           ],
-          "primary_summary": "",
-          "primary_summary_source": "none",
-          "primary_summary_language": "none",
-          "preferred_summary_source": "none",
-          "primary_summary_raw": "",
-          "primary_summary_zh": "",
+          "primary_summary": "碳-碳键的形成是有机合成中的基础性步骤。尽管这一领域取得了显著进展，但通过催化偶联反应引入烷基团的经典方法仍然依赖于C(sp3)杂化的底物，而这些底物存在稳定性差、难以合成以及需要预先活化等缺点2-6。",
+          "primary_summary_source": "pubmed_retry_abstract",
+          "primary_summary_language": "zh",
+          "preferred_summary_source": "pubmed_retry_abstract",
+          "primary_summary_raw": "Carbon-carbon (C-C) bond formation is a cornerstone of organic synthesis1. Despite intense developments in this field, the classical paradigm for installing alkyl groups through catalytic cross-coupling still relies on C(sp3)-hybridized substrates that pose challenges such as instability, synthetic inaccessibility and the need for preactivation2-6.",
+          "primary_summary_zh": "碳-碳键的形成是有机合成中的基础性步骤。尽管这一领域取得了显著进展，但通过催化偶联反应引入烷基团的经典方法仍然依赖于C(sp3)杂化的底物，而这些底物存在稳定性差、难以合成以及需要预先活化等缺点2-6。",
           "presentation": {
-            "kind": "title_only",
+            "kind": "abstract",
             "admission": "research",
             "title_en": "Photochemical deconstruction of alkenes into alkylating reagents",
             "title_zh": "烯烃通过光化学反应被分解为可用于烷基化反应的试剂",
@@ -159,18 +169,18 @@
               "Ming Joo Koh"
             ],
             "date": "2026-12-07",
-            "source": "",
-            "notes_label": "期刊导读",
-            "notes": "",
-            "teaser": "",
-            "source_label": "",
-            "source_method": "",
-            "depth": "pending",
-            "original_notes": "",
+            "source": "pubmed_retry_abstract",
+            "notes_label": "论文摘要摘录",
+            "notes": "碳-碳键的形成是有机合成中的基础性步骤。尽管这一领域取得了显著进展，但通过催化偶联反应引入烷基团的经典方法仍然依赖于C(sp3)杂化的底物，而这些底物存在稳定性差、难以合成以及需要预先活化等缺点2-6。",
+            "teaser": "碳-碳键的形成是有机合成中的基础性步骤。尽管这一领域取得了显著进展，但通过催化偶联反应引入烷基团的经典方法仍然依赖于C(sp3)杂化的底物，而这些底物存在稳定性差、难以合成以及需要预先活化等缺点2-6。",
+            "source_label": "PubMed 摘要",
+            "source_method": "publisher_excerpt",
+            "depth": "abstract_excerpt",
+            "original_notes": "Carbon-carbon (C-C) bond formation is a cornerstone of organic synthesis1. Despite intense developments in this field, the classical paradigm for installing alkyl groups through catalytic cross-coupling still relies on C(sp3)-hybridized substrates that pose challenges such as instability, synthetic inaccessibility and the need for preactivation2-6.",
             "translation_corrected": false,
             "related_url": "",
-            "pending_reason": "补查未成功，可稍后重试",
-            "notes_language": "",
+            "pending_reason": "",
+            "notes_language": "zh",
             "translation_status": "success",
             "findings": [],
             "findings_language": "",
@@ -242,11 +252,20 @@
           "source_types": [],
           "match_evidence": [],
           "publisher_detail": {
-            "status": "unavailable",
-            "url": "https://www.nature.com/articles/s41586-026-11504-5"
+            "status": "found",
+            "kind": "pubmed_retry_abstract",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43148979/",
+            "text": "Advances in biological imaging have transformed our understanding of living systems, yet access to state-of-the-art microscopy remains out of reach for many researchers1. This is especially true for those without direct access to specialized optics laboratories or those working with non-model organisms2.",
+            "method": "publisher_excerpt",
+            "language": "en",
+            "content_types": [
+              "Journal Article"
+            ],
+            "text_zh": "生物成像技术的进步极大地改变了我们对生命系统的认知，然而，对于许多研究人员来说，使用最先进的显微镜设备仍然是一项难以实现的目标。尤其是那些无法直接进入专业光学实验室的研究人员，或是那些从事非模式生物研究的人员，他们更是面临这一困境。"
           },
           "verified_content_types": [
-            "Article"
+            "Article",
+            "Journal Article"
           ],
           "content_type_evidence": [
             {
@@ -255,14 +274,14 @@
               "source": "https://www.nature.com/nature/articles"
             }
           ],
-          "primary_summary": "",
-          "primary_summary_source": "none",
-          "primary_summary_language": "none",
-          "preferred_summary_source": "none",
-          "primary_summary_raw": "",
-          "primary_summary_zh": "",
+          "primary_summary": "生物成像技术的进步极大地改变了我们对生命系统的认知，然而，对于许多研究人员来说，使用最先进的显微镜设备仍然是一项难以实现的目标。尤其是那些无法直接进入专业光学实验室的研究人员，或是那些从事非模式生物研究的人员，他们更是面临这一困境。",
+          "primary_summary_source": "pubmed_retry_abstract",
+          "primary_summary_language": "zh",
+          "preferred_summary_source": "pubmed_retry_abstract",
+          "primary_summary_raw": "Advances in biological imaging have transformed our understanding of living systems, yet access to state-of-the-art microscopy remains out of reach for many researchers1. This is especially true for those without direct access to specialized optics laboratories or those working with non-model organisms2.",
+          "primary_summary_zh": "生物成像技术的进步极大地改变了我们对生命系统的认知，然而，对于许多研究人员来说，使用最先进的显微镜设备仍然是一项难以实现的目标。尤其是那些无法直接进入专业光学实验室的研究人员，或是那些从事非模式生物研究的人员，他们更是面临这一困境。",
           "presentation": {
-            "kind": "title_only",
+            "kind": "abstract",
             "admission": "research",
             "title_en": "Modular, portable, high-end microscopy inside and outside the lab",
             "title_zh": "模块化、便携式的高端显微镜，适用于实验室内外使用。",
@@ -292,18 +311,18 @@
               "Jan Huisken"
             ],
             "date": "2026-12-07",
-            "source": "",
-            "notes_label": "期刊导读",
-            "notes": "",
-            "teaser": "",
-            "source_label": "",
-            "source_method": "",
-            "depth": "pending",
-            "original_notes": "",
+            "source": "pubmed_retry_abstract",
+            "notes_label": "论文摘要摘录",
+            "notes": "生物成像技术的进步极大地改变了我们对生命系统的认知，然而，对于许多研究人员来说，使用最先进的显微镜设备仍然是一项难以实现的目标。尤其是那些无法直接进入专业光学实验室的研究人员，或是那些从事非模式生物研究的人员，他们更是面临这一困境。",
+            "teaser": "生物成像技术的进步极大地改变了我们对生命系统的认知，然而，对于许多研究人员来说，使用最先进的显微镜设备仍然是一项难以实现的目标。尤其是那些无法直接进入专业光学实验室的研究人员，或是那些从事非模式生物研究的人员，他们更是面临这一困境。",
+            "source_label": "PubMed 摘要",
+            "source_method": "publisher_excerpt",
+            "depth": "abstract_excerpt",
+            "original_notes": "Advances in biological imaging have transformed our understanding of living systems, yet access to state-of-the-art microscopy remains out of reach for many researchers1. This is especially true for those without direct access to specialized optics laboratories or those working with non-model organisms2.",
             "translation_corrected": false,
             "related_url": "",
-            "pending_reason": "补查未成功，可稍后重试",
-            "notes_language": "",
+            "pending_reason": "",
+            "notes_language": "zh",
             "translation_status": "success",
             "findings": [],
             "findings_language": "",
@@ -1056,11 +1075,20 @@
       "source_types": [],
       "match_evidence": [],
       "publisher_detail": {
-        "status": "unavailable",
-        "url": "https://www.nature.com/articles/s41586-026-11502-7"
+        "status": "found",
+        "kind": "pubmed_retry_abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148978/",
+        "text": "Carbon-carbon (C-C) bond formation is a cornerstone of organic synthesis1. Despite intense developments in this field, the classical paradigm for installing alkyl groups through catalytic cross-coupling still relies on C(sp3)-hybridized substrates that pose challenges such as instability, synthetic inaccessibility and the need for preactivation2-6.",
+        "method": "publisher_excerpt",
+        "language": "en",
+        "content_types": [
+          "Journal Article"
+        ],
+        "text_zh": "碳-碳键的形成是有机合成中的基础性步骤。尽管这一领域取得了显著进展，但通过催化偶联反应引入烷基团的经典方法仍然依赖于C(sp3)杂化的底物，而这些底物存在稳定性差、难以合成以及需要预先活化等缺点2-6。"
       },
       "verified_content_types": [
-        "Article"
+        "Article",
+        "Journal Article"
       ],
       "content_type_evidence": [
         {
@@ -1069,14 +1097,14 @@
           "source": "https://www.nature.com/nature/articles"
         }
       ],
-      "primary_summary": "",
-      "primary_summary_source": "none",
-      "primary_summary_language": "none",
-      "preferred_summary_source": "none",
-      "primary_summary_raw": "",
-      "primary_summary_zh": "",
+      "primary_summary": "碳-碳键的形成是有机合成中的基础性步骤。尽管这一领域取得了显著进展，但通过催化偶联反应引入烷基团的经典方法仍然依赖于C(sp3)杂化的底物，而这些底物存在稳定性差、难以合成以及需要预先活化等缺点2-6。",
+      "primary_summary_source": "pubmed_retry_abstract",
+      "primary_summary_language": "zh",
+      "preferred_summary_source": "pubmed_retry_abstract",
+      "primary_summary_raw": "Carbon-carbon (C-C) bond formation is a cornerstone of organic synthesis1. Despite intense developments in this field, the classical paradigm for installing alkyl groups through catalytic cross-coupling still relies on C(sp3)-hybridized substrates that pose challenges such as instability, synthetic inaccessibility and the need for preactivation2-6.",
+      "primary_summary_zh": "碳-碳键的形成是有机合成中的基础性步骤。尽管这一领域取得了显著进展，但通过催化偶联反应引入烷基团的经典方法仍然依赖于C(sp3)杂化的底物，而这些底物存在稳定性差、难以合成以及需要预先活化等缺点2-6。",
       "presentation": {
-        "kind": "title_only",
+        "kind": "abstract",
         "admission": "research",
         "title_en": "Photochemical deconstruction of alkenes into alkylating reagents",
         "title_zh": "烯烃通过光化学反应被分解为可用于烷基化反应的试剂",
@@ -1090,18 +1118,18 @@
           "Ming Joo Koh"
         ],
         "date": "2026-12-07",
-        "source": "",
-        "notes_label": "期刊导读",
-        "notes": "",
-        "teaser": "",
-        "source_label": "",
-        "source_method": "",
-        "depth": "pending",
-        "original_notes": "",
+        "source": "pubmed_retry_abstract",
+        "notes_label": "论文摘要摘录",
+        "notes": "碳-碳键的形成是有机合成中的基础性步骤。尽管这一领域取得了显著进展，但通过催化偶联反应引入烷基团的经典方法仍然依赖于C(sp3)杂化的底物，而这些底物存在稳定性差、难以合成以及需要预先活化等缺点2-6。",
+        "teaser": "碳-碳键的形成是有机合成中的基础性步骤。尽管这一领域取得了显著进展，但通过催化偶联反应引入烷基团的经典方法仍然依赖于C(sp3)杂化的底物，而这些底物存在稳定性差、难以合成以及需要预先活化等缺点2-6。",
+        "source_label": "PubMed 摘要",
+        "source_method": "publisher_excerpt",
+        "depth": "abstract_excerpt",
+        "original_notes": "Carbon-carbon (C-C) bond formation is a cornerstone of organic synthesis1. Despite intense developments in this field, the classical paradigm for installing alkyl groups through catalytic cross-coupling still relies on C(sp3)-hybridized substrates that pose challenges such as instability, synthetic inaccessibility and the need for preactivation2-6.",
         "translation_corrected": false,
         "related_url": "",
-        "pending_reason": "补查未成功，可稍后重试",
-        "notes_language": "",
+        "pending_reason": "",
+        "notes_language": "zh",
         "translation_status": "success",
         "findings": [],
         "findings_language": "",
@@ -1273,11 +1301,20 @@
       "source_types": [],
       "match_evidence": [],
       "publisher_detail": {
-        "status": "unavailable",
-        "url": "https://www.nature.com/articles/s41586-026-11504-5"
+        "status": "found",
+        "kind": "pubmed_retry_abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148979/",
+        "text": "Advances in biological imaging have transformed our understanding of living systems, yet access to state-of-the-art microscopy remains out of reach for many researchers1. This is especially true for those without direct access to specialized optics laboratories or those working with non-model organisms2.",
+        "method": "publisher_excerpt",
+        "language": "en",
+        "content_types": [
+          "Journal Article"
+        ],
+        "text_zh": "生物成像技术的进步极大地改变了我们对生命系统的认知，然而，对于许多研究人员来说，使用最先进的显微镜设备仍然是一项难以实现的目标。尤其是那些无法直接进入专业光学实验室的研究人员，或是那些从事非模式生物研究的人员，他们更是面临这一困境。"
       },
       "verified_content_types": [
-        "Article"
+        "Article",
+        "Journal Article"
       ],
       "content_type_evidence": [
         {
@@ -1286,14 +1323,14 @@
           "source": "https://www.nature.com/nature/articles"
         }
       ],
-      "primary_summary": "",
-      "primary_summary_source": "none",
-      "primary_summary_language": "none",
-      "preferred_summary_source": "none",
-      "primary_summary_raw": "",
-      "primary_summary_zh": "",
+      "primary_summary": "生物成像技术的进步极大地改变了我们对生命系统的认知，然而，对于许多研究人员来说，使用最先进的显微镜设备仍然是一项难以实现的目标。尤其是那些无法直接进入专业光学实验室的研究人员，或是那些从事非模式生物研究的人员，他们更是面临这一困境。",
+      "primary_summary_source": "pubmed_retry_abstract",
+      "primary_summary_language": "zh",
+      "preferred_summary_source": "pubmed_retry_abstract",
+      "primary_summary_raw": "Advances in biological imaging have transformed our understanding of living systems, yet access to state-of-the-art microscopy remains out of reach for many researchers1. This is especially true for those without direct access to specialized optics laboratories or those working with non-model organisms2.",
+      "primary_summary_zh": "生物成像技术的进步极大地改变了我们对生命系统的认知，然而，对于许多研究人员来说，使用最先进的显微镜设备仍然是一项难以实现的目标。尤其是那些无法直接进入专业光学实验室的研究人员，或是那些从事非模式生物研究的人员，他们更是面临这一困境。",
       "presentation": {
-        "kind": "title_only",
+        "kind": "abstract",
         "admission": "research",
         "title_en": "Modular, portable, high-end microscopy inside and outside the lab",
         "title_zh": "模块化、便携式的高端显微镜，适用于实验室内外使用。",
@@ -1323,18 +1360,18 @@
           "Jan Huisken"
         ],
         "date": "2026-12-07",
-        "source": "",
-        "notes_label": "期刊导读",
-        "notes": "",
-        "teaser": "",
-        "source_label": "",
-        "source_method": "",
-        "depth": "pending",
-        "original_notes": "",
+        "source": "pubmed_retry_abstract",
+        "notes_label": "论文摘要摘录",
+        "notes": "生物成像技术的进步极大地改变了我们对生命系统的认知，然而，对于许多研究人员来说，使用最先进的显微镜设备仍然是一项难以实现的目标。尤其是那些无法直接进入专业光学实验室的研究人员，或是那些从事非模式生物研究的人员，他们更是面临这一困境。",
+        "teaser": "生物成像技术的进步极大地改变了我们对生命系统的认知，然而，对于许多研究人员来说，使用最先进的显微镜设备仍然是一项难以实现的目标。尤其是那些无法直接进入专业光学实验室的研究人员，或是那些从事非模式生物研究的人员，他们更是面临这一困境。",
+        "source_label": "PubMed 摘要",
+        "source_method": "publisher_excerpt",
+        "depth": "abstract_excerpt",
+        "original_notes": "Advances in biological imaging have transformed our understanding of living systems, yet access to state-of-the-art microscopy remains out of reach for many researchers1. This is especially true for those without direct access to specialized optics laboratories or those working with non-model organisms2.",
         "translation_corrected": false,
         "related_url": "",
-        "pending_reason": "补查未成功，可稍后重试",
-        "notes_language": "",
+        "pending_reason": "",
+        "notes_language": "zh",
         "translation_status": "success",
         "findings": [],
         "findings_language": "",
@@ -1685,8 +1722,8 @@
   "type_screening": {
     "research": 6,
     "review": 0,
-    "excluded": 2,
-    "unconfirmed": 4
+    "excluded": 0,
+    "unconfirmed": 0
   },
   "type_lookup": {
     "checked": 4,
@@ -1699,10 +1736,10 @@
   },
   "reader_coverage": {
     "abstract": 0,
-    "abstract_excerpt": 0,
+    "abstract_excerpt": 2,
     "journal_note": 4,
-    "pending": 2,
-    "type_unconfirmed": 4
+    "pending": 0,
+    "type_unconfirmed": 2
   },
   "focus_abstract_lookup": {
     "attempted": 0,
@@ -1710,5 +1747,26 @@
     "unavailable": 0,
     "no_abstract": 0,
     "type_conflict": 0
-  }
+  },
+  "initial_type_screening": {
+    "research": 6,
+    "review": 0,
+    "excluded": 2,
+    "unconfirmed": 4
+  },
+  "type_screening_scope": "records_in_revised_archive",
+  "detail_revisions": [
+    {
+      "kind": "automatic_type_retry",
+      "run_date": "2026-12-09",
+      "records_recovered": 0,
+      "records_excluded": 2
+    },
+    {
+      "kind": "automatic_detail_retry",
+      "run_date": "2026-12-09",
+      "records_recovered": 2,
+      "abstracts_upgraded": 0
+    }
+  ]
 }
