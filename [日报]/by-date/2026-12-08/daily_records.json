@@ -3,9 +3,11 @@
   "presentation_version": "daily-reader-8",
   "detail_quality": {
     "total": 2,
-    "readable": 0,
-    "pending": 2,
-    "readable_sources": {}
+    "readable": 2,
+    "pending": 0,
+    "readable_sources": {
+      "pubmed_retry_abstract": 2
+    }
   },
   "task": "paper-overview-extractor-rss",
   "status": "success",
@@ -119,11 +121,20 @@
           "source_types": [],
           "match_evidence": [],
           "publisher_detail": {
-            "status": "unavailable",
-            "url": "https://www.nature.com/articles/s41586-026-11516-1"
+            "status": "found",
+            "kind": "pubmed_retry_abstract",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43154589/",
+            "text": "Azetidine, a privileged N-containing four-membered heterocycle, has received extensive attention for its unique ability to improve both physicochemical and pharmacokinetic properties of a drug molecule, and as a geometry-defining motif1-6.",
+            "method": "publisher_excerpt",
+            "language": "en",
+            "content_types": [
+              "Journal Article"
+            ],
+            "text_zh": "氮杂环丁烷这种含有氮元素的四元杂环结构，因其能够显著改善药物分子的理化性质及药代动力学特性，同时还能作为决定分子几何结构的关键结构单元，而受到了广泛关注1-6。"
           },
           "verified_content_types": [
-            "Article"
+            "Article",
+            "Journal Article"
           ],
           "content_type_evidence": [
             {
@@ -132,14 +143,14 @@
               "source": "https://www.nature.com/nature/articles"
             }
           ],
-          "primary_summary": "",
-          "primary_summary_source": "none",
-          "primary_summary_language": "none",
-          "preferred_summary_source": "none",
-          "primary_summary_raw": "",
-          "primary_summary_zh": "",
+          "primary_summary": "氮杂环丁烷这种含有氮元素的四元杂环结构，因其能够显著改善药物分子的理化性质及药代动力学特性，同时还能作为决定分子几何结构的关键结构单元，而受到了广泛关注1-6。",
+          "primary_summary_source": "pubmed_retry_abstract",
+          "primary_summary_language": "zh",
+          "preferred_summary_source": "pubmed_retry_abstract",
+          "primary_summary_raw": "Azetidine, a privileged N-containing four-membered heterocycle, has received extensive attention for its unique ability to improve both physicochemical and pharmacokinetic properties of a drug molecule, and as a geometry-defining motif1-6.",
+          "primary_summary_zh": "氮杂环丁烷这种含有氮元素的四元杂环结构，因其能够显著改善药物分子的理化性质及药代动力学特性，同时还能作为决定分子几何结构的关键结构单元，而受到了广泛关注1-6。",
           "presentation": {
-            "kind": "title_only",
+            "kind": "abstract",
             "admission": "research",
             "title_en": "One-step azetidine synthesis by C(sp 3 )–H amination of free amines",
             "title_zh": "通过自由胺的C(sp³)–H氨基化反应实现一步法合成氮杂环丁烷",
@@ -149,18 +160,18 @@
               "Jin-Quan Yu"
             ],
             "date": "2026-12-08",
-            "source": "",
-            "notes_label": "期刊导读",
-            "notes": "",
-            "teaser": "",
-            "source_label": "",
-            "source_method": "",
-            "depth": "pending",
-            "original_notes": "",
+            "source": "pubmed_retry_abstract",
+            "notes_label": "论文摘要摘录",
+            "notes": "氮杂环丁烷这种含有氮元素的四元杂环结构，因其能够显著改善药物分子的理化性质及药代动力学特性，同时还能作为决定分子几何结构的关键结构单元，而受到了广泛关注1-6。",
+            "teaser": "氮杂环丁烷这种含有氮元素的四元杂环结构，因其能够显著改善药物分子的理化性质及药代动力学特性，同时还能作为决定分子几何结构的关键结构单元，而受到了广泛关注1-6。",
+            "source_label": "PubMed 摘要",
+            "source_method": "publisher_excerpt",
+            "depth": "abstract_excerpt",
+            "original_notes": "Azetidine, a privileged N-containing four-membered heterocycle, has received extensive attention for its unique ability to improve both physicochemical and pharmacokinetic properties of a drug molecule, and as a geometry-defining motif1-6.",
             "translation_corrected": false,
             "related_url": "",
-            "pending_reason": "补查未成功，可稍后重试",
-            "notes_language": "",
+            "pending_reason": "",
+            "notes_language": "zh",
             "translation_status": "success",
             "findings": [],
             "findings_language": "",
@@ -260,11 +271,20 @@
           "source_types": [],
           "match_evidence": [],
           "publisher_detail": {
-            "status": "unavailable",
-            "url": "https://www.nature.com/articles/s41586-026-11510-7"
+            "status": "found",
+            "kind": "pubmed_retry_abstract",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43154588/",
+            "text": "Modern computer systems rely on syslog1, a universal protocol that records critical events across heterogeneous infrastructure. Medicine's rapidly growing AI stack has no equivalent.",
+            "method": "publisher_excerpt",
+            "language": "en",
+            "content_types": [
+              "Journal Article"
+            ],
+            "text_zh": "现代计算机系统依赖于 syslog这一通用协议，该协议能够记录各种异构基础设施中的关键事件。然而，在医学领域迅速发展的人工智能技术体系中，并不存在类似的机制或工具。"
           },
           "verified_content_types": [
-            "Article"
+            "Article",
+            "Journal Article"
           ],
           "content_type_evidence": [
             {
@@ -273,14 +293,14 @@
               "source": "https://www.nature.com/nature/articles"
             }
           ],
-          "primary_summary": "",
-          "primary_summary_source": "none",
-          "primary_summary_language": "none",
-          "preferred_summary_source": "none",
-          "primary_summary_raw": "",
-          "primary_summary_zh": "",
+          "primary_summary": "现代计算机系统依赖于 syslog这一通用协议，该协议能够记录各种异构基础设施中的关键事件。然而，在医学领域迅速发展的人工智能技术体系中，并不存在类似的机制或工具。",
+          "primary_summary_source": "pubmed_retry_abstract",
+          "primary_summary_language": "zh",
+          "preferred_summary_source": "pubmed_retry_abstract",
+          "primary_summary_raw": "Modern computer systems rely on syslog1, a universal protocol that records critical events across heterogeneous infrastructure. Medicine's rapidly growing AI stack has no equivalent.",
+          "primary_summary_zh": "现代计算机系统依赖于 syslog这一通用协议，该协议能够记录各种异构基础设施中的关键事件。然而，在医学领域迅速发展的人工智能技术体系中，并不存在类似的机制或工具。",
           "presentation": {
-            "kind": "title_only",
+            "kind": "abstract",
             "admission": "research",
             "title_en": "A universal log for medical AI",
             "title_zh": "适用于所有医疗人工智能系统的通用日志系统",
@@ -338,18 +358,18 @@
               "Marinka Zitnik"
             ],
             "date": "2026-12-08",
-            "source": "",
-            "notes_label": "期刊导读",
-            "notes": "",
-            "teaser": "",
-            "source_label": "",
-            "source_method": "",
-            "depth": "pending",
-            "original_notes": "",
+            "source": "pubmed_retry_abstract",
+            "notes_label": "论文摘要摘录",
+            "notes": "现代计算机系统依赖于 syslog这一通用协议，该协议能够记录各种异构基础设施中的关键事件。然而，在医学领域迅速发展的人工智能技术体系中，并不存在类似的机制或工具。",
+            "teaser": "现代计算机系统依赖于 syslog这一通用协议，该协议能够记录各种异构基础设施中的关键事件。然而，在医学领域迅速发展的人工智能技术体系中，并不存在类似的机制或工具。",
+            "source_label": "PubMed 摘要",
+            "source_method": "publisher_excerpt",
+            "depth": "abstract_excerpt",
+            "original_notes": "Modern computer systems rely on syslog1, a universal protocol that records critical events across heterogeneous infrastructure. Medicine's rapidly growing AI stack has no equivalent.",
             "translation_corrected": false,
             "related_url": "",
-            "pending_reason": "补查未成功，可稍后重试",
-            "notes_language": "",
+            "pending_reason": "",
+            "notes_language": "zh",
             "translation_status": "success",
             "findings": [],
             "findings_language": "",
@@ -661,11 +681,20 @@
       "source_types": [],
       "match_evidence": [],
       "publisher_detail": {
-        "status": "unavailable",
-        "url": "https://www.nature.com/articles/s41586-026-11516-1"
+        "status": "found",
+        "kind": "pubmed_retry_abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43154589/",
+        "text": "Azetidine, a privileged N-containing four-membered heterocycle, has received extensive attention for its unique ability to improve both physicochemical and pharmacokinetic properties of a drug molecule, and as a geometry-defining motif1-6.",
+        "method": "publisher_excerpt",
+        "language": "en",
+        "content_types": [
+          "Journal Article"
+        ],
+        "text_zh": "氮杂环丁烷这种含有氮元素的四元杂环结构，因其能够显著改善药物分子的理化性质及药代动力学特性，同时还能作为决定分子几何结构的关键结构单元，而受到了广泛关注1-6。"
       },
       "verified_content_types": [
-        "Article"
+        "Article",
+        "Journal Article"
       ],
       "content_type_evidence": [
         {
@@ -674,14 +703,14 @@
           "source": "https://www.nature.com/nature/articles"
         }
       ],
-      "primary_summary": "",
-      "primary_summary_source": "none",
-      "primary_summary_language": "none",
-      "preferred_summary_source": "none",
-      "primary_summary_raw": "",
-      "primary_summary_zh": "",
+      "primary_summary": "氮杂环丁烷这种含有氮元素的四元杂环结构，因其能够显著改善药物分子的理化性质及药代动力学特性，同时还能作为决定分子几何结构的关键结构单元，而受到了广泛关注1-6。",
+      "primary_summary_source": "pubmed_retry_abstract",
+      "primary_summary_language": "zh",
+      "preferred_summary_source": "pubmed_retry_abstract",
+      "primary_summary_raw": "Azetidine, a privileged N-containing four-membered heterocycle, has received extensive attention for its unique ability to improve both physicochemical and pharmacokinetic properties of a drug molecule, and as a geometry-defining motif1-6.",
+      "primary_summary_zh": "氮杂环丁烷这种含有氮元素的四元杂环结构，因其能够显著改善药物分子的理化性质及药代动力学特性，同时还能作为决定分子几何结构的关键结构单元，而受到了广泛关注1-6。",
       "presentation": {
-        "kind": "title_only",
+        "kind": "abstract",
         "admission": "research",
         "title_en": "One-step azetidine synthesis by C(sp 3 )–H amination of free amines",
         "title_zh": "通过自由胺的C(sp³)–H氨基化反应实现一步法合成氮杂环丁烷",
@@ -691,18 +720,18 @@
           "Jin-Quan Yu"
         ],
         "date": "2026-12-08",
-        "source": "",
-        "notes_label": "期刊导读",
-        "notes": "",
-        "teaser": "",
-        "source_label": "",
-        "source_method": "",
-        "depth": "pending",
-        "original_notes": "",
+        "source": "pubmed_retry_abstract",
+        "notes_label": "论文摘要摘录",
+        "notes": "氮杂环丁烷这种含有氮元素的四元杂环结构，因其能够显著改善药物分子的理化性质及药代动力学特性，同时还能作为决定分子几何结构的关键结构单元，而受到了广泛关注1-6。",
+        "teaser": "氮杂环丁烷这种含有氮元素的四元杂环结构，因其能够显著改善药物分子的理化性质及药代动力学特性，同时还能作为决定分子几何结构的关键结构单元，而受到了广泛关注1-6。",
+        "source_label": "PubMed 摘要",
+        "source_method": "publisher_excerpt",
+        "depth": "abstract_excerpt",
+        "original_notes": "Azetidine, a privileged N-containing four-membered heterocycle, has received extensive attention for its unique ability to improve both physicochemical and pharmacokinetic properties of a drug molecule, and as a geometry-defining motif1-6.",
         "translation_corrected": false,
         "related_url": "",
-        "pending_reason": "补查未成功，可稍后重试",
-        "notes_language": "",
+        "pending_reason": "",
+        "notes_language": "zh",
         "translation_status": "success",
         "findings": [],
         "findings_language": "",
@@ -802,11 +831,20 @@
       "source_types": [],
       "match_evidence": [],
       "publisher_detail": {
-        "status": "unavailable",
-        "url": "https://www.nature.com/articles/s41586-026-11510-7"
+        "status": "found",
+        "kind": "pubmed_retry_abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43154588/",
+        "text": "Modern computer systems rely on syslog1, a universal protocol that records critical events across heterogeneous infrastructure. Medicine's rapidly growing AI stack has no equivalent.",
+        "method": "publisher_excerpt",
+        "language": "en",
+        "content_types": [
+          "Journal Article"
+        ],
+        "text_zh": "现代计算机系统依赖于 syslog这一通用协议，该协议能够记录各种异构基础设施中的关键事件。然而，在医学领域迅速发展的人工智能技术体系中，并不存在类似的机制或工具。"
       },
       "verified_content_types": [
-        "Article"
+        "Article",
+        "Journal Article"
       ],
       "content_type_evidence": [
         {
@@ -815,14 +853,14 @@
           "source": "https://www.nature.com/nature/articles"
         }
       ],
-      "primary_summary": "",
-      "primary_summary_source": "none",
-      "primary_summary_language": "none",
-      "preferred_summary_source": "none",
-      "primary_summary_raw": "",
-      "primary_summary_zh": "",
+      "primary_summary": "现代计算机系统依赖于 syslog这一通用协议，该协议能够记录各种异构基础设施中的关键事件。然而，在医学领域迅速发展的人工智能技术体系中，并不存在类似的机制或工具。",
+      "primary_summary_source": "pubmed_retry_abstract",
+      "primary_summary_language": "zh",
+      "preferred_summary_source": "pubmed_retry_abstract",
+      "primary_summary_raw": "Modern computer systems rely on syslog1, a universal protocol that records critical events across heterogeneous infrastructure. Medicine's rapidly growing AI stack has no equivalent.",
+      "primary_summary_zh": "现代计算机系统依赖于 syslog这一通用协议，该协议能够记录各种异构基础设施中的关键事件。然而，在医学领域迅速发展的人工智能技术体系中，并不存在类似的机制或工具。",
       "presentation": {
-        "kind": "title_only",
+        "kind": "abstract",
         "admission": "research",
         "title_en": "A universal log for medical AI",
         "title_zh": "适用于所有医疗人工智能系统的通用日志系统",
@@ -880,18 +918,18 @@
           "Marinka Zitnik"
         ],
         "date": "2026-12-08",
-        "source": "",
-        "notes_label": "期刊导读",
-        "notes": "",
-        "teaser": "",
-        "source_label": "",
-        "source_method": "",
-        "depth": "pending",
-        "original_notes": "",
+        "source": "pubmed_retry_abstract",
+        "notes_label": "论文摘要摘录",
+        "notes": "现代计算机系统依赖于 syslog这一通用协议，该协议能够记录各种异构基础设施中的关键事件。然而，在医学领域迅速发展的人工智能技术体系中，并不存在类似的机制或工具。",
+        "teaser": "现代计算机系统依赖于 syslog这一通用协议，该协议能够记录各种异构基础设施中的关键事件。然而，在医学领域迅速发展的人工智能技术体系中，并不存在类似的机制或工具。",
+        "source_label": "PubMed 摘要",
+        "source_method": "publisher_excerpt",
+        "depth": "abstract_excerpt",
+        "original_notes": "Modern computer systems rely on syslog1, a universal protocol that records critical events across heterogeneous infrastructure. Medicine's rapidly growing AI stack has no equivalent.",
         "translation_corrected": false,
         "related_url": "",
-        "pending_reason": "补查未成功，可稍后重试",
-        "notes_language": "",
+        "pending_reason": "",
+        "notes_language": "zh",
         "translation_status": "success",
         "findings": [],
         "findings_language": "",
@@ -906,8 +944,8 @@
   "type_screening": {
     "research": 2,
     "review": 0,
-    "excluded": 3,
-    "unconfirmed": 2
+    "excluded": 0,
+    "unconfirmed": 0
   },
   "type_lookup": {
     "checked": 2,
@@ -920,9 +958,9 @@
   },
   "reader_coverage": {
     "abstract": 0,
-    "abstract_excerpt": 0,
+    "abstract_excerpt": 2,
     "journal_note": 0,
-    "pending": 2,
+    "pending": 0,
     "type_unconfirmed": 2
   },
   "focus_abstract_lookup": {
@@ -931,5 +969,20 @@
     "unavailable": 0,
     "no_abstract": 0,
     "type_conflict": 0
-  }
+  },
+  "initial_type_screening": {
+    "research": 2,
+    "review": 0,
+    "excluded": 3,
+    "unconfirmed": 2
+  },
+  "type_screening_scope": "records_in_revised_archive",
+  "detail_revisions": [
+    {
+      "kind": "automatic_detail_retry",
+      "run_date": "2026-12-10",
+      "records_recovered": 2,
+      "abstracts_upgraded": 0
+    }
+  ]
 }
