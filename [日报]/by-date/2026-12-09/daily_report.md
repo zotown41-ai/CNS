@@ -1,7 +1,7 @@
 ﻿# 文献追踪日报｜2026-12-09
 
-- 正式论文与综述：28 条 · 重点研究：0 条 · 期刊覆盖：11/11
-- 有摘要：5 · 仅摘要摘录：0 · 仅期刊导读：23 · 正文待补：0 · 类型待核（未收录）：5
+- 正式论文与综述：29 条 · 重点研究：0 条 · 期刊覆盖：11/11
+- 有摘要：6 · 仅摘要摘录：0 · 仅期刊导读：23 · 正文待补：0 · 类型待核（未收录）：4
 - 期刊覆盖指已成功读取 feed，不代表当天发文收全。
 - 追踪主题：免疫代谢、代谢表观调控、单细胞算法、单细胞图谱、流感、HSV、H1N1、肺损伤、肺组织修复、皮肤免疫
 
@@ -11,7 +11,7 @@
 
 ## 其他研究与综述
 
-### Nature（26）
+### Nature（27）
 
 #### 与年龄相关的cGAS–STING信号通路的激活会抑制小胶质细胞清除淀粉样蛋白的能力。 / Age-dependent cGAS–STING activation impairs microglial amyloid clearance
 - Nature · 2026-12-09 · 期刊导读
@@ -19,6 +19,13 @@
 - 期刊导读（期刊 RSS · 中文译文）：cGAS–STING–MEF2C调控轴将与衰老相关的先天免疫信号通路与小胶质细胞清除淀粉样蛋白-β的能力下降联系起来；在阿尔茨海默病模型中，针对这一调控轴进行干预能够恢复小胶质细胞的保护性功能。
 - 英文原文：A cGAS–STING–MEF2C regulatory axis links ageing-associated innate immune signalling to impaired clearance of microglial amyloid-β, and targeting cGAS–STING restores protective microglial function in models of Alzheimer’s disease
 - [查看来源](<https://www.nature.com/articles/s41586-026-11362-1>)
+
+#### AMOC 减弱不太可能在气候变暖的情况下为欧洲大部分地区降温 / AMOC weakening unlikely to cool large parts of Europe in a warming climate
+- Nature · 2026-12-09 · 有摘要
+- 作者：Eduardo Alastrué de Asenjo, Felix Schaumann
+- 论文摘要（出版社摘要 · 中文译文）：大西洋经向翻转环流 (AMOC) 调节地球的热量传输，预计会随着气候变暖而减弱1,2。 AMOC 减弱的一个广泛讨论的影响是欧洲降温3、4、5。然而，现有研究对于 AMOC 引起的降温和整个欧洲全球变暖的综合温度效应提供的证据有限。在这里，我们表明，本世纪末 AMOC 的减弱不太可能使大多数欧洲地区的气温降至工业化前水平以下。使用 72 个新的单模型地球系统模拟（淡水冲洗和不同的人为强迫），我们发现额外的 AMOC 减弱对欧洲气温产生显着的线性且与情景无关的影响。这使我们能够推断本世纪末 AMOC 减弱的程度，这将使特定欧洲地区在不同程度的全球变暖下降温。欧洲大部分地区只能在低排放情景和 AMOC 大幅减弱的情况下冷却至工业化前温度以下，超出 CMIP6（耦合模型比较项目第 6 阶段）模型预测的幅度。然而，爱尔兰和英国在 AMOC 中度疲软（35-50%）的情况下可能已经面临净降温。多模型扩展表明，导致区域净冷却的 AMOC 减弱幅度表现出比 AMOC 冷却敏感性差异所显示的更强的模型间一致性，为更有针对性地讨论 AMOC 减弱给定情景的具体影响铺平了道路。
+- 英文原文：The Atlantic Meridional Overturning Circulation (AMOC) regulates Earth’s heat transport and is projected to weaken in a warming climate1,2. A widely discussed impact of AMOC weakening is European cooling3,4,5. However, existing research provides limited evidence on the combined temperature effect of AMOC-induced cooling and global warming across Europe. Here we show that end-of-century AMOC weakening is unlikely to cool most European regions below preindustrial temperatures. Using 72 new single-model Earth system simulations with freshwater hosing alongside different anthropogenic forcings, we find a remarkably linear and scenario-independent effect of additional AMOC weakening on European temperatures. This allows us to infer the end-of-century magnitude of AMOC weakening that would cool a given European region under different levels of global warming. Large parts of Europe could only cool to below preindustrial temperatures in low-emissions scenarios and with high AMOC weakening, beyond the magnitudes projected by CMIP6 (Coupled Model Intercomparison Project Phase 6) models. Ireland and Britain, however, could face net cooling already at medium AMOC weakening (35–50%). A multi-model extension indicates that the magnitudes of AMOC weakening leading to regional net cooling exhibit stronger inter-model agreement than differences in AMOC cooling sensitivities suggest, paving the way for a more targeted discussion of the concrete impacts of a given scenario of AMOC weakening.
+- [查看来源](<https://www.nature.com/articles/s41586-026-11361-2>)
 
 #### 溶液中电子再碰撞过程的阿秒干涉测量技术 / Attosecond interferometry of electron recollision in solutions
 - Nature · 2026-12-09 · 期刊导读

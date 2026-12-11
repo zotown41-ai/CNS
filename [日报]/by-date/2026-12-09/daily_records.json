@@ -2,12 +2,12 @@
   "schema_version": "1.1",
   "presentation_version": "daily-reader-8",
   "detail_quality": {
-    "total": 28,
-    "readable": 28,
+    "total": 29,
+    "readable": 29,
     "pending": 0,
     "readable_sources": {
       "rss": 23,
-      "publisher_abstract": 5
+      "publisher_abstract": 6
     }
   },
   "task": "paper-overview-extractor-rss",
@@ -49,10 +49,10 @@
   },
   "summary": {
     "journal_count": 11,
-    "paper_count": 28,
+    "paper_count": 29,
     "pubmed_enriched_count": 0,
-    "llm_enhanced_count": 28,
-    "llm_google_fallback_count": 0
+    "llm_enhanced_count": 29,
+    "llm_google_fallback_count": 1
   },
   "journals": [
     {
@@ -77,7 +77,7 @@
         "Filtered non-paper items by papers-only rule: 44"
       ],
       "collection_status": "collected",
-      "paper_count": 26,
+      "paper_count": 27,
       "papers": [
         {
           "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
@@ -3343,6 +3343,115 @@
             "matches": [],
             "match_evidence": []
           }
+        },
+        {
+          "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+          "link": "https://www.nature.com/articles/s41586-026-11361-2",
+          "published_at": "2026-12-09T08:00:00+08:00",
+          "published_date": "2026-12-09",
+          "summary": "End-of-century Atlantic Meridional Overturning Circulation weakening is unlikely to cool most European regions below preindustrial temperatures, although Ireland and Britain could experience net cooling under medium weakening",
+          "authors": [
+            "Eduardo Alastrué de Asenjo",
+            "Felix Schaumann"
+          ],
+          "doi": "10.1038/s41586-026-11361-2",
+          "journal": "Nature",
+          "source_feed": "https://www.nature.com/nature.rss",
+          "entry_id": "doi:10.1038/s41586-026-11361-2",
+          "pmid": "",
+          "pubmed_url": "",
+          "abstract": "",
+          "affiliations": [],
+          "mesh_terms": [],
+          "paper_keywords": [],
+          "publication_types": [],
+          "pubmed_journal": "",
+          "pubmed_publication_date": "",
+          "pubmed_match_source": "doi",
+          "pubmed_status": "not_found",
+          "pubmed_warning": "No PubMed match found",
+          "llm_title_zh": "AMOC 减弱不太可能在气候变暖的情况下为欧洲大部分地区降温",
+          "llm_title_bilingual": "AMOC 减弱不太可能在气候变暖的情况下为欧洲大部分地区降温 / AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+          "llm_research_question_zh": "",
+          "llm_highlights_zh": [],
+          "llm_rss_summary_zh": "",
+          "llm_pubmed_abstract_zh": "",
+          "llm_paper_keywords_zh": [],
+          "llm_publication_types_zh": [],
+          "llm_status": "fallback_google",
+          "llm_warning": "Relay failed; used Google Translate fallback.",
+          "matched_keywords": [],
+          "keyword_score": 0,
+          "is_new_to_state": true,
+          "source_types": [],
+          "match_evidence": [],
+          "publisher_detail": {
+            "status": "found",
+            "kind": "publisher_abstract",
+            "url": "https://www.nature.com/articles/s41586-026-11361-2",
+            "text": "The Atlantic Meridional Overturning Circulation (AMOC) regulates Earth’s heat transport and is projected to weaken in a warming climate1,2. A widely discussed impact of AMOC weakening is European cooling3,4,5. However, existing research provides limited evidence on the combined temperature effect of AMOC-induced cooling and global warming across Europe. Here we show that end-of-century AMOC weakening is unlikely to cool most European regions below preindustrial temperatures. Using 72 new single-model Earth system simulations with freshwater hosing alongside different anthropogenic forcings, we find a remarkably linear and scenario-independent effect of additional AMOC weakening on European temperatures. This allows us to infer the end-of-century magnitude of AMOC weakening that would cool a given European region under different levels of global warming. Large parts of Europe could only cool to below preindustrial temperatures in low-emissions scenarios and with high AMOC weakening, beyond the magnitudes projected by CMIP6 (Coupled Model Intercomparison Project Phase 6) models. Ireland and Britain, however, could face net cooling already at medium AMOC weakening (35–50%). A multi-model extension indicates that the magnitudes of AMOC weakening leading to regional net cooling exhibit stronger inter-model agreement than differences in AMOC cooling sensitivities suggest, paving the way for a more targeted discussion of the concrete impacts of a given scenario of AMOC weakening.",
+            "method": "source_abstract",
+            "language": "en",
+            "content_types": [
+              "Article",
+              "OriginalPaper",
+              "Open access",
+              "Published: 09 December 2026",
+              "PubMed",
+              "Google Scholar"
+            ],
+            "text_zh": "大西洋经向翻转环流 (AMOC) 调节地球的热量传输，预计会随着气候变暖而减弱1,2。 AMOC 减弱的一个广泛讨论的影响是欧洲降温3、4、5。然而，现有研究对于 AMOC 引起的降温和整个欧洲全球变暖的综合温度效应提供的证据有限。在这里，我们表明，本世纪末 AMOC 的减弱不太可能使大多数欧洲地区的气温降至工业化前水平以下。使用 72 个新的单模型地球系统模拟（淡水冲洗和不同的人为强迫），我们发现额外的 AMOC 减弱对欧洲气温产生显着的线性且与情景无关的影响。这使我们能够推断本世纪末 AMOC 减弱的程度，这将使特定欧洲地区在不同程度的全球变暖下降温。欧洲大部分地区只能在低排放情景和 AMOC 大幅减弱的情况下冷却至工业化前温度以下，超出 CMIP6（耦合模型比较项目第 6 阶段）模型预测的幅度。然而，爱尔兰和英国在 AMOC 中度疲软（35-50%）的情况下可能已经面临净降温。多模型扩展表明，导致区域净冷却的 AMOC 减弱幅度表现出比 AMOC 冷却敏感性差异所显示的更强的模型间一致性，为更有针对性地讨论 AMOC 减弱给定情景的具体影响铺平了道路。"
+          },
+          "verified_content_types": [
+            "Article",
+            "OriginalPaper",
+            "Open access",
+            "Published: 09 December 2026",
+            "PubMed",
+            "Google Scholar"
+          ],
+          "content_type_evidence": [
+            {
+              "type": "Article",
+              "doi": "10.1038/s41586-026-11361-2",
+              "source": "https://www.nature.com/articles/s41586-026-11361-2"
+            }
+          ],
+          "presentation": {
+            "kind": "abstract",
+            "admission": "research",
+            "title_en": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+            "title_zh": "AMOC 减弱不太可能在气候变暖的情况下为欧洲大部分地区降温",
+            "authors": [
+              "Eduardo Alastrué de Asenjo",
+              "Felix Schaumann"
+            ],
+            "date": "2026-12-09",
+            "source": "publisher_abstract",
+            "notes_label": "论文摘要",
+            "notes": "大西洋经向翻转环流 (AMOC) 调节地球的热量传输，预计会随着气候变暖而减弱1,2。 AMOC 减弱的一个广泛讨论的影响是欧洲降温3、4、5。然而，现有研究对于 AMOC 引起的降温和整个欧洲全球变暖的综合温度效应提供的证据有限。在这里，我们表明，本世纪末 AMOC 的减弱不太可能使大多数欧洲地区的气温降至工业化前水平以下。使用 72 个新的单模型地球系统模拟（淡水冲洗和不同的人为强迫），我们发现额外的 AMOC 减弱对欧洲气温产生显着的线性且与情景无关的影响。这使我们能够推断本世纪末 AMOC 减弱的程度，这将使特定欧洲地区在不同程度的全球变暖下降温。欧洲大部分地区只能在低排放情景和 AMOC 大幅减弱的情况下冷却至工业化前温度以下，超出 CMIP6（耦合模型比较项目第 6 阶段）模型预测的幅度。然而，爱尔兰和英国在 AMOC 中度疲软（35-50%）的情况下可能已经面临净降温。多模型扩展表明，导致区域净冷却的 AMOC 减弱幅度表现出比 AMOC 冷却敏感性差异所显示的更强的模型间一致性，为更有针对性地讨论 AMOC 减弱给定情景的具体影响铺平了道路。",
+            "teaser": "大西洋经向翻转环流 (AMOC) 调节地球的热量传输，预计会随着气候变暖而减弱1,2。 AMOC 减弱的一个广泛讨论的影响是欧洲降温3、4、5。",
+            "source_label": "出版社摘要",
+            "source_method": "source_abstract",
+            "depth": "abstract",
+            "original_notes": "The Atlantic Meridional Overturning Circulation (AMOC) regulates Earth’s heat transport and is projected to weaken in a warming climate1,2. A widely discussed impact of AMOC weakening is European cooling3,4,5. However, existing research provides limited evidence on the combined temperature effect of AMOC-induced cooling and global warming across Europe. Here we show that end-of-century AMOC weakening is unlikely to cool most European regions below preindustrial temperatures. Using 72 new single-model Earth system simulations with freshwater hosing alongside different anthropogenic forcings, we find a remarkably linear and scenario-independent effect of additional AMOC weakening on European temperatures. This allows us to infer the end-of-century magnitude of AMOC weakening that would cool a given European region under different levels of global warming. Large parts of Europe could only cool to below preindustrial temperatures in low-emissions scenarios and with high AMOC weakening, beyond the magnitudes projected by CMIP6 (Coupled Model Intercomparison Project Phase 6) models. Ireland and Britain, however, could face net cooling already at medium AMOC weakening (35–50%). A multi-model extension indicates that the magnitudes of AMOC weakening leading to regional net cooling exhibit stronger inter-model agreement than differences in AMOC cooling sensitivities suggest, paving the way for a more targeted discussion of the concrete impacts of a given scenario of AMOC weakening.",
+            "translation_corrected": false,
+            "related_url": "",
+            "pending_reason": "",
+            "notes_language": "zh",
+            "translation_status": "fallback_google",
+            "findings": [],
+            "findings_language": "",
+            "focus": false,
+            "matches": [],
+            "match_evidence": []
+          },
+          "primary_summary": "大西洋经向翻转环流 (AMOC) 调节地球的热量传输，预计会随着气候变暖而减弱1,2。 AMOC 减弱的一个广泛讨论的影响是欧洲降温3、4、5。然而，现有研究对于 AMOC 引起的降温和整个欧洲全球变暖的综合温度效应提供的证据有限。在这里，我们表明，本世纪末 AMOC 的减弱不太可能使大多数欧洲地区的气温降至工业化前水平以下。使用 72 个新的单模型地球系统模拟（淡水冲洗和不同的人为强迫），我们发现额外的 AMOC 减弱对欧洲气温产生显着的线性且与情景无关的影响。这使我们能够推断本世纪末 AMOC 减弱的程度，这将使特定欧洲地区在不同程度的全球变暖下降温。欧洲大部分地区只能在低排放情景和 AMOC 大幅减弱的情况下冷却至工业化前温度以下，超出 CMIP6（耦合模型比较项目第 6 阶段）模型预测的幅度。然而，爱尔兰和英国在 AMOC 中度疲软（35-50%）的情况下可能已经面临净降温。多模型扩展表明，导致区域净冷却的 AMOC 减弱幅度表现出比 AMOC 冷却敏感性差异所显示的更强的模型间一致性，为更有针对性地讨论 AMOC 减弱给定情景的具体影响铺平了道路。",
+          "primary_summary_source": "publisher_abstract",
+          "primary_summary_language": "zh",
+          "preferred_summary_source": "publisher_abstract",
+          "primary_summary_raw": "The Atlantic Meridional Overturning Circulation (AMOC) regulates Earth’s heat transport and is projected to weaken in a warming climate1,2. A widely discussed impact of AMOC weakening is European cooling3,4,5. However, existing research provides limited evidence on the combined temperature effect of AMOC-induced cooling and global warming across Europe. Here we show that end-of-century AMOC weakening is unlikely to cool most European regions below preindustrial temperatures. Using 72 new single-model Earth system simulations with freshwater hosing alongside different anthropogenic forcings, we find a remarkably linear and scenario-independent effect of additional AMOC weakening on European temperatures. This allows us to infer the end-of-century magnitude of AMOC weakening that would cool a given European region under different levels of global warming. Large parts of Europe could only cool to below preindustrial temperatures in low-emissions scenarios and with high AMOC weakening, beyond the magnitudes projected by CMIP6 (Coupled Model Intercomparison Project Phase 6) models. Ireland and Britain, however, could face net cooling already at medium AMOC weakening (35–50%). A multi-model extension indicates that the magnitudes of AMOC weakening leading to regional net cooling exhibit stronger inter-model agreement than differences in AMOC cooling sensitivities suggest, paving the way for a more targeted discussion of the concrete impacts of a given scenario of AMOC weakening.",
+          "primary_summary_zh": "大西洋经向翻转环流 (AMOC) 调节地球的热量传输，预计会随着气候变暖而减弱1,2。 AMOC 减弱的一个广泛讨论的影响是欧洲降温3、4、5。然而，现有研究对于 AMOC 引起的降温和整个欧洲全球变暖的综合温度效应提供的证据有限。在这里，我们表明，本世纪末 AMOC 的减弱不太可能使大多数欧洲地区的气温降至工业化前水平以下。使用 72 个新的单模型地球系统模拟（淡水冲洗和不同的人为强迫），我们发现额外的 AMOC 减弱对欧洲气温产生显着的线性且与情景无关的影响。这使我们能够推断本世纪末 AMOC 减弱的程度，这将使特定欧洲地区在不同程度的全球变暖下降温。欧洲大部分地区只能在低排放情景和 AMOC 大幅减弱的情况下冷却至工业化前温度以下，超出 CMIP6（耦合模型比较项目第 6 阶段）模型预测的幅度。然而，爱尔兰和英国在 AMOC 中度疲软（35-50%）的情况下可能已经面临净降温。多模型扩展表明，导致区域净冷却的 AMOC 减弱幅度表现出比 AMOC 冷却敏感性差异所显示的更强的模型间一致性，为更有针对性地讨论 AMOC 减弱给定情景的具体影响铺平了道路。"
         }
       ]
     },
@@ -7305,15 +7414,124 @@
         "matches": [],
         "match_evidence": []
       }
+    },
+    {
+      "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+      "link": "https://www.nature.com/articles/s41586-026-11361-2",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "published_date": "2026-12-09",
+      "summary": "End-of-century Atlantic Meridional Overturning Circulation weakening is unlikely to cool most European regions below preindustrial temperatures, although Ireland and Britain could experience net cooling under medium weakening",
+      "authors": [
+        "Eduardo Alastrué de Asenjo",
+        "Felix Schaumann"
+      ],
+      "doi": "10.1038/s41586-026-11361-2",
+      "journal": "Nature",
+      "source_feed": "https://www.nature.com/nature.rss",
+      "entry_id": "doi:10.1038/s41586-026-11361-2",
+      "pmid": "",
+      "pubmed_url": "",
+      "abstract": "",
+      "affiliations": [],
+      "mesh_terms": [],
+      "paper_keywords": [],
+      "publication_types": [],
+      "pubmed_journal": "",
+      "pubmed_publication_date": "",
+      "pubmed_match_source": "doi",
+      "pubmed_status": "not_found",
+      "pubmed_warning": "No PubMed match found",
+      "llm_title_zh": "AMOC 减弱不太可能在气候变暖的情况下为欧洲大部分地区降温",
+      "llm_title_bilingual": "AMOC 减弱不太可能在气候变暖的情况下为欧洲大部分地区降温 / AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+      "llm_research_question_zh": "",
+      "llm_highlights_zh": [],
+      "llm_rss_summary_zh": "",
+      "llm_pubmed_abstract_zh": "",
+      "llm_paper_keywords_zh": [],
+      "llm_publication_types_zh": [],
+      "llm_status": "fallback_google",
+      "llm_warning": "Relay failed; used Google Translate fallback.",
+      "matched_keywords": [],
+      "keyword_score": 0,
+      "is_new_to_state": true,
+      "source_types": [],
+      "match_evidence": [],
+      "publisher_detail": {
+        "status": "found",
+        "kind": "publisher_abstract",
+        "url": "https://www.nature.com/articles/s41586-026-11361-2",
+        "text": "The Atlantic Meridional Overturning Circulation (AMOC) regulates Earth’s heat transport and is projected to weaken in a warming climate1,2. A widely discussed impact of AMOC weakening is European cooling3,4,5. However, existing research provides limited evidence on the combined temperature effect of AMOC-induced cooling and global warming across Europe. Here we show that end-of-century AMOC weakening is unlikely to cool most European regions below preindustrial temperatures. Using 72 new single-model Earth system simulations with freshwater hosing alongside different anthropogenic forcings, we find a remarkably linear and scenario-independent effect of additional AMOC weakening on European temperatures. This allows us to infer the end-of-century magnitude of AMOC weakening that would cool a given European region under different levels of global warming. Large parts of Europe could only cool to below preindustrial temperatures in low-emissions scenarios and with high AMOC weakening, beyond the magnitudes projected by CMIP6 (Coupled Model Intercomparison Project Phase 6) models. Ireland and Britain, however, could face net cooling already at medium AMOC weakening (35–50%). A multi-model extension indicates that the magnitudes of AMOC weakening leading to regional net cooling exhibit stronger inter-model agreement than differences in AMOC cooling sensitivities suggest, paving the way for a more targeted discussion of the concrete impacts of a given scenario of AMOC weakening.",
+        "method": "source_abstract",
+        "language": "en",
+        "content_types": [
+          "Article",
+          "OriginalPaper",
+          "Open access",
+          "Published: 09 December 2026",
+          "PubMed",
+          "Google Scholar"
+        ],
+        "text_zh": "大西洋经向翻转环流 (AMOC) 调节地球的热量传输，预计会随着气候变暖而减弱1,2。 AMOC 减弱的一个广泛讨论的影响是欧洲降温3、4、5。然而，现有研究对于 AMOC 引起的降温和整个欧洲全球变暖的综合温度效应提供的证据有限。在这里，我们表明，本世纪末 AMOC 的减弱不太可能使大多数欧洲地区的气温降至工业化前水平以下。使用 72 个新的单模型地球系统模拟（淡水冲洗和不同的人为强迫），我们发现额外的 AMOC 减弱对欧洲气温产生显着的线性且与情景无关的影响。这使我们能够推断本世纪末 AMOC 减弱的程度，这将使特定欧洲地区在不同程度的全球变暖下降温。欧洲大部分地区只能在低排放情景和 AMOC 大幅减弱的情况下冷却至工业化前温度以下，超出 CMIP6（耦合模型比较项目第 6 阶段）模型预测的幅度。然而，爱尔兰和英国在 AMOC 中度疲软（35-50%）的情况下可能已经面临净降温。多模型扩展表明，导致区域净冷却的 AMOC 减弱幅度表现出比 AMOC 冷却敏感性差异所显示的更强的模型间一致性，为更有针对性地讨论 AMOC 减弱给定情景的具体影响铺平了道路。"
+      },
+      "verified_content_types": [
+        "Article",
+        "OriginalPaper",
+        "Open access",
+        "Published: 09 December 2026",
+        "PubMed",
+        "Google Scholar"
+      ],
+      "content_type_evidence": [
+        {
+          "type": "Article",
+          "doi": "10.1038/s41586-026-11361-2",
+          "source": "https://www.nature.com/articles/s41586-026-11361-2"
+        }
+      ],
+      "presentation": {
+        "kind": "abstract",
+        "admission": "research",
+        "title_en": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+        "title_zh": "AMOC 减弱不太可能在气候变暖的情况下为欧洲大部分地区降温",
+        "authors": [
+          "Eduardo Alastrué de Asenjo",
+          "Felix Schaumann"
+        ],
+        "date": "2026-12-09",
+        "source": "publisher_abstract",
+        "notes_label": "论文摘要",
+        "notes": "大西洋经向翻转环流 (AMOC) 调节地球的热量传输，预计会随着气候变暖而减弱1,2。 AMOC 减弱的一个广泛讨论的影响是欧洲降温3、4、5。然而，现有研究对于 AMOC 引起的降温和整个欧洲全球变暖的综合温度效应提供的证据有限。在这里，我们表明，本世纪末 AMOC 的减弱不太可能使大多数欧洲地区的气温降至工业化前水平以下。使用 72 个新的单模型地球系统模拟（淡水冲洗和不同的人为强迫），我们发现额外的 AMOC 减弱对欧洲气温产生显着的线性且与情景无关的影响。这使我们能够推断本世纪末 AMOC 减弱的程度，这将使特定欧洲地区在不同程度的全球变暖下降温。欧洲大部分地区只能在低排放情景和 AMOC 大幅减弱的情况下冷却至工业化前温度以下，超出 CMIP6（耦合模型比较项目第 6 阶段）模型预测的幅度。然而，爱尔兰和英国在 AMOC 中度疲软（35-50%）的情况下可能已经面临净降温。多模型扩展表明，导致区域净冷却的 AMOC 减弱幅度表现出比 AMOC 冷却敏感性差异所显示的更强的模型间一致性，为更有针对性地讨论 AMOC 减弱给定情景的具体影响铺平了道路。",
+        "teaser": "大西洋经向翻转环流 (AMOC) 调节地球的热量传输，预计会随着气候变暖而减弱1,2。 AMOC 减弱的一个广泛讨论的影响是欧洲降温3、4、5。",
+        "source_label": "出版社摘要",
+        "source_method": "source_abstract",
+        "depth": "abstract",
+        "original_notes": "The Atlantic Meridional Overturning Circulation (AMOC) regulates Earth’s heat transport and is projected to weaken in a warming climate1,2. A widely discussed impact of AMOC weakening is European cooling3,4,5. However, existing research provides limited evidence on the combined temperature effect of AMOC-induced cooling and global warming across Europe. Here we show that end-of-century AMOC weakening is unlikely to cool most European regions below preindustrial temperatures. Using 72 new single-model Earth system simulations with freshwater hosing alongside different anthropogenic forcings, we find a remarkably linear and scenario-independent effect of additional AMOC weakening on European temperatures. This allows us to infer the end-of-century magnitude of AMOC weakening that would cool a given European region under different levels of global warming. Large parts of Europe could only cool to below preindustrial temperatures in low-emissions scenarios and with high AMOC weakening, beyond the magnitudes projected by CMIP6 (Coupled Model Intercomparison Project Phase 6) models. Ireland and Britain, however, could face net cooling already at medium AMOC weakening (35–50%). A multi-model extension indicates that the magnitudes of AMOC weakening leading to regional net cooling exhibit stronger inter-model agreement than differences in AMOC cooling sensitivities suggest, paving the way for a more targeted discussion of the concrete impacts of a given scenario of AMOC weakening.",
+        "translation_corrected": false,
+        "related_url": "",
+        "pending_reason": "",
+        "notes_language": "zh",
+        "translation_status": "fallback_google",
+        "findings": [],
+        "findings_language": "",
+        "focus": false,
+        "matches": [],
+        "match_evidence": []
+      },
+      "primary_summary": "大西洋经向翻转环流 (AMOC) 调节地球的热量传输，预计会随着气候变暖而减弱1,2。 AMOC 减弱的一个广泛讨论的影响是欧洲降温3、4、5。然而，现有研究对于 AMOC 引起的降温和整个欧洲全球变暖的综合温度效应提供的证据有限。在这里，我们表明，本世纪末 AMOC 的减弱不太可能使大多数欧洲地区的气温降至工业化前水平以下。使用 72 个新的单模型地球系统模拟（淡水冲洗和不同的人为强迫），我们发现额外的 AMOC 减弱对欧洲气温产生显着的线性且与情景无关的影响。这使我们能够推断本世纪末 AMOC 减弱的程度，这将使特定欧洲地区在不同程度的全球变暖下降温。欧洲大部分地区只能在低排放情景和 AMOC 大幅减弱的情况下冷却至工业化前温度以下，超出 CMIP6（耦合模型比较项目第 6 阶段）模型预测的幅度。然而，爱尔兰和英国在 AMOC 中度疲软（35-50%）的情况下可能已经面临净降温。多模型扩展表明，导致区域净冷却的 AMOC 减弱幅度表现出比 AMOC 冷却敏感性差异所显示的更强的模型间一致性，为更有针对性地讨论 AMOC 减弱给定情景的具体影响铺平了道路。",
+      "primary_summary_source": "publisher_abstract",
+      "primary_summary_language": "zh",
+      "preferred_summary_source": "publisher_abstract",
+      "primary_summary_raw": "The Atlantic Meridional Overturning Circulation (AMOC) regulates Earth’s heat transport and is projected to weaken in a warming climate1,2. A widely discussed impact of AMOC weakening is European cooling3,4,5. However, existing research provides limited evidence on the combined temperature effect of AMOC-induced cooling and global warming across Europe. Here we show that end-of-century AMOC weakening is unlikely to cool most European regions below preindustrial temperatures. Using 72 new single-model Earth system simulations with freshwater hosing alongside different anthropogenic forcings, we find a remarkably linear and scenario-independent effect of additional AMOC weakening on European temperatures. This allows us to infer the end-of-century magnitude of AMOC weakening that would cool a given European region under different levels of global warming. Large parts of Europe could only cool to below preindustrial temperatures in low-emissions scenarios and with high AMOC weakening, beyond the magnitudes projected by CMIP6 (Coupled Model Intercomparison Project Phase 6) models. Ireland and Britain, however, could face net cooling already at medium AMOC weakening (35–50%). A multi-model extension indicates that the magnitudes of AMOC weakening leading to regional net cooling exhibit stronger inter-model agreement than differences in AMOC cooling sensitivities suggest, paving the way for a more targeted discussion of the concrete impacts of a given scenario of AMOC weakening.",
+      "primary_summary_zh": "大西洋经向翻转环流 (AMOC) 调节地球的热量传输，预计会随着气候变暖而减弱1,2。 AMOC 减弱的一个广泛讨论的影响是欧洲降温3、4、5。然而，现有研究对于 AMOC 引起的降温和整个欧洲全球变暖的综合温度效应提供的证据有限。在这里，我们表明，本世纪末 AMOC 的减弱不太可能使大多数欧洲地区的气温降至工业化前水平以下。使用 72 个新的单模型地球系统模拟（淡水冲洗和不同的人为强迫），我们发现额外的 AMOC 减弱对欧洲气温产生显着的线性且与情景无关的影响。这使我们能够推断本世纪末 AMOC 减弱的程度，这将使特定欧洲地区在不同程度的全球变暖下降温。欧洲大部分地区只能在低排放情景和 AMOC 大幅减弱的情况下冷却至工业化前温度以下，超出 CMIP6（耦合模型比较项目第 6 阶段）模型预测的幅度。然而，爱尔兰和英国在 AMOC 中度疲软（35-50%）的情况下可能已经面临净降温。多模型扩展表明，导致区域净冷却的 AMOC 减弱幅度表现出比 AMOC 冷却敏感性差异所显示的更强的模型间一致性，为更有针对性地讨论 AMOC 减弱给定情景的具体影响铺平了道路。"
     }
   ],
   "warnings": [],
   "errors": [],
   "type_screening": {
-    "research": 28,
+    "research": 29,
     "review": 0,
-    "excluded": 2,
-    "unconfirmed": 5
+    "excluded": 0,
+    "unconfirmed": 0
   },
   "type_lookup": {
     "checked": 8,
@@ -7325,11 +7543,11 @@
     }
   },
   "reader_coverage": {
-    "abstract": 5,
+    "abstract": 6,
     "abstract_excerpt": 0,
     "journal_note": 23,
     "pending": 0,
-    "type_unconfirmed": 5
+    "type_unconfirmed": 4
   },
   "focus_abstract_lookup": {
     "attempted": 0,
@@ -7337,5 +7555,20 @@
     "unavailable": 0,
     "no_abstract": 0,
     "type_conflict": 0
-  }
+  },
+  "initial_type_screening": {
+    "research": 28,
+    "review": 0,
+    "excluded": 2,
+    "unconfirmed": 5
+  },
+  "type_screening_scope": "records_in_revised_archive",
+  "detail_revisions": [
+    {
+      "kind": "automatic_type_retry",
+      "run_date": "2026-12-12",
+      "records_recovered": 1,
+      "records_excluded": 0
+    }
+  ]
 }

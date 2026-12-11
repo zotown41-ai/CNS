@@ -1,10 +1,11 @@
 {
-    "generated_at":  "2026-12-10T20:01:14.976804+00:00",
-    "latest":  "2026-12-10",
+    "generated_at":  "2026-12-11T20:04:58.712096+00:00",
+    "latest":  "2026-12-11",
     "latest_version":  1,
-    "latest_label":  "2026-12-10 (v1)",
+    "latest_label":  "2026-12-11 (v1)",
     "latest_markdown":  "./daily_report.md",
     "dates":  [
+                  "2026-12-11",
                   "2026-12-10",
                   "2026-12-09",
                   "2026-12-08",
@@ -271,6 +272,13 @@
               ],
     "entries":  [
                     {
+                        "date":  "2026-12-11",
+                        "version":  1,
+                        "coverage":  "complete",
+                        "label":  "2026-12-11 (v1)",
+                        "source_name":  "文献追踪报告-2026-12-11-2026-12-11-多期刊"
+                    },
+                    {
                         "date":  "2026-12-10",
                         "version":  1,
                         "coverage":  "complete",
@@ -279,10 +287,10 @@
                     },
                     {
                         "date":  "2026-12-09",
-                        "version":  1,
+                        "version":  2,
                         "coverage":  "complete",
-                        "label":  "2026-12-09 (v1)",
-                        "source_name":  "文献追踪报告-2026-12-09-2026-12-09-多期刊"
+                        "label":  "2026-12-09 (v2)",
+                        "source_name":  "文献追踪报告-2026-12-09-2026-12-09-多期刊-v2"
                     },
                     {
                         "date":  "2026-12-08",
