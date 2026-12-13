@@ -16,10 +16,10 @@
     "journals_uncovered": [],
     "failed_feed_attempts": 0
   },
-  "generated_at": "2026-12-12T20:00:13.221964+00:00",
+  "generated_at": "2026-12-13T20:00:14.250071+00:00",
   "date_range": {
-    "start": "2026-12-12",
-    "end": "2026-12-12"
+    "start": "2026-12-13",
+    "end": "2026-12-13"
   },
   "inputs": {
     "journals_file": "D:\\vibecoding\\文献追踪项目\\paper-overview-extractor-RSS\\配置\\目标期刊.txt",

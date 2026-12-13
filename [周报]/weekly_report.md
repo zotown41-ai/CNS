@@ -1,658 +1,568 @@
 ﻿# 文献追踪报告
-- 周期：2026-11-30 ~ 2026-12-06
+- 周期：2026-12-07 ~ 2026-12-13
 - 期刊范围：Nature, Science, Cell, Cell metabolism, Nature Metabolism, immunity, Nature Immunology, Science Immunology, Bioinformatics, Nature Protocols
 - 关键词：免疫代谢 / 代谢表观调控 / 单细胞算法 / 单细胞图谱 / 流感 / HSV / H1N1 / 肺损伤 / 肺组织修复 / 皮肤免疫
 
 ## 本周总览
 ### Top 1
-- 中文标题：重编程脂质应激产生 TME 逃避 CAR-γδT 细胞用于癌症免疫治疗
-- 英文原题：[Reprogramming lipid stress generates TME-evasive CAR-γδT cells for cancer immunotherapy.](https://doi.org/10.1126/sciimmunol.aef8851)
-- 期刊 / 日期：Science immunology / 2026-12-04
-- 核心发现：围绕“重编程脂质应激产生 TME 逃避 CAR-γδT 细胞用于癌症免疫治疗”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
+- 中文标题：放疗诱导的肿瘤β-羟基丁酸重新编程巨噬细胞以获得抗肿瘤免疫
+- 英文原题：[Radiotherapy-induced tumor β-hydroxybutyrate reprograms macrophages for antitumor immunity.](https://doi.org/10.1016/j.cmet.2026.11.010)
+- 期刊 / 日期：Cell metabolism / 2026-12-10
+- 核心发现：围绕“放疗诱导的肿瘤β-羟基丁酸重新编程巨噬细胞以获得抗肿瘤免疫”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
 
 ### Top 2
-- 中文标题：孕产妇和早期肥胖会影响 CD4+ T 细胞命运以损害疫苗免疫力
-- 英文原题：[Maternal and early life obesity programs CD4+ T cell fate to impair vaccine immunity.](https://doi.org/10.1038/s41590-026-02700-6)
-- 期刊 / 日期：Nature immunology / 2026-12-01
-- 核心发现：研究确认“孕产妇和早期肥胖会影响 CD4+ T 细胞命运以损害疫苗免疫力”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+- 中文标题：神经元 STRIP1 通过脑膜淋巴管将压力与肿瘤免疫逃避联系起来
+- 英文原题：[Neuronal STRIP1 links stress to tumor immune evasion via meningeal lymphatics.](https://doi.org/10.1016/j.cell.2026.11.018)
+- 期刊 / 日期：Cell / 2026-12-07
+- 核心发现：研究确认“神经元 STRIP1 通过脑膜淋巴管将压力与肿瘤免疫逃避联系起来”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
 
 ### Top 3
-- 中文标题：巨噬细胞中的自噬减少了 IL-1α 介导的针对肺部感染的免疫启动
-- 英文原题：[Autophagy in macrophages curtails IL-1α-mediated immune priming against lung infections.](https://doi.org/10.1038/s41590-026-02699-w)
-- 期刊 / 日期：Nature immunology / 2026-12-01
-- 核心发现：研究确认“巨噬细胞中的自噬减少了 IL-1α 介导的针对肺部感染的免疫启动”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+- 中文标题：编码 CD19 的 mRNA 靶向 T 细胞接合剂治疗难治性免疫性血小板减少症
+- 英文原题：[mRNA-encoding CD19-targeting T cell engager for refractory immune thrombocytopenia.](https://doi.org/10.1016/j.cell.2026.08.039)
+- 期刊 / 日期：Cell / 2026-12-10
+- 核心发现：围绕“编码 CD19 的 mRNA 靶向 T 细胞接合剂治疗难治性免疫性血小板减少症”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
 
 ### Top 4
-- 中文标题：饮食-微生物组相互作用通过肠-脑神经代谢回路塑造应激敏感性
-- 英文原题：[Diet-microbiome interaction shapes stress susceptibility via a gut-brain neurometabolic circuit.](https://doi.org/10.1016/j.cmet.2026.10.014)
-- 期刊 / 日期：Cell metabolism / 2026-12-01
-- 核心发现：研究确认“饮食-微生物组相互作用通过肠-脑神经代谢回路塑造应激敏感性”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+- 中文标题：微生物组反应性 TMIGD2hi Th17 子集在肠上皮空间富集，并在炎症性肠病中扩展
+- 英文原题：[A microbiome-reactive TMIGD2hi Th17 subset is spatially enriched at the intestinal epithelium and expanded in inflammatory bowel disease.](https://doi.org/10.1016/j.immuni.2026.09.026)
+- 期刊 / 日期：Immunity / 2026-12-08
+- 核心发现：研究确认“微生物组反应性 TMIGD2hi Th17 子集在肠上皮空间富集，并在炎症性肠病中扩展”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
 
 ### Top 5
-- 中文标题：解读胶质母细胞瘤可塑性的调控程序
-- 英文原题：[Decoding the regulatory programs governing glioblastoma plasticity.](https://doi.org/10.1038/s41586-026-11177-0)
-- 期刊 / 日期：Nature / 2026-12-01
-- 核心发现：围绕“解读胶质母细胞瘤可塑性的调控程序”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
+- 中文标题：工程化 T 细胞通过校准信号广泛分布在健康大脑中
+- 英文原题：[Engineered T cells extensively populate the healthy brain via calibrated signaling.](https://doi.org/10.1016/j.cell.2026.11.019)
+- 期刊 / 日期：Cell / 2026-12-07
+- 核心发现：围绕“工程化 T 细胞通过校准信号广泛分布在健康大脑中”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
 
 ### Top 6
-- 中文标题：过去肝损伤的先天免疫记忆促进缺血性心脏炎症
-- 英文原题：[Innate immune memory of past hepatic injury promotes ischemic cardiac inflammation.](https://doi.org/10.1016/j.cmet.2026.10.012)
-- 期刊 / 日期：Cell metabolism / 2026-12-01
-- 核心发现：围绕“过去肝损伤的先天免疫记忆促进缺血性心脏炎症”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
+- 中文标题：CD8+ T 细胞共同选择干扰伤害感受以驱动肿瘤进展的功能障碍
+- 英文原题：[CD8+ T cells co-opt interference with nociception to drive dysfunction with tumor progression.](https://doi.org/10.1016/j.immuni.2026.11.003)
+- 期刊 / 日期：Immunity / 2026-12-08
+- 核心发现：围绕“CD8+ T 细胞共同选择干扰伤害感受以驱动肿瘤进展的功能障碍”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
 
 ### Top 7
-- 中文标题：时空癌细胞轨迹是胶质母细胞瘤异质性的基础
-- 英文原题：[A spatiotemporal cancer cell trajectory underlies glioblastoma heterogeneity.](https://doi.org/10.1038/s41586-026-11234-8)
-- 期刊 / 日期：Nature / 2026-12-01
-- 核心发现：研究建立或验证了围绕“时空癌细胞轨迹是胶质母细胞瘤异质性的基础”的方法学框架，使目标现象能够被更稳定地预测或量化。
+- 中文标题：肿瘤到脑干回路驱动 BAP1 缺陷癌症中的交感神经流出和骨髓细胞生成
+- 英文原题：[A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers.](https://doi.org/10.1126/science.aed1271)
+- 期刊 / 日期：Science (New York, N.Y.) / 2026-12-10
+- 核心发现：研究识别了支撑“肿瘤到脑干回路驱动 BAP1 缺陷癌症中的交感神经流出和骨髓细胞生成”的关键结构基础，并据此解释功能差异的来源。
 
 ### Top 8
-- 中文标题：嵌合抗原受体工程 ILC2 用于靶向免疫调节
-- 英文原题：[Chimeric antigen receptor-engineered ILC2s for targeted immune regulation.](https://doi.org/10.1038/s41590-026-02705-1)
-- 期刊 / 日期：Nature immunology / 2026-12-01
-- 核心发现：研究确认“嵌合抗原受体工程 ILC2 用于靶向免疫调节”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+- 中文标题：神经胶质瘤表型是驱动神经元活动和肿瘤生长的先天性代谢错误
+- 英文原题：[Gliomas phenocopy an inborn error of metabolism to drive neuronal activity and tumor growth.](https://doi.org/10.1016/j.cell.2026.08.037)
+- 期刊 / 日期：Cell / 2026-12-10
+- 核心发现：研究确认“神经胶质瘤表型是驱动神经元活动和肿瘤生长的先天性代谢错误”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
 
 ### Top 9
-- 中文标题：阻断 PD-L2 可防止衰老细胞积累和与年龄相关的功能障碍
-- 英文原题：[Blocking PD-L2 prevents senescent cell accumulation and age-related dysfunction.](https://doi.org/10.1016/j.cmet.2026.08.014)
-- 期刊 / 日期：Cell metabolism / 2026-12-01
-- 核心发现：围绕“阻断 PD-L2 可防止衰老细胞积累和与年龄相关的功能障碍”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
+- 中文标题：感觉神经元 mTORC1 激酶信号传导建立神经免疫记忆，启动过敏免疫
+- 英文原题：[Sensory neuronal mTORC1 kinase signaling establishes neuroimmune memory that initiates allergic immunity.](https://doi.org/10.1016/j.immuni.2026.08.012)
+- 期刊 / 日期：Immunity / 2026-12-08
+- 核心发现：研究确认“感觉神经元 mTORC1 激酶信号传导建立神经免疫记忆，启动过敏免疫”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
 
 ### Top 10
-- 中文标题：不同的感染在转录上重新编程肠上皮和上皮-免疫细胞相互作用
-- 英文原题：[Diverse infections transcriptionally reprogram the intestinal epithelium and epithelial-immune cell interactions.](https://doi.org/10.1038/s41590-026-02665-6)
-- 期刊 / 日期：Nature immunology / 2026-12-01
-- 核心发现：研究确认“不同的感染在转录上重新编程肠上皮和上皮-免疫细胞相互作用”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+- 中文标题：DAP3 缺乏促进线粒体 dsRNA 形成和先天免疫激活
+- 英文原题：[DAP3 deficiency promotes mitochondrial dsRNA formation and innate immune activation.](https://doi.org/10.1126/sciimmunol.ady5426)
+- 期刊 / 日期：Science immunology / 2026-12-11
+- 核心发现：研究识别了支撑“DAP3 缺乏促进线粒体 dsRNA 形成和先天免疫激活”的关键结构基础，并据此解释功能差异的来源。
 
 ## 重点论文详述
 ### Nature
 #### 第 1 篇
-- **中文标题：** 解读胶质母细胞瘤可塑性的调控程序
-- **英文原题：** Decoding the regulatory programs governing glioblastoma plasticity.
-- **日期：** 2026-12-01
-- **作者：** Manu Saraswat；Laura Rueda-Gensini；Elisa Heinzelmann；Tannia Gracia；Fani Memi；Grant de Jong；Jannes Straub；Cedar Schloo
+- **中文标题：** 旁系同源物筛选显示 RNF19A-RNF19B 是肿瘤免疫的冗余抑制剂
+- **英文原题：** Paralogue screens reveal RNF19A-RNF19B as redundant suppressors of tumour immunity.
+- **日期：** 2026-12-09
+- **作者：** Aiping Jiang；Sarah Y Kim；Rohan Shinkre；Kirill Bersuker；Rachel Fetterman；John R Thorup；Amanda Damon；Khanh Nguyen
 - **文章类型：** Journal Article
-- **研究问题：** 该研究聚焦于“解读胶质母细胞瘤可塑性的调控程序”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+- **研究问题：** 该研究聚焦于“旁系同源物筛选显示 RNF19A-RNF19B 是肿瘤免疫的冗余抑制剂”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
 - **发现 / Highlight：**
-1. 该研究聚焦于“解读胶质母细胞瘤可塑性的调控程序”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
-2. 围绕“解读胶质母细胞瘤可塑性的调控程序”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
-3. 该研究提示“解读胶质母细胞瘤可塑性的调控程序”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
+1. 该研究聚焦于“旁系同源物筛选显示 RNF19A-RNF19B 是肿瘤免疫的冗余抑制剂”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+2. 围绕“旁系同源物筛选显示 RNF19A-RNF19B 是肿瘤免疫的冗余抑制剂”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
+3. 该研究提示“旁系同源物筛选显示 RNF19A-RNF19B 是肿瘤免疫的冗余抑制剂”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
 - **摘要：**
-尽管治疗下基因组稳定，但胶质母细胞瘤无法治愈且对治疗有抵抗力1-8，这表明非遗传细胞可塑性是进展的核心驱动因素。这种可塑性是否反映了随机状态转换或受可预测的基因调控控制仍不清楚9-13。在这里，我们介绍scDORI（单细胞深度多组学调控推断）--一种深度学习框架，以单细胞分辨率推断增强子驱动的基因调控网络--并将其应用于来自原发性胶质母细胞瘤的超过100万个细胞的单核多组谱。将计算推理与跨患者模型的系统扰动筛选相结合，我们证明了具有激活剂和阻抑剂不对称相互作用的结构化调节程序控制胶质母细胞瘤的细胞可塑性
-由此产生的过渡景观是分层的和可预测的，但允许正常神经发育中不存在的跨谱系轨迹。在这种情况下，低可塑性状态（例如神经元样状态）不是稳定的分化终点，而是积极维持的配置，通过抑制其他命运的保护阻遏物网络来稳定。我们将MYT1L确定为该网络的主要成员，并表明它与每个替代状态的主调节器结合并抑制以巩固神经元样身份。即使在标准护理治疗下，MYT1L也会限制可塑性，并抑制体内肿瘤的生长和侵袭。相反，MYT1L的丧失会重新激活可塑性并加速恶性特征，表明低可塑性身份需要持续抑制
-这些发现将恶性细胞状态稳定性重新定义为激活和持续抑制之间的平衡，并提名保护阻遏物作为候选治疗靶点，与分化诱导激活物不同，在表型转换驱动治疗抵抗的癌症中具有潜在相关性
-- **链接：** https://doi.org/10.1038/s41586-026-11177-0
+CRISPR筛选提供了一种稳健、公正的方法来识别肿瘤免疫的新治疗靶点。然而，旁系同源基因之间的遗传冗余经常掩盖关键的调控途径，因为单个基因的丢失通常不足以产生表型1,2。在这里，我们使用大规模体内多重CRISPR筛选，针对免疫检查点封锁下同基因肿瘤模型中的2,147个旁系同源物对，系统地询问了癌症免疫逃避中的旁系同源物冗余。这种组合筛选揭示了旁系同源物对，它们的同时丢失（而不是个体删除）显着增强了免疫检查点阻断功效。我们鉴定出E3泛素连接酶RNF19A和RNF19B是以前未被识别的、功能冗余的抗肿瘤免疫肿瘤内在抑制因子
+两种连接酶的缺失使不同的肿瘤对免疫疗法敏感。从机制上讲，RNF19A和RNF19B促进关键细胞因子受体的溶酶体降解，包括IFNGR1、IFNGR2、TNFR1和淋巴毒素-β受体。此外，它们的双重损失增加了这些受体的表面丰度，从而增强了肿瘤对炎性细胞因子和T细胞介导的杀伤的敏感性。值得注意的是，靶向免疫细胞中的RNF19A和RNF19B通过增加细胞表面4-1BB和IFNGR1表达并增强T细胞效应器功能，进一步增强了免疫治疗。总之，我们的研究发现RNF19A和RNF19B在肿​​瘤和免疫区室中具有双重作用的负调节因子。我们还建立了系统的旁系同源共删除作为一种通用策略来识别遗传冗余隐藏的功能性免疫调节因子
+- **链接：** https://doi.org/10.1038/s41586-026-11404-8
 
 #### 第 2 篇
-- **中文标题：** 时空癌细胞轨迹是胶质母细胞瘤异质性的基础
-- **英文原题：** A spatiotemporal cancer cell trajectory underlies glioblastoma heterogeneity.
-- **日期：** 2026-12-01
-- **作者：** Grant de Jong；Fani Memi；Tannia Gracia；Olga Lazareva；Oliver Gould；Georgios Solomou；Alexander Aivazidis；Manas Dave
+- **中文标题：** 脂质激酶 PI5P4Kγ 抑制树突状细胞驱动的抗肿瘤免疫
+- **英文原题：** Lipid kinase PI5P4Kγ suppresses dendritic cell-driven anti-tumour immunity.
+- **日期：** 2026-12-09
+- **作者：** Karen O Dixon；Markus A Schramm；Johannes Mofors；Xiaokai Ding；Mingxing Teng；Laura M Mateyka；Elisa Preto；Irene Fusi
 - **文章类型：** Journal Article
-- **研究问题：** 该研究关注“时空癌细胞轨迹是胶质母细胞瘤异质性的基础”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
+- **研究问题：** 该研究围绕“脂质激酶 PI5P4Kγ 抑制树突状细胞驱动的抗肿瘤免疫”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
 - **发现 / Highlight：**
-1. 该研究关注“时空癌细胞轨迹是胶质母细胞瘤异质性的基础”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
-2. 研究建立或验证了围绕“时空癌细胞轨迹是胶质母细胞瘤异质性的基础”的方法学框架，使目标现象能够被更稳定地预测或量化。
-3. 该研究提示“时空癌细胞轨迹是胶质母细胞瘤异质性的基础”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
+1. 该研究围绕“脂质激酶 PI5P4Kγ 抑制树突状细胞驱动的抗肿瘤免疫”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+2. 研究确认“脂质激酶 PI5P4Kγ 抑制树突状细胞驱动的抗肿瘤免疫”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+3. 该研究提示“脂质激酶 PI5P4Kγ 抑制树突状细胞驱动的抗肿瘤免疫”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
 - **摘要：**
-胶质母细胞瘤（一种无法治愈的脑肿瘤）中的癌细胞表现出高度异质性和可塑性状态1-5。然而，人们对这些恶性状态如何产生以及它们是否遵循肿瘤中确定的细胞轨迹知之甚少。在这里，我们生成了人类胶质母细胞瘤的深度单细胞和空间多组学图谱，该图谱将多个区域的12个肿瘤的转录组、表观基因组和基因组分析配对。我们发现胶质母细胞瘤异质性是由癌细胞从发育样状态向神经胶质损伤反应和缺氧定义的空间模式转变所驱动的。这种细胞轨迹将肿瘤划分为不同的组织微环境，并以分子保守的方式在肿瘤以及遗传上不同的肿瘤亚克隆中表现出来
-一致地，使用新的深度学习框架与原位克隆联合绘制癌细胞状态，我们表明肿瘤亚克隆通过胶质母细胞瘤组织微环境在空间上精细地混合。我们通过体内基于体细胞突变的层次结构和离体实验性患者衍生的类器官模型来验证这种细胞轨迹。最后，我们表明这种癌细胞轨迹与骨髓异质性密切相关，并在区域化的骨髓信号传导环境中展开。我们的研究结果定义了胶质母细胞瘤中癌细胞的定型轨迹，并将胶质母细胞瘤肿瘤异质性统一到易于处理的细胞和组织框架中
-- **链接：** https://doi.org/10.1038/s41586-026-11234-8
+磷酸肌醇信号传导在癌症中经常失调，编码PI3K通路成分的基因是癌症中最常见的突变基因之一。尽管PI3K抑制剂已获得临床批准，但其功效仍然有限，这促使人们探索磷酸肌醇网络内的替代节点2。 2型磷脂酰肌醇-5-磷酸4-激酶是一个尚未充分研究的脂质激酶家族，可调节磷酸肌醇动力学，但在肿瘤免疫中的作用尚不明确。在这里，我们使用新颖的遗传和药理学工具来确定PI5P4Kγ（由Pip4k2c编码）在调节抗肿瘤免疫中的关键作用
+树突状细胞 (DC) 中Pip4k2c的特异性缺失导致肿瘤负荷显着减少，同时肿瘤内DC的频率增加以及高功能性CD4+ 和CD8+ 效应T细胞的扩增。为了探索靶向PI5P4Kγ 的治疗潜力，我们生成了一种高度选择性的小分子降解剂，并证明单独降解内源性PI5P4Kγ 可以延缓肿瘤生长并增强抗肿瘤免疫力。总之，我们的结果表明，DC特异性缺失Pip4k2c可显着提高抗肿瘤免疫能力，并且靶向内源性PI5P4Kγ 可能是增强抗肿瘤免疫反应的一种有前景的策略
+- **链接：** https://doi.org/10.1038/s41586-026-11130-1
 
 #### 第 3 篇
-- **中文标题：** 体内分子诱导反应性星形胶质细胞增生的后果
-- **英文原题：** Consequences of molecularly induced reactive astrogliosis in vivo.
-- **日期：** 2026-12-02
-- **作者：** Anna Yu-Szu Huang；Pengxiang Chen；Weihong Ge；Matthias Ollivier；Marta Alonso-Gardón；Ling Wu；Vijaya Pandey；Meifan Chen
+- **中文标题：** 年龄依赖性 cGAS-STING 激活会损害小胶质细胞淀粉样蛋白清除
+- **英文原题：** Age-dependent cGAS-STING activation impairs microglial amyloid clearance.
+- **日期：** 2026-12-09
+- **作者：** Seoyeon Lee；Nathan R Zemke；Steven F Grieco；Xiaoxiao Lin；Carlos J Rodriguez-Ortiz；Bing Yang；Emily Hsu；Celina Nguyen
 - **文章类型：** Journal Article
-- **研究问题：** 该研究关注“体内分子诱导反应性星形胶质细胞增生的后果”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
+- **研究问题：** 该研究围绕“年龄依赖性 cGAS-STING 激活会损害小胶质细胞淀粉样蛋白清除”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
 - **发现 / Highlight：**
-1. 该研究关注“体内分子诱导反应性星形胶质细胞增生的后果”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
-2. 研究建立或验证了围绕“体内分子诱导反应性星形胶质细胞增生的后果”的方法学框架，使目标现象能够被更稳定地预测或量化。
+1. 该研究围绕“年龄依赖性 cGAS-STING 激活会损害小胶质细胞淀粉样蛋白清除”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+2. 围绕“年龄依赖性 cGAS-STING 激活会损害小胶质细胞淀粉样蛋白清除”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
 3. 该研究为神经系统疾病相关机制阐释及后续干预策略提供了新的切入点。
 - **摘要：**
-星形胶质细胞是神经胶质细胞，通过称为反应性星形胶质细胞增生的复杂细胞生物反应，与许多人类大脑疾病有关1。星形胶质细胞增生会改变星形胶质细胞的功能，但它如何导致中枢神经系统（CNS）功能障碍仍不清楚。这是因为该过程总是与潜在疾病一起发生，这使得很难理清原因和结果。在这里，为了分离体内反应性星形胶质细胞增生的影响，我们使用了亮氨酸拉链激酶的星形胶质细胞特异性表达，该激酶是反应性星形胶质细胞增生2-4的正调节因子，我们称之为分子诱导反应性星形胶质细胞增生（MIRA）的方法
-纹状体MIRA激活mTOR和STAT3通路，改变磷酸蛋白质组，上调GFAP和波形蛋白，触发反应性星形胶质细胞分子特征，重新配置星形胶质细胞细胞间相互作用，并导致星形胶质细胞形态肥大和生理变化。患有纹状体MIRA的小鼠表现出神经元活动和行走能力增加，以及运动能力受损。全脑MIRA用作弥漫性神经炎症诱导的进一步行为缺陷的模型，这些行为缺陷表明中枢神经系统功能障碍，并伴有与神经免疫信号增强、细胞外基质重塑以及突触和代谢基因程序下调相关的分子改变。 MIRA星形胶质细胞的分子特征与人类神经退行性疾病中的分子特征重叠
-总之，我们表明反应性星形胶质细胞增多症（许多中枢神经系统疾病的发病机制中常见的过程）足以驱动疾病伴随的一些分子和细胞变化、神经回路功能障碍和行为缺陷。所发现的机制可以确定几种中枢神经系统疾病的治疗策略和靶点
-- **链接：** https://doi.org/10.1038/s41586-026-11316-7
+衰老是阿尔茨海默病的最强危险因素1，但衰老促进阿尔茨海默病进展的机制仍不完全清楚。慢性神经炎症是阿尔茨海默病的一个标志，小胶质细胞经历进行性炎症和功能变化，但这些与年龄相关的变化如何导致疾病进展尚不清楚。在这里，我们分析了海马体在衰老和β-淀粉样蛋白病理学过程中的基因表达和染色质可及性。我们发现了环GMP-AMP合酶 (cGAS) 干扰素基因刺激剂 (STING) 途径的渐进且显着加速的激活和干扰素反应性小胶质细胞状态
+对老年小鼠进行STING的药理学抑制可改善空间记忆，减少β-淀粉样蛋白斑块负担，并将小胶质细胞从干扰素反应状态转变为与β-淀粉样蛋白清除增强相关的吞噬程序。从机制上讲，cGAS-STING激活降低了肌细胞增强因子2 (MEF2) 活性和吞噬作用相关基因增强子的占据，而其抑制则恢复了MEF2活性。阿尔茨海默病患者的海马小胶质细胞同样表现出干扰素调节因子3活性升高，同时肌细胞增强因子2C (MEF2C) 活性和核可用性降低。抑制STING并不能保留MEF2C缺陷的人诱导多能干细胞衍生的小胶质细胞中淀粉样蛋白 - β 的吞噬作用
+总之，这些发现确定了cGAS-STING-MEF2调节轴，衰老相关的先天免疫信号通过该轴损害小胶质细胞淀粉样蛋白-β 清除，并表明靶向cGAS-STING可能会恢复阿尔茨海默病中的保护性小胶质细胞功能
+- **链接：** https://doi.org/10.1038/s41586-026-11362-1
 
 ### Science
 #### 第 1 篇
-- **中文标题：** 治疗血癌的 CAR T 细胞疗法是否给了错误的教训？
-- **英文原题：** Did CAR T cell therapies for blood cancer teach the wrong lesson?
-- **日期：** 2026-12-03
-- **作者：** Malcolm K Brenner
+- **中文标题：** 肿瘤到脑干回路驱动 BAP1 缺陷癌症中的交感神经流出和骨髓细胞生成
+- **英文原题：** A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers.
+- **日期：** 2026-12-10
+- **作者：** Xupeng Yang；Chen Yang；Yingcheng Wu；Wenying Xu；Haoyu Zhang；Bozhi Luo；Xifu Cheng；Jiaqiang Ma
 - **文章类型：** Journal Article
-- **研究问题：** 该研究围绕“治疗血癌的 CAR T 细胞疗法是否给了错误的教训？”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+- **研究问题：** 该研究围绕“肿瘤到脑干回路驱动 BAP1 缺陷癌症中的交感神经流出和骨髓细胞生成”所涉及的结构与分子识别问题展开，重点阐明关键相互作用如何决定下游生物学功能。
 - **发现 / Highlight：**
-1. 该研究围绕“治疗血癌的 CAR T 细胞疗法是否给了错误的教训？”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
-2. 研究确认“治疗血癌的 CAR T 细胞疗法是否给了错误的教训？”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
-3. 该研究提示“治疗血癌的 CAR T 细胞疗法是否给了错误的教训？”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
+1. 该研究围绕“肿瘤到脑干回路驱动 BAP1 缺陷癌症中的交感神经流出和骨髓细胞生成”所涉及的结构与分子识别问题展开，重点阐明关键相互作用如何决定下游生物学功能。
+2. 研究识别了支撑“肿瘤到脑干回路驱动 BAP1 缺陷癌症中的交感神经流出和骨髓细胞生成”的关键结构基础，并据此解释功能差异的来源。
+3. 该研究提示“肿瘤到脑干回路驱动 BAP1 缺陷癌症中的交感神经流出和骨髓细胞生成”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
 - **摘要：**
-用CAR T细胞治疗实体瘤需要改造生态系统，而不仅仅是细胞
-- **链接：** https://doi.org/10.1126/science.aem9861
+肿瘤产生的全身影响超出了原发部位，破坏了自主神经和内分泌稳态。然而，目前人们对这种效应背后的机制知之甚少。通过整合多突触追踪和全脑或全身清除，我们描述了从BRCA1相关蛋白1 (BAP1) 突变肿瘤到蓝斑 (LC) 的顺行回路。 BAP1突变肿瘤细胞异常产生去甲肾上腺素可促进瘤内神经支配，为回路建立提供结构和信号传导基础。肿瘤利用多突触神经连接通过外周传入通路激活LC
+以LC为中心的交感神经输出驱动肾上腺髓质激活，放大外周去甲肾上腺素，诱导心血管功能障碍，并通过骨髓造血祖细胞中的ADRB2信号使造血偏向骨髓生成。破坏恶性神经免疫环路可抑制肿瘤生长。这些发现共同揭示了BAP1突变驱动的肿瘤到脑干的通讯轴
+- **链接：** https://doi.org/10.1126/science.aed1271
 
 #### 第 2 篇
-- **中文标题：** 头足类动物大脑的扩张是由中枢神经系统以外的神经源性器官驱动的
-- **英文原题：** Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system.
-- **日期：** 2026-12-03
-- **作者：** Jessica Stock；Alyson M Hally；Chaichontat Sriworarat；Ryan Palaganas；Julia Lucey；Gul Dolen；Genevieve Stein-O'Brien；Caroline B Albertin
+- **中文标题：** 正常肺组织和肺腺癌中不同的三羧酸循环依赖性
+- **英文原题：** Distinct tricarboxylic acid cycle dependencies in normal lung tissue and lung adenocarcinoma.
+- **日期：** 2026-12-10
+- **作者：** Claudie Bosc；Hyewon Kong；Ram P Chakrabarty；Raul Piseaux-Aillon；G R Scott Budinger；SeungHye Han；Navdeep S Chandel
 - **文章类型：** Journal Article
-- **研究问题：** 该研究围绕“头足类动物大脑的扩张是由中枢神经系统以外的神经源性器官驱动的”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+- **研究问题：** 该研究围绕“正常肺组织和肺腺癌中不同的三羧酸循环依赖性”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
 - **发现 / Highlight：**
-1. 该研究围绕“头足类动物大脑的扩张是由中枢神经系统以外的神经源性器官驱动的”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
-2. 研究确认“头足类动物大脑的扩张是由中枢神经系统以外的神经源性器官驱动的”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
-3. 该研究为神经系统疾病相关机制阐释及后续干预策略提供了新的切入点。
+1. 该研究围绕“正常肺组织和肺腺癌中不同的三羧酸循环依赖性”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+2. 研究确认“正常肺组织和肺腺癌中不同的三羧酸循环依赖性”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+3. 该研究提示“正常肺组织和肺腺癌中不同的三羧酸循环依赖性”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
 - **摘要：**
-孵化后，鱿鱼和章鱼的大脑可以在几周内增长一千倍以上。我们确定了位于大脑外部特殊组织中的神经祖细胞，其中最突出的位于眼睛附近。靶向空间转录组学揭示了这些组织内神经干细胞和祖细胞的异质群体。我们确定了允许神经母细胞填充邻近神经纤维的大脑叶的迁移路线，从而在各个大脑区域内创建最古老的细胞体分层。功能操作证实这些组织对于孵化后适当的神经发生来说是必需的并且是足够的
-这一发现揭示了头足类特异性神经源组织驱动最大无脊椎动物神经系统的发育，并为理解新生神经元如何整合到复杂的大脑中提供了一个非正统模型
-- **链接：** https://doi.org/10.1126/science.aee8374
+三羧酸（TCA）循环产生用于增殖和生长的生物合成中间体，但其在同一谱系内的发育和癌症过程中的需求仍不清楚。在这里，我们测试了线粒体苹果酸脱氢酶2 (MDH2) 在肺发育和致癌性Kras驱动的肺腺癌中的必要性，MDH2在TCA循环中将苹果酸氧化为草酰乙酸。肺上皮细胞中的MDH2消融对肺发育和成人肺功能没有不利影响，但会损害肿瘤的发生和进展。丙酮酸羧化酶 (PC) 生成草酰乙酸绕过了MDH2损失以支持肿瘤生长。系统性删除TCA循环酶，结合PC表达，鉴定出2-酮戊二酸脱氢酶和琥珀酸脱氢酶之间的重要片段
+这些发现揭示了同一谱系内肺腺癌与正常肺上皮对氧化TCA循环代谢的不同要求
+- **链接：** https://doi.org/10.1126/science.ads2079
 
 #### 第 3 篇
-- **中文标题：** 用于癌症治疗的工程蛋白质电路
-- **英文原题：** Engineered protein circuits for cancer therapy.
-- **日期：** 2026-12-03
-- **作者：** Andrew C Lu；Lukas Moeller；Stephen Moore；Kevin Ho；Victoria Tobin；Albert Qiang；Evan Zhang；Zhijie Li
+- **中文标题：** 雄激素剥夺诱发前列腺上皮铁死亡
+- **英文原题：** Androgen deprivation induces prostate epithelial ferroptosis.
+- **日期：** 2026-12-10
+- **作者：** Weiping Li；Jing-Bo Zhou；Zejian Wang；Fereshteh Zandkarimi；Sviatlana N Samovich；Tal Hirschhorn；Teresa A Milner；Shouhong Xuan
 - **文章类型：** Journal Article
-- **研究问题：** 该研究聚焦于“用于癌症治疗的工程蛋白质电路”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+- **研究问题：** 该研究围绕“雄激素剥夺诱发前列腺上皮铁死亡”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
 - **发现 / Highlight：**
-1. 该研究聚焦于“用于癌症治疗的工程蛋白质电路”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
-2. 围绕“用于癌症治疗的工程蛋白质电路”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
-3. 该研究提示“用于癌症治疗的工程蛋白质电路”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
+1. 该研究围绕“雄激素剥夺诱发前列腺上皮铁死亡”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+2. 研究确认“雄激素剥夺诱发前列腺上皮铁死亡”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+3. 该研究提示“雄激素剥夺诱发前列腺上皮铁死亡”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
 - **摘要：**
-癌症治疗的一个核心挑战是选择性地杀死癌细胞，同时最大限度地减少耐药性。在这里，我们设计了基于蛋白酶的模块化蛋白质电路，可以感知突变的RAS并有条件地激活细胞死亡。这些电路以脂质纳米颗粒中的mRNA形式瞬时传递，并选择性地消除培养物和体内的RAS突变癌细胞。与RAS抑制剂相比，该电路独立于癌基因成瘾而杀死癌细胞，实现了有效的细胞毒性而不是细胞抑制，并且通过催化而不是化学计量抑制在低RAS占用率下发挥作用。电路在长期选择下也获得了最小的耐药性，同时对普遍的耐药机制保持有效
-这些结果共同确立了工程治疗性蛋白质电路的设计原则，并强调了它们克服现有治疗方式长期存在的局限性的潜力
-- **链接：** https://doi.org/10.1126/science.ady7257
+性激素维持组织完整性的机制及其破坏促进癌症的机制具有重要的生物学意义。对于男性来说，雄激素对于前列腺发育、体内平衡和癌症至关重要。在这项研究中，我们发现雄激素剥夺会通过铁死亡诱导正常前列腺和前列腺肿瘤中的管腔上皮细胞死亡。使用基因工程小鼠和人类器官培养物，我们证明雄激素受体 (AR) 信号通过转录因子NK3同源框1 (NKX3.1) 下游的内在管腔上皮途径和由分泌因子多效蛋白介导的外在基质信号维持前列腺稳态。这些AR依赖性途径协调调节单不饱和脂肪酸磷脂生物合成和谷胱甘肽过氧化物酶4 (GPX4) 表达以抑制铁死亡
+我们的研究结果揭示了控制组织稳态的上皮和基质性激素调节程序，并建议将铁死亡的药理学和/或饮食调节作为前列腺癌的治疗策略
+- **链接：** https://doi.org/10.1126/science.aei8587
 
 ### Cell
 #### 第 1 篇
-- **中文标题：** 肠道微生物酶活性揭示了 MASH 保护性代谢物
-- **英文原题：** Gut microbial enzyme activity reveals MASH-protective metabolites.
-- **日期：** 2026-11-30
-- **作者：** Zhiwei Zhang；Yingying Zhuo；Sen Yan；Kai Wang；Yunlong Gao；Yong Ding；Xiaoxiang Gao；Xin Yin
+- **中文标题：** 神经元 STRIP1 通过脑膜淋巴管将压力与肿瘤免疫逃避联系起来
+- **英文原题：** Neuronal STRIP1 links stress to tumor immune evasion via meningeal lymphatics.
+- **日期：** 2026-12-07
+- **作者：** Zhifa Cao；Hui Zhang；Zhangting Zhao；Yang Tang；Mengwen Zhu；Weihong Zhang；Yan Meng；Fang Wang
 - **文章类型：** Journal Article
-- **关键词：** AspLCA / MASH / gut microbial enzyme / stercobilinogen
-- **研究问题：** 该研究围绕“肠道微生物酶活性揭示了 MASH 保护性代谢物”所涉及的结构与分子识别问题展开，重点阐明关键相互作用如何决定下游生物学功能。
+- **关键词：** PD-L1 / meningeal lymphatics / neuroimmune checkpoint / stress-induced tumorigenesis / unconventional secretion
+- **研究问题：** 该研究围绕“神经元 STRIP1 通过脑膜淋巴管将压力与肿瘤免疫逃避联系起来”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
 - **发现 / Highlight：**
-1. 该研究围绕“肠道微生物酶活性揭示了 MASH 保护性代谢物”所涉及的结构与分子识别问题展开，重点阐明关键相互作用如何决定下游生物学功能。
-2. 研究识别了支撑“肠道微生物酶活性揭示了 MASH 保护性代谢物”的关键结构基础，并据此解释功能差异的来源。
-3. 该研究提示相关代谢或微生态环节可能成为疾病风险分层与干预优化的重要抓手。
+1. 该研究围绕“神经元 STRIP1 通过脑膜淋巴管将压力与肿瘤免疫逃避联系起来”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+2. 研究确认“神经元 STRIP1 通过脑膜淋巴管将压力与肿瘤免疫逃避联系起来”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+3. 该研究提示“神经元 STRIP1 通过脑膜淋巴管将压力与肿瘤免疫逃避联系起来”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
 - **摘要：**
-肠道微生物酶会转化内源代谢物，影响宿主健康，但基于相关测序的微生物群分析无法测量它们的活性，限制了机制理解和治疗发现。我们开发了一个集成兼容反应的功能框架，以评估262个内生转化中的酶活性，通过重现性和微扰实验验证稳健性。对代谢功能障碍相关脂肪性肝炎 (MASH) 患者的微生物群活性进行分析，发现新鉴定的微生物氨基酸缀合胆汁酸天冬氨酸缀合石胆酸 (AspLCA) 和血红素分解代谢物粪胆素原对MASH的潜在益处
-综合脂质组学和神经酰胺代谢酶活性分析表明，AspLCA通过抑制肠道NEU3-神经酰胺轴来改善MASH。细菌基因操作、确定的菌群和结合测定表明，粪胆素原通过靶向微生物sigma因子sig-SBG（粪胆素原相关sigma因子）选择性地富集共生副拟杆菌distasonis，从而改善MASH。这些发现增进了我们对微生物内源代谢物代谢的理解，确定了MASH的治疗靶点，并建立了研究微生物酶相关代谢疾病的框架
-- **链接：** https://doi.org/10.1016/j.cell.2026.11.008
+慢性压力通过知之甚少的脑体相互作用促进癌症进展。在这里，我们将胞质支架蛋白STRIP1确定为一种应激诱导的神经分泌因子，将中枢去甲肾上腺素能信号传导与外周免疫逃避联系起来。在小鼠中，压力激活去甲肾上腺素能蓝斑神经元，触发 β2肾上腺素能受体依赖性、TMED10介导的皮质谷氨酸能神经元非常规分泌STRIP1。脑膜淋巴管将STRIP1转运到循环和肿瘤微环境中，与肿瘤细胞上的CD44-TM4SF1复合物结合，激活SRC-STAT3信号传导和PD-L1表达，从而瘫痪抗肿瘤免疫。破坏该轴可阻止应激加速的肿瘤生长，并与PD-1阻断协同作用以根除耐药肿瘤
+在患者中，血清STRIP1预测生存率较差并追踪肿瘤复发，并且脑脊液与血清梯度 (>10:1) 在不同物种中持续存在。这些发现将STRIP1定义为可药物化的神经免疫检查点，并揭示了压力抑制肿瘤免疫的途径
+- **链接：** https://doi.org/10.1016/j.cell.2026.11.018
 
 #### 第 2 篇
-- **中文标题：** 工程益生菌合成粪胆素原用于 MASH 治疗
-- **英文原题：** An engineered probiotic synthesizes stercobilinogen for MASH therapy.
-- **日期：** 2026-11-30
-- **作者：** Yingying Zhuo；Zhiwei Zhang；Chang Liu；Sen Yan；Tianhao Ma；Yong Ding；Lan Yang；Geer Liu
+- **中文标题：** 编码 CD19 的 mRNA 靶向 T 细胞接合剂治疗难治性免疫性血小板减少症
+- **英文原题：** mRNA-encoding CD19-targeting T cell engager for refractory immune thrombocytopenia.
+- **日期：** 2026-12-10
+- **作者：** Mengyan Wang；Tingting Liu；Qihua Dai；Jialin Teng；Yaping Wu；Jinchao Jia；Jianfen Meng；Yuning Ma
 - **文章类型：** Journal Article
-- **关键词：** MASH / biosynthetic pathway / stercobilinogen / uncultured bacterium
-- **研究问题：** 该研究聚焦于“工程益生菌合成粪胆素原用于 MASH 治疗”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+- **关键词：** ABO2203 / B cell depletion / CD19 / Sjogren’s syndrome / T cell engager / antiphospholipid syndrome / immune thrombocytopenia / lipid nanoparticle / mRNA / systemic lupus erythematosus
+- **研究问题：** 该研究聚焦于“编码 CD19 的 mRNA 靶向 T 细胞接合剂治疗难治性免疫性血小板减少症”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
 - **发现 / Highlight：**
-1. 该研究聚焦于“工程益生菌合成粪胆素原用于 MASH 治疗”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
-2. 围绕“工程益生菌合成粪胆素原用于 MASH 治疗”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
+1. 该研究聚焦于“编码 CD19 的 mRNA 靶向 T 细胞接合剂治疗难治性免疫性血小板减少症”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+2. 围绕“编码 CD19 的 mRNA 靶向 T 细胞接合剂治疗难治性免疫性血小板减少症”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
 3. 该研究提示相关代谢或微生态环节可能成为疾病风险分层与干预优化的重要抓手。
 - **摘要：**
-胆胆素原的产生代表了肠道微生物群的核心功能，但其生物合成途径仍不清楚。在这里，我们鉴定了一种常见的肠道细菌，被认为是Fastidiosymbionella stercobilinogena，它产生粪胆素原，并鉴定了I-尿胆素原还原酶 (I-uroR)，这是一种介导其产生的酶。队列分析将较低的粪胆菌素和I-uroR基因丰度与代谢功能障碍相关的脂肪变性肝病的严重程度联系起来，动物实验证实了粪胆菌素原具有改善代谢功能障碍相关的脂肪性肝炎 (MASH) 的能力。然而，鉴于其在体外的不稳定性，我们开发了一种肠道定植益生菌，用于持续原位产生粪胆素原
-为了实现这一目标，我们结合了活性引导的蛋白质纯化、蛋白质功能预测和生化测定，以描绘涉及四种酶的胆红素到甾胆素原四步途径中的跨物种细菌合作。在该途径的指导下，我们设计了产生粪胆素原的益生菌MEc30-SBG，在两种小鼠模型中单剂量灌胃后，该益生菌改善了MASH。总之，这些发现阐明了粪胆素原的生物合成，并为MASH干预提供了临床前概念证明
-- **链接：** https://doi.org/10.1016/j.cell.2026.11.007
+虽然T细胞接合剂 (TCE) 和嵌合抗原受体 (CAR)-T细胞疗法显示出B细胞消除的临床前景，但安全性、有效性和耐久性方面的挑战仍然存在。 ABO2203是一种脂质纳米颗粒配制的信使RNA (mRNA)，编码CD19靶向TCE。在转基因小鼠中，与TCE蛋白相比，ABO2203诱导B细胞完全耗尽，细胞因子释放减弱。在一项涉及三名难治性继发性免疫性血小板减少症患者的首次人体研究中，ABO2203实现了快速且完全的外周B细胞耗竭，并持续耗竭骨髓。通过6个月的随访，患者表现出持久的血小板恢复、血清学改善和疾病活动度降低。 ABO2203耐受性良好，仅出现1级和2级不良事件，无细胞因子释放综合征
+观察到主要是过渡型B细胞和初始B细胞的B细胞重建。这些发现确立了mRNA编码的TCE作为B细胞介导的自身免疫性疾病的有效且更安全的治疗方式
+- **链接：** https://doi.org/10.1016/j.cell.2026.08.039
 
 #### 第 3 篇
-- **中文标题：** 迷走神经脑肠轴通过神经成纤维细胞串扰协调产后肠道成熟
-- **英文原题：** A vagal brain-gut axis orchestrates postnatal intestinal maturation through neuro-fibroblast crosstalk.
-- **日期：** 2026-12-02
-- **作者：** Xiaoran Zhao；Shaorui Liu；Ruodi Yang；Huiting Xi；Wenjun Lu；Jiawei Wang；Hui Li；Yinsheng Wang
+- **中文标题：** 工程化 T 细胞通过校准信号广泛分布在健康大脑中
+- **英文原题：** Engineered T cells extensively populate the healthy brain via calibrated signaling.
+- **日期：** 2026-12-07
+- **作者：** William H Xie；Mina Negahban；Sanemnur Goktas；Xinlan Wen；William A Nyberg；Bella Ding；Jane Oberhauser；Alexander J Pennacchio
 - **文章类型：** Journal Article
-- **关键词：** ISC niche / autism / brain-gut axis / fibroblasts / intestine / neurodevelopment / postnatal development / stromal cells / suckling-to-weaning transition / vagal motor neuron
-- **研究问题：** 该研究围绕“迷走神经脑肠轴通过神经成纤维细胞串扰协调产后肠道成熟”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+- **关键词：** Alzheimer’s disease / CAR T cell therapy / CNS immune cell engineering / T cell differentiation / T cell memory / T cells in the CNS / blood-brain barrier / brain borders / brain vasculature / neuroimmune privilege
+- **研究问题：** 该研究聚焦于“工程化 T 细胞通过校准信号广泛分布在健康大脑中”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
 - **发现 / Highlight：**
-1. 该研究围绕“迷走神经脑肠轴通过神经成纤维细胞串扰协调产后肠道成熟”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
-2. 围绕“迷走神经脑肠轴通过神经成纤维细胞串扰协调产后肠道成熟”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
+1. 该研究聚焦于“工程化 T 细胞通过校准信号广泛分布在健康大脑中”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+2. 围绕“工程化 T 细胞通过校准信号广泛分布在健康大脑中”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
 3. 该研究为神经系统疾病相关机制阐释及后续干预策略提供了新的切入点。
 - **摘要：**
-在向固体食物过渡期间，肠道的适当成熟对于哺乳动物的生存至关重要。尽管脑肠轴控制成人胃肠道生理机能，但其在协调早期肠道发育中的作用仍不清楚。在这里，我们发现迷走神经背运动核（DMV）中的神经元通过指示对上皮成熟以实现成人肠道功能至关重要的促成熟成纤维细胞生态位来协调出生后肠道成熟。通过迷走神经特异性删除Kdm6b（一种与神经发育障碍有关的组蛋白去甲基化酶）来消除DMV神经元或损害其发育，从而严重破坏成纤维细胞分化和随后的上皮成熟。从机制上讲，这种DMV驱动的生态位重塑依赖于胆碱能信号传导
-成纤维细胞特异性删除乙酰胆碱受体Chrnb1会损害分化，而恢复乙酰胆碱信号则可挽救DMV破坏小鼠中成纤维细胞的发育。因此，我们的研究结果确定了控制出生后肠道发育的DMV-成纤维细胞轴，将脑-肠轴从生理稳态扩展到早期发育调节，并为神经发育障碍中胃肠道合并症提供了机制见解
-- **链接：** https://doi.org/10.1016/j.cell.2026.11.009
+中枢神经系统 (CNS) 长期以来被认为具有免疫特权，它通过仍不完全了解的机制限制T细胞积累。在这里，我们发现脑实质中T细胞的稀缺是由持久性检查点控制的，该检查点选择性地允许干细胞样记忆T细胞状态。我们开发了一种基于免疫受体酪氨酸的激活基序 (ITAM) 调节的嵌合抗原受体 (CAR)，称为4X3，可校准信号以支持这些状态。一次全身注射脑抗原靶向4X3 CAR T细胞可产生超过200,000个细胞，这些细胞可持久存在于健康小鼠大脑中，且不会损害血脑屏障的完整性。即使在直接中枢神经系统递送后，具有相同粘合剂的传统CAR也会失败。因此，抗原识别和CNS访问是不够的：持久性取决于T细胞状态
+在阿尔茨海默病模型中，分泌有效负载、靶向淀粉样蛋白 β 的4X3 CAR T细胞定位于斑块，促进清除并挽救认知缺陷。我们揭示了神经免疫特权背后的状态选择性持久性检查点，并建立了持久、系统性CNS T细胞疗法的平台
+- **链接：** https://doi.org/10.1016/j.cell.2026.11.019
 
 ### Cell metabolism
 #### 第 1 篇
-- **中文标题：** 饮食-微生物组相互作用通过肠-脑神经代谢回路塑造应激敏感性
-- **英文原题：** Diet-microbiome interaction shapes stress susceptibility via a gut-brain neurometabolic circuit.
-- **日期：** 2026-12-01
-- **作者：** Youying Zhang；Ruizhe Nie；Zixin Chen；Xuanyao Li；Zemin Li；Yuanlong Hou；Chunyu Li；Guangbo Kang
+- **中文标题：** 放疗诱导的肿瘤β-羟基丁酸重新编程巨噬细胞以获得抗肿瘤免疫
+- **英文原题：** Radiotherapy-induced tumor β-hydroxybutyrate reprograms macrophages for antitumor immunity.
+- **日期：** 2026-12-10
+- **作者：** Mingjie Li；Qian Xu；Lichao Liu；Linlin Zheng；Donglin Kang；Ruijie Sun；Cheng Cheng；Ke Xu
 - **文章类型：** Journal Article
-- **关键词：** L-pipecolic acid / depression / diet-microbe interaction / gut microbiome / gut-brain axis / high-fat diet / lysine metabolism / neurometabolic circuit / oxytocin / stress susceptibility
-- **研究问题：** 该研究聚焦于“饮食-微生物组相互作用通过肠-脑神经代谢回路塑造应激敏感性”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+- **关键词：** hypofractionated radiotherapy / immunotherapy / macrophages / rectal cancer / β-hydroxybutyrate
+- **研究问题：** 该研究聚焦于“放疗诱导的肿瘤β-羟基丁酸重新编程巨噬细胞以获得抗肿瘤免疫”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
 - **发现 / Highlight：**
-1. 该研究聚焦于“饮食-微生物组相互作用通过肠-脑神经代谢回路塑造应激敏感性”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
-2. 研究确认“饮食-微生物组相互作用通过肠-脑神经代谢回路塑造应激敏感性”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
-3. 该研究为神经系统疾病相关机制阐释及后续干预策略提供了新的切入点。
+1. 该研究聚焦于“放疗诱导的肿瘤β-羟基丁酸重新编程巨噬细胞以获得抗肿瘤免疫”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+2. 围绕“放疗诱导的肿瘤β-羟基丁酸重新编程巨噬细胞以获得抗肿瘤免疫”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
+3. 该研究提示“放疗诱导的肿瘤β-羟基丁酸重新编程巨噬细胞以获得抗肿瘤免疫”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
 - **摘要：**
-饮食模式会影响情绪和行为，但这些影响背后的微生物信号和神经感觉机制仍不清楚。在这里，我们发现了一种微生物介导的肠脑回路，可以在高脂肪饮食（HFD）暴露期间动态调节应激敏感性。短期和长期HFD会不同程度地改变L-哌啶酸 (L-PipA)，这是一种由细菌吡咯啉-5-羧酸还原酶产生的代谢物，由室旁下丘脑 (PVH) 中的催产素能神经元感知。通过其天然生产者Alitipes dispar或生物工程菌株补充L-PipA可以增强应激恢复能力，这种作用与铁蛋白重链1 (FTH1) 相关催产素分泌以及连接PVH催产素能神经元和外侧间隔 γ-氨基丁酸 (GABA能) 神经元的神经回路有关。
-在人类中，经过5天的HFD干预后，抑郁症患者的循环L-PipA水平降低，但健康志愿者的循环L-PipA水平升高。总之，这些发现揭示了调节压力相关行为的饮食-微生物组-神经回路轴，并提出了增强压力恢复能力的潜在策略
-- **链接：** https://doi.org/10.1016/j.cmet.2026.10.014
+大分割放射治疗 (HFRT) 重塑了肿瘤免疫微环境 (TIME)，但微卫星稳定 (MSS) 结直肠癌 (CRC) 中潜在的代谢串扰仍不清楚。在这里，我们证明暴露于HFRT的CRC细胞通过转录因子KLF10上调生酮酶HMGCS2，从而驱动TIME中的 β-羟基丁酸 (β-HB) 积累。这种肿瘤来源的 β-HB主要作用于单核细胞来源的巨噬细胞 (MDM)，这种代谢相互作用主导着HFRT诱导的抗肿瘤免疫。从机制上讲，β-HB通过组蛋白H3赖氨酸27 (H3K27bhb) 上的赖氨酸 β-羟基丁酰化 (Kbhb) 诱导MDM的M1样极化，从而表观遗传激活激活蛋白1 (AP-1) 介导的促炎程序以启动CD8+ T细胞
+此外，我们还进行了一项以完全缓解（CR）率作为主要终点的2期临床试验。该研究已在ClinicalTrials.gov上注册 (NCT07239466)。结果表明，将HFRT与 β-HB补充剂和免疫化疗相结合，在保持良好安全性的同时实现了70.4% 的CR率，支持了该治疗策略的转化潜力
+- **链接：** https://doi.org/10.1016/j.cmet.2026.11.010
 
 #### 第 2 篇
-- **中文标题：** 过去肝损伤的先天免疫记忆促进缺血性心脏炎症
-- **英文原题：** Innate immune memory of past hepatic injury promotes ischemic cardiac inflammation.
-- **日期：** 2026-12-01
-- **作者：** Sheng Zhang；Yunkai Zhang；Xuewen Duan；Yong Tan；Bo Wang；Diwei Du；Ying Xia；Lijie Ma
+- **中文标题：** 线粒体检查点维持癌症伪装
+- **英文原题：** The mitochondrial checkpoint sustains cancer camouflage.
+- **日期：** 2026-12-07
+- **作者：** Lorenzo Galluzzi；Ani Mikoyan；Christopher W Schultz
 - **文章类型：** Journal Article
-- **关键词：** cardiac macrophages / hepatic dysfunction / histone modification / innate immune memory / ischemic cardiac diseases / palmitic acid / post-infarction repair / trained immunity
-- **研究问题：** 该研究聚焦于“过去肝损伤的先天免疫记忆促进缺血性心脏炎症”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+- **研究问题：** 该研究围绕“线粒体检查点维持癌症伪装”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
 - **发现 / Highlight：**
-1. 该研究聚焦于“过去肝损伤的先天免疫记忆促进缺血性心脏炎症”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
-2. 围绕“过去肝损伤的先天免疫记忆促进缺血性心脏炎症”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
-3. 该研究提示相关代谢或微生态环节可能成为疾病风险分层与干预优化的重要抓手。
+1. 该研究围绕“线粒体检查点维持癌症伪装”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+2. 研究确认“线粒体检查点维持癌症伪装”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+3. 该研究提示“线粒体检查点维持癌症伪装”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
 - **摘要：**
-肝脏疾病经常与心血管疾病共存，导致预后恶化。然而，器官间通讯的机制和历史性肝损伤的影响仍有待阐明。在此，我们报告历史性肝损伤会触发先天免疫系统的长期重编程，使造血干细胞分化偏向骨髓命运，并加重心肌梗塞（MI）期间的炎症损伤。这种免疫记忆在骨髓移植和联体共生模型中是可传播的。受损肝脏来源的棕榈酸负责记忆形成过程中心脏巨噬细胞的代谢重新布线，并在含有激活蛋白-1基序的肝损伤相关记忆（“HepMem”）基因的转录调控区域中建立持久的表观遗传特征
-HepMem单核细胞/巨噬细胞在肝损伤小鼠中扩增，并增强MI后炎症级联反应和不良心脏重塑。因此，先天免疫记忆将过去的肝损伤与心肌梗死联系起来，指导炎症性心脏合并症的有前途的治疗方法
-- **链接：** https://doi.org/10.1016/j.cmet.2026.10.012
+肿瘤细胞逃避抗癌免疫的一种机制是躲避免疫效应细胞。杰克逊等人的最新数据。证明线粒体有效的蛋白质输入减少了癌细胞质膜上的MHC I类暴露，从而限制了它们对CD8+ 细胞毒性T淋巴细胞的可见性
+- **链接：** https://doi.org/10.1016/j.cmet.2026.11.015
 
 #### 第 3 篇
-- **中文标题：** 阻断 PD-L2 可防止衰老细胞积累和与年龄相关的功能障碍
-- **英文原题：** Blocking PD-L2 prevents senescent cell accumulation and age-related dysfunction.
-- **日期：** 2026-12-01
-- **作者：** Selim Chaib；Larissa G P Langhi Prata；Masayoshi Suda；Andres Sola；Thomas J Mitchell；Zacharias P Anastasiadis；Hawley E Kunz；Jia Nie
+- **中文标题：** β-arrestin 1 对 β 细胞中 GLP-1R 功能的影响因不同配体而异
+- **英文原题：** The impact of β-arrestin 1 on GLP-1R function in β cells varies across distinct ligands.
+- **日期：** 2026-12-11
+- **作者：** Hyunji Lee；Michelle Y Chan；Aaron Novikoff；Jonathan D Douros；Jessica Cannavino；Donald Wothe；Thomas Kruse；Patrick J Knerr
 - **文章类型：** Journal Article
-- **关键词：** PD-1 / PD-L1 / PD-L2 / aging / cellular senescence / immune-related adverse events / immunotherapy / irAE / sPD-L2 / senolytics
-- **研究问题：** 该研究聚焦于“阻断 PD-L2 可防止衰老细胞积累和与年龄相关的功能障碍”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+- **关键词：** GLP-1 / glucagon / islets / semaglutide / tirzepatide
+- **研究问题：** 该研究围绕“β-arrestin 1 对 β 细胞中 GLP-1R 功能的影响因不同配体而异”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
 - **发现 / Highlight：**
-1. 该研究聚焦于“阻断 PD-L2 可防止衰老细胞积累和与年龄相关的功能障碍”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
-2. 围绕“阻断 PD-L2 可防止衰老细胞积累和与年龄相关的功能障碍”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
-3. 该研究提示“阻断 PD-L2 可防止衰老细胞积累和与年龄相关的功能障碍”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
+1. 该研究围绕“β-arrestin 1 对 β 细胞中 GLP-1R 功能的影响因不同配体而异”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+2. 研究确认“β-arrestin 1 对 β 细胞中 GLP-1R 功能的影响因不同配体而异”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+3. 该研究为“β-arrestin 1 对 β 细胞中 GLP-1R 功能的影响因不同配体而异”相关机制的外推验证与后续应用研究提供了明确方向。
 - **摘要：**
-衰老细胞通常会被免疫系统清除，但会随着年龄的增长而积累，导致多种疾病，包括代谢功能障碍和健康受损。虽然免疫检查点抑制剂在癌症中已得到充分研究，但程序性细胞死亡配体2 (PD-L2) 在非癌性、与年龄相关的细胞衰老中的作用仍不清楚。我们发现，PD-L2在分离的人类衰老细胞中以及衰老过程中表达上调，而senolytics可以去除与年龄相关、高度表达PD-L2的衰老细胞。年老的PD-L2敲除小鼠比年老的野生型小鼠积累更少的衰老细胞，并且它们的胰岛素敏感性和握力更强。抗PD-L2疗法恢复了老年野生型小鼠的胰岛素敏感性。 PD-L2作为衰老细胞的免疫检查点，使它们能够逃避免疫清除并促进其在衰老过程中的持久存在
-靶向衰老细胞中的PD-L2可能是缓解与细胞衰老相关的年龄相关功能障碍的策略
-- **链接：** https://doi.org/10.1016/j.cmet.2026.08.014
+胰高血糖素样肽1受体 (GLP-1R) 招募 β-抑制蛋白以及G蛋白；然而，这些GLP-1R配体途径的相对作用仍未完全确定。在此，特异性删除 β 细胞 (Arrb1βcell-/-) 中的 β-arrestin 1 (Arrb1) 会导致糖耐量受损，这种效应归因于GLP-1R上胰高血糖素的促胰岛素作用减弱。相反，胰岛素对GLP-1的反应增强，支持胰高血糖素作为 α 与 β 细胞通讯的主要介质，并建立GLP-1R上的 β-arrestin 1活性作为配体依赖性。不同配体对GLP-1R激动剂药理学的影响也各不相同，其中索马鲁肽的作用明显减弱。在人胰岛中，索马鲁肽的活性与ARRB1表达相关，并且人胰岛中ARRB1的敲低或过表达揭示了索马鲁肽特异性作用
+因此，β-arrestin 1是GLP-1R药理学中的配体依赖性节点，可变的ARRB1表达可能导致对基于GLP-1R的疗法的异质反应
+- **链接：** https://doi.org/10.1016/j.cmet.2026.11.012
 
 ### Nature Metabolism
 #### 第 1 篇
-- **中文标题：** Senolytic 治疗可改善糖尿病临床前模型的胰岛移植结果
-- **英文原题：** Senolytic treatment improves islet transplantation outcomes in preclinical models of diabetes.
-- **日期：** 2026-12-04
-- **作者：** Kanako Iwasaki；Priscila Carapeto；Jennifer Hollister-Lock；Christopher Cahill；Anthony B Lagnado；Sandra Le；Maya Jackson；Diana Jurk
+- **中文标题：** 代谢组学特征将饮食模式与 2 型糖尿病风险联系起来
+- **英文原题：** Metabolomic signatures link dietary patterns to type 2 diabetes risk.
+- **日期：** 2026-12-10
+- **作者：** Huan Yun；Jie Hu；Vishal Sarsani；Xavier Loffree；Kai Luo；Buu Truong；Fenglei Wang；Magdalena Sevilla-Gonzalez
 - **文章类型：** Journal Article
-- **研究问题：** 该研究聚焦于“Senolytic 治疗可改善糖尿病临床前模型的胰岛移植结果”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+- **研究问题：** 该研究关注“代谢组学特征将饮食模式与 2 型糖尿病风险联系起来”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
 - **发现 / Highlight：**
-1. 该研究聚焦于“Senolytic 治疗可改善糖尿病临床前模型的胰岛移植结果”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
-2. 围绕“Senolytic 治疗可改善糖尿病临床前模型的胰岛移植结果”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
+1. 该研究关注“代谢组学特征将饮食模式与 2 型糖尿病风险联系起来”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
+2. 研究建立或验证了围绕“代谢组学特征将饮食模式与 2 型糖尿病风险联系起来”的方法学框架，使目标现象能够被更稳定地预测或量化。
 3. 该研究提示相关代谢或微生态环节可能成为疾病风险分层与干预优化的重要抓手。
 - **摘要：**
-胰岛移植已被证明可以减少1型糖尿病患者的外源胰岛素需求1。然而，移植物胰岛素分泌逐渐恶化，限制了其持续的临床疗效2。移植物功能下降的机制仍不完全清楚。由于胰腺 β 细胞衰老在应激反应和糖尿病发病机制中发挥作用3,4，我们假设它在移植物功能障碍中发挥作用。在这里，我们发现，将人类和啮齿动物胰岛移植到血糖正常和链佐星诱导的高血糖受体后，产生胰岛素的β细胞中的细胞衰老会导致移植物功能障碍。专门从移植物中消除衰老细胞可改善基因工程小鼠的胰岛素分泌和葡萄糖耐量
-此外，在使用人胰岛的移植模型中，senolytic治疗（达沙替尼和槲皮素）延迟了移植物功能障碍。缺氧应激被认为是胰岛移植后 β 细胞衰老的潜在因素。这些结果支持senolytics改善1型糖尿病患者胰岛移植结果的治疗潜力
-- **链接：** https://doi.org/10.1038/s42255-026-01667-w
+饮食模式有助于代谢健康，但饮食代谢反应的个体差异如何影响疾病风险仍不清楚。在这里，我们通过整合五个前瞻性队列中21,474名参与者的代谢组学、基因组、宏基因组、饮食和临床数据，得出八种饮食模式的代谢组学特征。这些特征捕捉了共享的和特定饮食的特征，这些特征与不同人群的相应饮食模式一致相关。健康饮食的特征与较低的2型糖尿病 (T2D) 风险相关，而不健康、促炎和高胰岛素饮食的特征与较高的风险相关。值得注意的是，这些代谢组学特征比自我报告的饮食指数更有效地区分T2D风险
+全基因组分析确定了20个特征相关基因座，将宿主遗传学与饮食反应和T2D病理生理学相关途径联系起来。肠道宏基因组分析确定了26种相关的微生物物种和特定的微生物代谢物关系，表明这些特征捕获了饮食反应的微生物组依赖性成分。总之，这些发现将代谢组学特征确立为可重复的生物标志物，整合了饮食摄入、宿主遗传学和肠道微生物群，为精准营养研究提供了框架
+- **链接：** https://doi.org/10.1038/s42255-026-01671-0
 
 ### immunity
 #### 第 1 篇
-- **中文标题：** 逆转录元件特异性组织驻留 CD8+ T 细胞控制皮肤修复和炎症倾向
-- **英文原题：** Retroelement-specific tissue-resident CD8+ T cells control skin repair and predisposition to inflammation.
-- **日期：** 2026-12-01
-- **作者：** Alexandria C Wells；Verena M Link；Djalma Souza Lima-Junior；Margery Smelkinson；Siddharth R Krishnamurthy；Liang Chi；Elisha Segrist；Claudia A Rivera
+- **中文标题：** 微生物组反应性 TMIGD2hi Th17 子集在肠上皮空间富集，并在炎症性肠病中扩展
+- **英文原题：** A microbiome-reactive TMIGD2hi Th17 subset is spatially enriched at the intestinal epithelium and expanded in inflammatory bowel disease.
+- **日期：** 2026-12-08
+- **作者：** Thomas K Pedersen；Tanvi Jain；Åsa Segerstolpe；Crystal Lin；Angela R Shih；Luezhen Yuan；Orr Ashenberg；Marco E Kaper
 - **文章类型：** Journal Article
-- **关键词：** Langerhans cells / barrier immunity / endogenous retroelements / psoriasis / tissue resident CD8(+) T cells / wound repair
-- **研究问题：** 该研究围绕“逆转录元件特异性组织驻留 CD8+ T 细胞控制皮肤修复和炎症倾向”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+- **关键词：** IBD / T cells / inflammation / inflammatory bowel disease / microbiome / mucosal immunology / single-cell RNA sequencing / single-cell TCR sequencing / spatial transcriptomics
+- **研究问题：** 该研究围绕“微生物组反应性 TMIGD2hi Th17 子集在肠上皮空间富集，并在炎症性肠病中扩展”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
 - **发现 / Highlight：**
-1. 该研究围绕“逆转录元件特异性组织驻留 CD8+ T 细胞控制皮肤修复和炎症倾向”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
-2. 研究确认“逆转录元件特异性组织驻留 CD8+ T 细胞控制皮肤修复和炎症倾向”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
-3. 该研究为“逆转录元件特异性组织驻留 CD8+ T 细胞控制皮肤修复和炎症倾向”相关机制的外推验证与后续应用研究提供了明确方向。
+1. 该研究围绕“微生物组反应性 TMIGD2hi Th17 子集在肠上皮空间富集，并在炎症性肠病中扩展”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+2. 研究确认“微生物组反应性 TMIGD2hi Th17 子集在肠上皮空间富集，并在炎症性肠病中扩展”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+3. 该研究提示相关代谢或微生态环节可能成为疾病风险分层与干预优化的重要抓手。
 - **摘要：**
-存在于屏障组织中的T细胞有助于病原体防御并塑造组织生理学。在这里，我们检查了皮肤T细胞识别的抗原的性质。暴露于外源性压力源（包括非炎症性去污剂）会促进皮肤中带有与17型免疫相关的基因表达特征的CD8+ T细胞的积累。这些细胞受到局部调节性T细胞的严格控制，并以环境依赖性方式促进伤口修复和银屑病炎症。 CD8+ T细胞对无菌应激源的反应表明存在自身反应性，包括对内源性逆转录因子 (ERE) 的反应性。朗格汉斯细胞是皮肤中CD8+ T细胞积累所必需的，并且独特地表现出高ERE表达，并在外源应激时进一步增加
-对LINE-1元件有反应的CD8+ T细胞在基线时可检测到，并成为亚临床和致病应激诱导的皮肤T细胞反应的重要组成部分。因此，组织限制性逆转录元件特异性T细胞积极促进外周T细胞库的形成，对组织免疫环境和炎症产生影响
-- **链接：** https://doi.org/10.1016/j.immuni.2026.11.004
+肠道CD4+ T细胞亚群直接识别共生细菌并协调耐受性与保护性免疫。我们对CD4+ T细胞特异性和相应功能表型的了解有限，这为破译适应性免疫系统介导的粘膜稳态和炎症机制造成了障碍。为了解决这个问题，我们利用SusC中的免疫显性拟杆菌表位对炎症性肠病 (IBD) 患者肠道组织中的SusC特异性和总CD4+ T细胞景观进行单细胞分析。通过并行分析表型和T细胞受体特异性，我们发现了IBD中T辅助细胞17 (Th17) 细胞的表型多样化，并鉴定了上皮定位的SusC反应性Th17子集，即BACH2lo、GZMAhi，并表达共刺激受体TMIGD2
+总之，我们的结果强调了跟踪共生特异性T细胞反应来定义与微生物组耐受性丧失相关的Th17细胞专门亚群的效用
+- **链接：** https://doi.org/10.1016/j.immuni.2026.09.026
+
+#### 第 2 篇
+- **中文标题：** CD8+ T 细胞共同选择干扰伤害感受以驱动肿瘤进展的功能障碍
+- **英文原题：** CD8+ T cells co-opt interference with nociception to drive dysfunction with tumor progression.
+- **日期：** 2026-12-08
+- **作者：** Davide Mangani；Linglin Huang；Nicole M Carter；Meromit Singer；Hanning Cheng；Giulia Escobar；Katherine Tooley；Jackson Nyman
+- **文章类型：** Journal Article
+- **关键词：** T cell dysfunction / immunotherapy / longitudinal analysis / opioid / single-cell transcriptomics / tumor
+- **研究问题：** 该研究聚焦于“CD8+ T 细胞共同选择干扰伤害感受以驱动肿瘤进展的功能障碍”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+- **发现 / Highlight：**
+1. 该研究聚焦于“CD8+ T 细胞共同选择干扰伤害感受以驱动肿瘤进展的功能障碍”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+2. 围绕“CD8+ T 细胞共同选择干扰伤害感受以驱动肿瘤进展的功能障碍”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
+3. 该研究提示“CD8+ T 细胞共同选择干扰伤害感受以驱动肿瘤进展的功能障碍”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
+- **摘要：**
+肿瘤微环境（TME）随着肿瘤进展而动态变化，需要纵向分析来捕捉这些变化并为治疗策略提供信息。在这里，我们采用时间分辨单细胞转录组学来表征不断演变的黑色素瘤免疫景观。我们观察到肿瘤浸润免疫细胞的丰度、基因表达和通路活性的变化。在CD8+ T细胞中，功能障碍的获得与Penk表达增加相关，Penk编码内源性阿片类药物前体脑啡肽原。 Penk在CD8+ T细胞中的遗传扰动，以及阿片类信号传导的药理拮抗作用，改善了临床前模型中肿瘤抗原特异性CD8+ T细胞效应功能和免疫治疗反应
+在接受免疫治疗的患者中，阿片类药物的使用与多种肿瘤类型的无进展生存期显着降低相关。因此，我们发现，长期刺激的CD8+ T细胞通过选择神经系统用来抑制疼痛感知的途径来调节其功能，这突显了接受免疫治疗的患者基于阿片类药物的疼痛管理的影响
+- **链接：** https://doi.org/10.1016/j.immuni.2026.11.003
+
+#### 第 3 篇
+- **中文标题：** 感觉神经元 mTORC1 激酶信号传导建立神经免疫记忆，启动过敏免疫
+- **英文原题：** Sensory neuronal mTORC1 kinase signaling establishes neuroimmune memory that initiates allergic immunity.
+- **日期：** 2026-12-08
+- **作者：** Xueping Zhu；Haibo Yang；Haoting Zhan；Isabela J Kernin；Dean R Buttaci；Ngoc Le；Cai Han；Parth R Naik
+- **文章类型：** Journal Article
+- **关键词：** Th2 differentiation / allergy / cross-sensitization / dendritic cells / itch / mTORC1 / metabolism / neuroimmune memory / neuroimmunology / sensory neurons
+- **研究问题：** 该研究围绕“感觉神经元 mTORC1 激酶信号传导建立神经免疫记忆，启动过敏免疫”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+- **发现 / Highlight：**
+1. 该研究围绕“感觉神经元 mTORC1 激酶信号传导建立神经免疫记忆，启动过敏免疫”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+2. 研究确认“感觉神经元 mTORC1 激酶信号传导建立神经免疫记忆，启动过敏免疫”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+3. 该研究为神经系统疾病相关机制阐释及后续干预策略提供了新的切入点。
+- **摘要：**
+环境过敏原富含蛋白酶活性，可激活皮肤感觉神经元，引发瘙痒和P物质释放，从而促进T辅助细胞 (Th)2细胞偏向CD301b+ 树突状细胞的迁移并启动过敏免疫。然而，过敏原通常是通过重复的阈下暴露而遇到的，并且这些过敏原如何累积诱导致敏尚不清楚。我们确定了神经免疫记忆的感觉神经元固有机制。蛋白酶过敏原暴露诱导了感觉神经元中雷帕霉素复合物1 (mTORC1) 激酶信号传导和转录激活剂过氧化物酶体增殖物激活受体 γ 共激活剂-1α (PGC-1α) 相关线粒体重塑的持续机械靶标，建立了具有增强神经元反应性的代谢启动状态
+再次接触过敏原后，这种状态会加剧瘙痒、CD301b+树突状细胞迁移和Th2细胞分化。破坏神经元mTORC1信号传导或线粒体稳定性可以消除这种放大作用，同时避免初级反应。这种机制适用于不同的蛋白酶过敏原，揭示了感觉神经元中mTORC1驱动的代谢重编程是过敏原交叉敏化和多敏化背后的先天神经免疫记忆的一种形式
+- **结果：**
+反复接触过敏原会增强再次接触后的感觉和免疫反应 <en>Repeated allergen exposure amplifies sensory and immune responses upon re-exposure</en>
+过敏原诱导的神经免疫训练不依赖于适应性淋巴细胞 <en>Allergen-induced neuroimmune training is independent of adaptive lymphocytes</en>
+过敏原诱导的神经免疫训练需要神经元激活 <en>Allergen-induced neuroimmune training requires neuronal activation</en>
+蛋白酶过敏原刺激诱导感觉神经元中 mTORC1 持续激活 <en>Protease allergen stimulation induces sustained mTORC1 activation in sensory neurons</en>
+过敏原诱导的神经免疫记忆需要感觉神经元 mTORC1 激活 <en>Sensory neuronal mTORC1 activation is required for allergen-induced neuroimmune memory</en>
+mTORC1 驱动线粒体重塑和代谢重编程以促进神经免疫记忆 <en>mTORC1 drives mitochondrial remodeling and metabolic reprogramming to promote neuroimmune memory</en>
+过敏原诱导的神经免疫训练可实现抗原无关的交叉致敏 <en>Allergen-induced neuroimmune training enables antigen-independent cross-sensitization</en>
+- **链接：** https://doi.org/10.1016/j.immuni.2026.08.012
 
 ### Nature Immunology
 #### 第 1 篇
-- **中文标题：** 孕产妇和早期肥胖会影响 CD4+ T 细胞命运以损害疫苗免疫力
-- **英文原题：** Maternal and early life obesity programs CD4+ T cell fate to impair vaccine immunity.
-- **日期：** 2026-12-01
-- **作者：** Michaël F Michieletto；Monica T Jimenez；Atishay Jay；Michelle Y Y Lee；Jean-Christophe Beltra；Corentin Le Saos-Patrinos；Samir U Sayed；Megan L Clark
-- **文章类型：** Journal Article
-- **研究问题：** 该研究围绕“孕产妇和早期肥胖会影响 CD4+ T 细胞命运以损害疫苗免疫力”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+- **中文标题：** 桥接脓毒症后并发症与加速生物衰老的靶向治疗
+- **英文原题：** Bridging post-sepsis complications with accelerated biological aging for targeted therapies.
+- **日期：** 2026-12-11
+- **作者：** Krystallenia Paniskaki；Athanasios Ziogas；Evangelos Giamarellos-Bourboulis；Jaap Ten Oever；Mihai G Netea
+- **文章类型：** Review
+- **研究问题：** 该研究围绕“桥接脓毒症后并发症与加速生物衰老的靶向治疗”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
 - **发现 / Highlight：**
-1. 该研究围绕“孕产妇和早期肥胖会影响 CD4+ T 细胞命运以损害疫苗免疫力”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
-2. 研究确认“孕产妇和早期肥胖会影响 CD4+ T 细胞命运以损害疫苗免疫力”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
-3. 该研究提示相关代谢或微生态环节可能成为疾病风险分层与干预优化的重要抓手。
+1. 该研究围绕“桥接脓毒症后并发症与加速生物衰老的靶向治疗”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+2. 研究确认“桥接脓毒症后并发症与加速生物衰老的靶向治疗”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+3. 该研究为“桥接脓毒症后并发症与加速生物衰老的靶向治疗”相关机制的外推验证与后续应用研究提供了明确方向。
 - **摘要：**
-在出生后的头3年里，儿童平均经历14次感染，并接种了针对大约15种病原体的疫苗，但在这一关键时期，孕产妇和早期肥胖是否会改变适应性免疫反应，目前尚不清楚。使用反映孕产妇和儿童肥胖之间流行病学联系的小鼠模型，我们发现怀孕期间或产后早期（而非成年期）的高脂肪饮食会重塑幼稚CD4+ T细胞的表观遗传和转录景观，并损害其分化为滤泡辅助性T（TFH）细胞和支持生发中心响应基于mRNA和基于蛋白质的疫苗的反应的能力。从机制上讲，泛素编辑酶A20 (Tnfaip3) 的表观遗传抑制是这些缺陷的核心驱动因素
-A20单倍体不足的儿科患者表现出循环TFH细胞显着减少。总而言之，这些研究结果表明，孕产妇和早期肥胖是关键发育窗口期间适应性免疫的决定因素
-- **结果：**
-早期肥胖会损害 TFH 细胞和 GC 反应 <en>Early life obesity impairs TFH cell and GC responses</en>
-早期肥胖从本质上损害 TFH 细胞命运 <en>Early life obesity intrinsically impairs TFH cell fate</en>
-子宫内或产后 HFD 会损害 TFH 细胞和 GC 反应 <en>In utero or postnatal HFD impairs TFH cell and GC responses</en>
-生命早期 HFD 通过 A20 抑制损害 TFH 反应 <en>Early life HFD impairs TFH responses via A20 repression</en>
-- **链接：** https://doi.org/10.1038/s41590-026-02700-6
-
-#### 第 2 篇
-- **中文标题：** 巨噬细胞中的自噬减少了 IL-1α 介导的针对肺部感染的免疫启动
-- **英文原题：** Autophagy in macrophages curtails IL-1α-mediated immune priming against lung infections.
-- **日期：** 2026-12-01
-- **作者：** Xiaoyan Cui；Xiwen Zhang；Siwei Feng；Junnan Chen；Shengxiao Zhang；Georgia R Sampedro；Hongyan Gao；Irnov Irnov
-- **文章类型：** Journal Article
-- **研究问题：** 该研究围绕“巨噬细胞中的自噬减少了 IL-1α 介导的针对肺部感染的免疫启动”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
-- **发现 / Highlight：**
-1. 该研究围绕“巨噬细胞中的自噬减少了 IL-1α 介导的针对肺部感染的免疫启动”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
-2. 研究确认“巨噬细胞中的自噬减少了 IL-1α 介导的针对肺部感染的免疫启动”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
-3. 该研究提示相关代谢或微生态环节可能成为疾病风险分层与干预优化的重要抓手。
-- **摘要：**
-宿主对感染的抵抗力最初取决于先天免疫系统在首次接触入侵者时的反应程度，但这种启动背后的机制仍不完全清楚。在这里，我们发现基础自噬抑制了肺泡巨噬细胞（AM）中Il1a的表达以及针对金黄色葡萄球菌和甲型流感病毒（IAV）的保护性先天免疫启动，独立于微生物组和适应性免疫。灭活AM中的自噬基因会导致AM中IL-1α 的表达升高，从而增强中性粒细胞中的IL-1R-MyD88信号传导，并增加骨髓细胞向肺部的募集。结果，自噬缺陷小鼠表现出更有效的金黄色葡萄球菌清除能力，同时减少了肺损伤和炎症
-与自噬的基因失活类似，AM中IL-1α 的过度表达赋予了针对金黄色葡萄球菌和IAV的广谱保护，这表明微调免疫反应以对抗重要呼吸道感染的可能策略
-- **链接：** https://doi.org/10.1038/s41590-026-02699-w
-
-#### 第 3 篇
-- **中文标题：** 嵌合抗原受体工程 ILC2 用于靶向免疫调节
-- **英文原题：** Chimeric antigen receptor-engineered ILC2s for targeted immune regulation.
-- **日期：** 2026-12-01
-- **作者：** Siavash Mashhouri；Sinthuja Jegatheeswaran；Sarah J Colpitts；Jessica A Mathews；Kyle T Reid；Megan K Levings；Sarah Q Crome
-- **文章类型：** Journal Article
-- **研究问题：** 该研究围绕“嵌合抗原受体工程 ILC2 用于靶向免疫调节”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
-- **发现 / Highlight：**
-1. 该研究围绕“嵌合抗原受体工程 ILC2 用于靶向免疫调节”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
-2. 研究确认“嵌合抗原受体工程 ILC2 用于靶向免疫调节”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
-3. 该研究为“嵌合抗原受体工程 ILC2 用于靶向免疫调节”相关机制的外推验证与后续应用研究提供了明确方向。
-- **摘要：**
-嵌合抗原受体 (CAR) 工程已经改变了细胞免疫疗法，但CAR信号传导是否可以指导先天淋巴细胞功能用于治疗应用尚未确定。产生IL-10的ILC2 (ILC210) 可抑制临床前移植模型中的致病性T细胞反应，使其成为工程调节细胞疗法的有吸引力的候选者。在这里，我们表明CD28和CD3z是内源性信号模块，在ILC2激活中具有不同的表达动力学。我们用整合了这些结构域的CAR改造了人类ILC210，并证明通过CD3z、CD28或两者的CAR激活可诱导强劲的增殖和细胞因子产生，每个结构域诱导不同的转录程序，而组合的CD3z和CD28信号传导独特地诱导细胞毒性程序
-在异种移植物抗宿主疾病模型中，CAR-ILC210更有效地抑制人类T细胞的植入和活性，表现出增强的持久性并被运输到T细胞介导的损伤部位。这些发现将CAR-ILC2确立为可编程细胞疗法，其中CAR信号传导架构塑造了独特的ILC2效应程序
-- **结果：**
-人类 ILC2 表达 CD28 和 CD3z <en>Human ILC2s express CD28 and CD3ζ</en>
-CD28 表达在人 ILC2 中动态调节 <en>CD28 expression is dynamically regulated in human ILC2s</en>
-CD28 信号传导在 ILC2 中诱导独特的转录程序 <en>CD28 signaling induces a distinct transcriptional program in ILC2s</en>
-人 CAR-ILC210 的生成和功能表征 <en>Generation and functional characterization of human CAR-ILC210</en>
-抗原特异性 CAR 信号传导增强 ILC210 效应器功能 <en>Antigen-specific CAR signaling augments ILC210 effector function</en>
-CAR-ILC210细胞抑制xenoGVHD能力增强 <en>CAR-ILC210 cells have enhanced ability to inhibit xenoGVHD</en>
-A2.CD28z-CAR 在人 ILC2 中诱导抗原依赖性细胞毒性 <en>A2.CD28z-CAR induces antigen-dependent cytotoxicity in human ILC2s</en>
-CD3ze 和 CD28 信号传导激活 ILC210 中的细胞毒性程序 <en>CD3ζ and CD28 signaling activates cytotoxic programs in ILC210</en>
-CD28 和 CD3ze 在 CAR-ILC210 中诱导不同的转录程序 <en>CD28 and CD3ζ induce distinct transcriptional programs in CAR-ILC210</en>
-- **链接：** https://doi.org/10.1038/s41590-026-02705-1
+新的证据表明免疫衰老与脓毒症等严重感染之间存在双向联系。免疫老化会增加感染风险，而严重感染则进一步加速免疫老化。这种恶性循环会导致并发症增加、健康寿命缩短并导致过早死亡。从脓毒症急性期恢复后，长期结果的特点是免疫抑制和慢性全身炎症的结合，它们共同表征了生物衰老。这通常表现为复发性或继发性感染，通常被描述为持续性炎症、免疫抑制和分解代谢综合征 (PICS) 的临床表型
+在这篇综述中，我们重点关注通过疫苗接种或对PICS患者中观察到的免疫功能障碍进行药物调节来抵消脓毒症或严重感染引起的免疫老化加速的潜在策略。我们认为，通过战略性地重新利用具有抗炎和抗免疫衰老潜力的现有治疗药物，可以有效地实现PICS背景下的免疫调节
+- **链接：** https://doi.org/10.1038/s41590-026-02712-2
 
 ### Science Immunology
 #### 第 1 篇
-- **中文标题：** 重编程脂质应激产生 TME 逃避 CAR-γδT 细胞用于癌症免疫治疗
-- **英文原题：** Reprogramming lipid stress generates TME-evasive CAR-γδT cells for cancer immunotherapy.
-- **日期：** 2026-12-04
-- **作者：** Prithvi Sinha；Ruiying Su；Xin Wang；Yusha Sun；Jungmin Park；Zachary Lamplugh；Duo Zhang；Xinye Zhao
+- **中文标题：** DAP3 缺乏促进线粒体 dsRNA 形成和先天免疫激活
+- **英文原题：** DAP3 deficiency promotes mitochondrial dsRNA formation and innate immune activation.
+- **日期：** 2026-12-11
+- **作者：** Jian Han；Haoqing Shen；Wei Liang Gan；Vincent Tano；Larry Ng；Bryan Yik Loong Ng；Vanessa Hui En Ng；Jesslyn Zhou
 - **文章类型：** Journal Article
-- **研究问题：** 该研究聚焦于“重编程脂质应激产生 TME 逃避 CAR-γδT 细胞用于癌症免疫治疗”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+- **研究问题：** 该研究围绕“DAP3 缺乏促进线粒体 dsRNA 形成和先天免疫激活”所涉及的结构与分子识别问题展开，重点阐明关键相互作用如何决定下游生物学功能。
 - **发现 / Highlight：**
-1. 该研究聚焦于“重编程脂质应激产生 TME 逃避 CAR-γδT 细胞用于癌症免疫治疗”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
-2. 围绕“重编程脂质应激产生 TME 逃避 CAR-γδT 细胞用于癌症免疫治疗”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
-3. 该研究提示“重编程脂质应激产生 TME 逃避 CAR-γδT 细胞用于癌症免疫治疗”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
+1. 该研究围绕“DAP3 缺乏促进线粒体 dsRNA 形成和先天免疫激活”所涉及的结构与分子识别问题展开，重点阐明关键相互作用如何决定下游生物学功能。
+2. 研究识别了支撑“DAP3 缺乏促进线粒体 dsRNA 形成和先天免疫激活”的关键结构基础，并据此解释功能差异的来源。
+3. 该研究为“DAP3 缺乏促进线粒体 dsRNA 形成和先天免疫激活”相关机制的外推验证与后续应用研究提供了明确方向。
 - **摘要：**
-γδT细胞具有独特的桥接先天性免疫和适应性免疫的能力，具有癌症免疫治疗的潜力，但由于对其机制知之甚少，在体内常常举步维艰。在这里，我们确定了胶质母细胞瘤（GBM）中肿瘤微环境（TME）驱动的γδT细胞功能障碍轴，该轴由髓样脂质诱导、蛋白激酶RNA样内质网激酶（PERK）驱动的整合应激反应（ISR）精心策划，该应激反应重新编程包括IRF4、NR4A2/3和TBX21在内的转录因子网络。脂质组学分析表明，巨噬细胞衍生的棕榈油酸是PERK与其底物eIF2α 亲和力的有效增强剂，可触发ISR并抑制 γδT细胞功能。激活转录因子4 (ATF4) 敲除可抑制体内 αβT细胞，但激活 γδT细胞
-PERK消融增强了 γδT细胞浸润和持久性，使胶质母细胞瘤对小鼠模型和患者来源的肿瘤类器官中的EGFRvIII嵌合抗原受体 (CAR)-γδT细胞疗法敏感。我们的研究结果揭示了ISR激活的T细胞亚型特异性机制，并强调脂质诱导、PERK-ATF4介导的ISR的调节是一种有前景的策略，可用于改造TME逃避的CAR-γδT细胞用于癌症免疫治疗
-- **链接：** https://doi.org/10.1126/sciimmunol.aef8851
+线粒体双链RNA (mt-dsRNA) 的异常免疫激活与多种疾病有关。尽管mt-dsRNA可以通过线粒体RNA监视途径降解，但阻止mt-dsRNA形成的机制仍知之甚少。在这里，我们将死亡相关蛋白3 (DAP3) 鉴定为一种单链RNA (ssRNA) 结合蛋白，具有类似RNA伴侣的功能，影响线粒体RNA折叠并限制异常mt-dsRNA积累和胞质释放，与DAP3在线粒体翻译中的典型作用无关。肝脏特异性Dap3条件敲除小鼠表现出出生后早期致死、严重生长迟缓、肝脏炎症和广泛的dsRNA触发干扰素 (IFN) 反应
+dsRNA传感器Ifih1 (MDA5) 的基因消融减弱了IFN信号传导和免疫病理学并延长了生存期，支持dsRNA传感在疾病表现中的因果作用。在系统性红斑狼疮 (SLE) 等自身免疫性疾病中，DAP3表达与I型IFN特征呈负相关。总之，我们的研究结果确定了DAP3在维护线粒体RNA稳态中的免疫保护作用，并证明DAP3缺乏有助于mt-dsRNA诱导的免疫激活
+- **链接：** https://doi.org/10.1126/sciimmunol.ady5426
 
 #### 第 2 篇
-- **中文标题：** IL-12-Fc 分化肿瘤相关干细胞样 CD8 T 细胞以增强效应器并逆转耗竭程序
-- **英文原题：** IL-12-Fc differentiates tumor-associated stemlike CD8 T cells to boost effector and reverse exhaustion programs.
-- **日期：** 2026-12-04
-- **作者：** Romain Veber；Mélanie Charmoy；Tania Wyss；Imran Siddiqui；Massimo Andreatta；Joana Daradoumis；Alexandre Dumez；Laurie Bonneaux
+- **中文标题：** Epstein-Barr 病毒持久性和多发性硬化症的遗传决定因素集中在受感染的记忆 B 细胞中
+- **英文原题：** Genetic determinants of Epstein-Barr virus persistence and multiple sclerosis converge in infected memory B cells.
+- **日期：** 2026-12-11
+- **作者：** Yoshiaki Yasumizu；Namkwon Kim；Cyprien A Rivier；Jeonghyeon Moon；Shohei Kojima；Benjamin Meir Jacobs；Heng-Le Chen；Nicholas Buitrago-Pocasangre
 - **文章类型：** Journal Article
-- **研究问题：** 该研究聚焦于“IL-12-Fc 分化肿瘤相关干细胞样 CD8 T 细胞以增强效应器并逆转耗竭程序”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+- **研究问题：** 该研究围绕“Epstein-Barr 病毒持久性和多发性硬化症的遗传决定因素集中在受感染的记忆 B 细胞中”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
 - **发现 / Highlight：**
-1. 该研究聚焦于“IL-12-Fc 分化肿瘤相关干细胞样 CD8 T 细胞以增强效应器并逆转耗竭程序”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
-2. 围绕“IL-12-Fc 分化肿瘤相关干细胞样 CD8 T 细胞以增强效应器并逆转耗竭程序”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
-3. 该研究提示“IL-12-Fc 分化肿瘤相关干细胞样 CD8 T 细胞以增强效应器并逆转耗竭程序”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
+1. 该研究围绕“Epstein-Barr 病毒持久性和多发性硬化症的遗传决定因素集中在受感染的记忆 B 细胞中”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
+2. 研究确认“Epstein-Barr 病毒持久性和多发性硬化症的遗传决定因素集中在受感染的记忆 B 细胞中”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+3. 该研究为“Epstein-Barr 病毒持久性和多发性硬化症的遗传决定因素集中在受感染的记忆 B 细胞中”相关机制的外推验证与后续应用研究提供了明确方向。
 - **摘要：**
-具有干细胞样特性的CD8 T细胞，也称为祖细胞耗竭T (TpEX) 细胞，对于响应免疫治疗的肿瘤控制至关重要。在这里，我们研究了疫苗接种或免疫检查点阻断 (ICB) 免疫治疗期间作用于TpEX细胞的信号。我们发现免疫疗法将肿瘤相关的TpEX细胞暴露于白细胞介素2 (IL-2)/IL-15和IL-12信号，介导抗原驱动的扩增、自我更新和分化为具有裂解潜力的衰竭细胞。 IL-15/IL-15Rα 复合物的治疗范围扩大，而单价IL-12-Fc融合蛋白 (IL-12-Fc) 则耗尽肿瘤相关TpEX细胞
-IL-12-Fc治疗强制TpEX分化，部分是通过抑制干细胞因子TCF1（T细胞因子1），但通过诱导IL-2Rα、IL-2、颗粒酶和干扰素-γ 改善效应器扩张和功能，并通过稳定沉默TOX（胸腺细胞选择相关的高迁移率族盒）来逆转耗竭。与疫苗接种或ICB不同，IL-12深刻改变了肿瘤中干细胞样CD8 T细胞的命运和轨迹，证明了TpEX细胞相当大的可塑性，并表明IL-12的可用性限制了当前免疫疗法的功效
-- **链接：** https://doi.org/10.1126/sciimmunol.adx5370
-
-#### 第 3 篇
-- **中文标题：** 先天免疫细胞训练营：TLR9 诱导呼吸道病毒感染免疫力
-- **英文原题：** Innate immune cell bootcamp: TLR9 induces immunity against respiratory viral infection.
-- **日期：** 2026-12-04
-- **作者：** Bryan Machani；David R Martinez
-- **文章类型：** Journal Article
-- **研究问题：** 该研究围绕“先天免疫细胞训练营：TLR9 诱导呼吸道病毒感染免疫力”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
-- **发现 / Highlight：**
-1. 该研究围绕“先天免疫细胞训练营：TLR9 诱导呼吸道病毒感染免疫力”所指向的关键机制展开，旨在明确其在相关细胞、组织或疾病背景中的作用方式与后果。
-2. 研究确认“先天免疫细胞训练营：TLR9 诱导呼吸道病毒感染免疫力”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
-3. 该研究为“先天免疫细胞训练营：TLR9 诱导呼吸道病毒感染免疫力”相关机制的外推验证与后续应用研究提供了明确方向。
-- **摘要：**
-通过TLR9进行预防性激活可促进巨噬细胞和ILC介导的针对气道病毒感染的持久保护
-- **链接：** https://doi.org/10.1126/sciimmunol.aeo3419
+EB病毒 (EBV) 被认为是多发性硬化症 (MS) 和其他潜在自身免疫性疾病的触发因素，但宿主遗传学如何将EBV活性与MS联系起来仍不清楚。我们进行了EBV DNA阳性的跨祖先全基因组关联研究 (N = 617,186)，确定了38个候选基因与MS风险基因显着重叠的位点 (P = 1.3 × 10-12)。使用我们的单细胞EBV检测方法，我们对37名捐赠者进行了分析，并鉴定了1046个EBV阳性B细胞。 EBV主要处于潜伏期，B细胞受体分析表明EBV阳性记忆B细胞的分化模式发生了改变。 EBV阳性记忆B细胞在抗原加工、共刺激、细胞因子受体和运输相关基因表达方面表现出差异。 EBV和MS相关的多基因表达特征也在EBV阳性记忆B细胞中富集
+总之，这些发现定位了EBV活性的宿主遗传决定因素和EBV感染的记忆B细胞的MS易感性途径的融合
+- **链接：** https://doi.org/10.1126/sciimmunol.aei0178
 
 ### Bioinformatics
 #### 第 1 篇
-- **中文标题：** 知识驱动的多模式相互学习用于细胞系靶向抗癌肽预测
-- **英文原题：** Knowledge-driven multimodal mutual learning for cell line-targeted anticancer peptide prediction.
-- **日期：** 2026-11-30
-- **作者：** Xuan Liu；Jian Zhang；Chongyang Chen；Shichao Liu；Wen Zhang
+- **中文标题：** CAFT：零细胞微生物组数据的组合对数线性模型
+- **英文原题：** CAFT: A Compositional Log-Linear Model for Microbiome Data with Zero Cells.
+- **日期：** 2026-12-11
+- **作者：** Glen A Satten；Mo Li；Ni Zhao
 - **文章类型：** Journal Article
-- **研究问题：** 该研究聚焦于“知识驱动的多模式相互学习用于细胞系靶向抗癌肽预测”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
+- **关键词：** CAFT / FDR control / Microbiome / bias / compositionality / differentially abundant / inflated zeros / sensitivity
+- **研究问题：** 该研究关注“CAFT：零细胞微生物组数据的组合对数线性模型”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
 - **发现 / Highlight：**
-1. 该研究聚焦于“知识驱动的多模式相互学习用于细胞系靶向抗癌肽预测”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
-2. 围绕“知识驱动的多模式相互学习用于细胞系靶向抗癌肽预测”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
-3. 该研究提示“知识驱动的多模式相互学习用于细胞系靶向抗癌肽预测”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
-- **摘要：**
-动机：作为介于小分子和大分子之间的独特药物，抗癌肽（ACP）由于其高选择性和低毒性而在肿瘤治疗中具有巨大潜力。如今，计算ACP预测已成为生物测定筛选的一种经济高效的替代方案，但大多数方法仅限于识别生物活性，无法解决肿瘤细胞特异性靶向问题，这主要是因为注释数据稀疏
-结果：为了填补这一空白，我们整合了由五个完善的肽数据库编译而成的混合数据集，并提出了TargetPC，这是一种专为细胞系靶向ACP预测而定制的深度学习方法。 TargetPC通过预训练的蛋白质和组学模型对ACP和细胞系的多模态表示进行编码，并通过分层模内和模间融合将它们组合起来进行靶向预测。这种组合通过相互学习范式进一步增强，该范式从ACP和细胞系中提取领域知识，从而在稀疏监督下提高泛化能力。混合数据集上的实验结果证明了TargetPC的有效性，它在预测精度方面优于最先进的基线，并对未见过的ACP和细胞系保持了强大的泛化能力
-当扩展到分布外样本时，TargetPC已成功筛选出数十种针对乳腺癌细胞的新型ACP，并发现了其预测背后的生物基序。因此，我们的TargetPC有望成为以较低负担发现先导ACP的多功能工具
-可用性和实现：源代码和数据可在GitHub (https://github.com/liuxuan666/TargetPC) 上获取
-- **链接：** https://doi.org/10.1093/bioinformatics/btag656
-
-#### 第 2 篇
-- **中文标题：** SpLin：空间转录组学中模块共定位和热点跟踪的面向功能的框架
-- **英文原题：** SpLin: a function-oriented framework for module colocalization and hotspot tracking in spatial transcriptomics.
-- **日期：** 2026-12-01
-- **作者：** Wen Luo；Xuanting Jiang；Jihua Ouyang；Qin Liu；Le Liu；Haihua Liang；Xiaohong Xu；Zhenzhang Li
-- **文章类型：** Journal Article
-- **研究问题：** 该研究关注“SpLin：空间转录组学中模块共定位和热点跟踪的面向功能的框架”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
-- **发现 / Highlight：**
-1. 该研究关注“SpLin：空间转录组学中模块共定位和热点跟踪的面向功能的框架”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
-2. 研究建立或验证了围绕“SpLin：空间转录组学中模块共定位和热点跟踪的面向功能的框架”的方法学框架，使目标现象能够被更稳定地预测或量化。
-3. 该研究为神经系统疾病相关机制阐释及后续干预策略提供了新的切入点。
-- **摘要：**
-动机：空间解析转录组学保留了组织结构，同时能够研究空间基因表达模式。然而，将功能基因程序与组织解剖学联系起来并确定这些程序表现出协调活性的区域仍然具有挑战性。现有方法主要关注空间域分割或细胞组成推断，定位基因共表达模块、检测协调模块基因活动的空间热点、量化空间活动梯度以及解析几何扭曲组织中的空间模式的能力有限。
-结果：我们提出了SpatioLinear (SpLin)，这是一个用于面向功能的空间转录组分析的R框架。 SpLin识别基因共表达模块，绘制模块活性升高的区域，检测协调模块基因活性的热点，量化核心到外围的活性梯度，并对卷曲组织进行线性化，同时保留其空间几何形状。我们在包含九种小鼠和人体组织的10x Visium和Stereo-seq数据集上评估了SpLin。 SpLin将功能基因模块与组织结构联系起来，并识别候选保守的、衰老相关的、微生物群相关的和疾病特异性的空间程序
-值得注意的是，SpLin确定了海马神经源性生态位和脾白髓中的候选衰老相关热点、肝细胞癌中两个潜在不同的侵袭性前沿生态位，以及具有探索性候选炎症性肠病相关热点的肠道分区模式。这些结果证明了SpLin在表征空间组织功能程序和识别生物学相关组织区域方面的实用性
-可用性和实现：SpLin在R中实现，可在https://github.com/scholarLW/SpLin免费获取，DOI：10.5281/zenodo.22851646
-补充信息：补充数据可在生物信息学在线获取
-- **链接：** https://doi.org/10.1093/bioinformatics/btag903
-
-#### 第 3 篇
-- **中文标题：** MIMOSA：临床微生物学基因组监测和疫情爆发检测平台
-- **英文原题：** MIMOSA: A Platform for Genomic Surveillance and Outbreak Detection in Clinical Microbiology.
-- **日期：** 2026-11-30
-- **作者：** Olivia Andersson；Jenny Welander；Halfdan Rydbeck；Bianca Stenmark；Carl Mårten Lindqvist
-- **文章类型：** Journal Article
-- **研究问题：** 该研究关注“MIMOSA：临床微生物学基因组监测和疫情爆发检测平台”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
-- **发现 / Highlight：**
-1. 该研究关注“MIMOSA：临床微生物学基因组监测和疫情爆发检测平台”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
-2. 研究确认“MIMOSA：临床微生物学基因组监测和疫情爆发检测平台”所涉及的分子或细胞过程是驱动相关表型变化的重要环节。
+1. 该研究关注“CAFT：零细胞微生物组数据的组合对数线性模型”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
+2. 研究建立或验证了围绕“CAFT：零细胞微生物组数据的组合对数线性模型”的方法学框架，使目标现象能够被更稳定地预测或量化。
 3. 该研究提示相关代谢或微生态环节可能成为疾病风险分层与干预优化的重要抓手。
 - **摘要：**
-摘要：MIMOSA是一种基因组监测应用程序，它将基于等位基因的基因组聚类与地理空间可视化和可配置警报集成在一起，以支持临床微生物学中传播簇的识别和调查
-可用性和实施​​：MIMOSA作为Docker容器化应用程序实施（Node.js后端、Next.js前端、MongoDB数据库）。源代码、文档和示例数据可在https://github.com/genomic-medicine-sweden/MIMOSA上获取，并根据GPL-3.0许可证存档在Zenodo (https://doi.org/10.5281/zenodo.18770176) 上
+背景：差异丰度分析是微生物组研究的基础，并为宿主-微生物相互作用提供了宝贵的见解。然而，微生物组数据是组成性的、高度稀疏的（有许多零计数），并且受到不同分类单元的不同实验偏差的影响。标准统计方法常常忽略这些特征。许多方法分析相对丰度而不考虑成分或依赖伪计数，可能导致虚假关联和错误发现率 (FDR) 控制不足
+方法：我们引入了一种用于微生物组数据差异丰度分析的新框架：成分加速失效时间（CAFT）模型。 CAFT通过将零读取计数视为低于检测限的审查观察来解决零读取计数问题。这种方法本质上可以抵抗乘法技术偏差，消除了对伪计数的需要，并通过建立适当的分数测试程序来解决成分偏差
+结果：广泛的模拟表明，CAFT通过提供更强大的每次比较错误率控制和带或不带技术偏差的FDR控制，优于竞争的成分差异丰度方法，包括LOCOM、MaAsLin3、LinDA、ANCOM-BC2（SS滤波器）和LDM-clr。此外，我们将CAFT应用于两个微生物组数据集：炎症性肠病 (IBD) 数据集，用于识别IBD和健康对照之间丰富的类群差异；苗族移民肠道微生物组数据集，用于识别泰国苗族个体与美国第一代苗族移民之间的丰富类群差异。
+结论：我们提出CAFT，这是一种强大、稳健且高效的成分差异丰度分析方法。 CAFT有效控制每次比较的错误率并保持FDR控制，同时在统计测试中展示增强的能力。这些功能使CAFT成为微生物组数据分析的有用工具
+可用性和实现：：R包可在GitHub上获取：https://github.com/mli171/CAFT和CRAN。本文使用的版本已存档在Zenodo上：https://doi.org/10.5281/zenodo.20822554
+补充信息：补充信息可在生物信息学在线获取
+- **链接：** https://doi.org/10.1093/bioinformatics/btag933
+
+#### 第 2 篇
+- **中文标题：** 通过 RNA-FM 嵌入和硬负采样预测 tsRNA 疾病关联
+- **英文原题：** Predicting tsRNA-Disease Associations via RNA-FM Embeddings and Hard Negative Sampling.
+- **日期：** 2026-12-11
+- **作者：** Wei Lan；Qizhou Qin；Wenyi Chen；Xuhua Yan；Wei Peng；Yi Pan；Bizhong Wei
+- **文章类型：** Journal Article
+- **关键词：** Graph convolutional network / Hard negative sampling / RNA-FM / tsRNA-disease association
+- **研究问题：** 该研究关注“通过 RNA-FM 嵌入和硬负采样预测 tsRNA 疾病关联”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
+- **发现 / Highlight：**
+1. 该研究关注“通过 RNA-FM 嵌入和硬负采样预测 tsRNA 疾病关联”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
+2. 研究建立或验证了围绕“通过 RNA-FM 嵌入和硬负采样预测 tsRNA 疾病关联”的方法学框架，使目标现象能够被更稳定地预测或量化。
+3. 该研究提示“通过 RNA-FM 嵌入和硬负采样预测 tsRNA 疾病关联”可能为肿瘤分层、联合治疗设计或新靶点开发提供依据。
+- **摘要：**
+动机：tRNA衍生的小RNA (tsRNA) 在复杂的人类疾病中发挥着关键的调节作用，但准确预测tsRNA与疾病的关联具有挑战性，因为它需要对稀疏网络中的tsRNA序列语义和异质关联模式进行联合建模，同时避免传统负采样导致的无信息的容易负崩溃
+结果：我们提出了GCNHNDA，这是一个双图协作学习框架，它将tsRNA序列语义与谱域硬负采样相结合，以可靠地揭示潜在的tsRNA与疾病的关联。 GCNHNDA率先引入预训练的RNA语言模型（RNA-FM）来构建冻结的tsRNA语义图，将程度敏感图解耦应用于疾病-tsRNA相互作用图，并通过奇异值分解在谱域中合成硬负例。在五倍交叉验证和从头实验中，GCNHNDA在预测已知关联和推广到未见过的疾病方面始终优于现有方法。关于乳腺癌和糖尿病视网膜病变的案例研究进一步表明，文献证据支持几个排名最高的预测
+可用性和实现：代码可在GitHub (https://github.com/lanbiolab/GCNHNDA) 上获取，数据集包含在同一存储库中。 GCNHNDA通过PyTorch在Python中实现
+补充信息：没有可用的补充数据
+- **链接：** https://doi.org/10.1093/bioinformatics/btag932
+
+#### 第 3 篇
+- **中文标题：** 使用 scHetGTL 进行关系感知异构图学习，实现稳健的细胞类型注释传输
+- **英文原题：** Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL.
+- **日期：** 2026-12-08
+- **作者：** Zhenghao Guo；Xinyu Du；Yaowei Cao；Junlei Zhou；Fangyuan Shi；Fang Du；Zhenhua Yu
+- **文章类型：** Journal Article
+- **研究问题：** 该研究围绕“使用 scHetGTL 进行关系感知异构图学习，实现稳健的细胞类型注释传输”所涉及的结构与分子识别问题展开，重点阐明关键相互作用如何决定下游生物学功能。
+- **发现 / Highlight：**
+1. 该研究围绕“使用 scHetGTL 进行关系感知异构图学习，实现稳健的细胞类型注释传输”所涉及的结构与分子识别问题展开，重点阐明关键相互作用如何决定下游生物学功能。
+2. 围绕“使用 scHetGTL 进行关系感知异构图学习，实现稳健的细胞类型注释传输”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
+3. 该研究为“使用 scHetGTL 进行关系感知异构图学习，实现稳健的细胞类型注释传输”相关机制的外推验证与后续应用研究提供了明确方向。
+- **摘要：**
+动机：单细胞RNA测序 (scRNA-seq) 生成的参考图谱为解释单细胞染色质可及性测序 (scATAC-seq) 数据提供了丰富的细胞类型信息。然而，由于特征空间、数据稀疏性和调控信号结构方面的差异，将注释从scRNA-seq转移到scATAC-seq仍然具有挑战性
+结果：我们提出了scHetGTL，一种关系感知异构图学习框架，用于将细胞类型标签从scRNA-seq转移到scATAC-seq。通过将scRNA-seq和scATAC-seq细胞表示为不同的节点类型，并在异构图中显式建模模态内和模态间关系，scHetGTL学习保留模态特定邻域组织并捕获跨组学对应关系的细胞表示。在多个基准数据集上，与封闭集注释任务中最先进的方法相比，scHetGTL始终实现了强大的标签传输性能。在开放集设置中，scHetGTL提高了对无参考目标细胞类型的辨别力，并在比较方法中实现了最高性能
+在人类胶质母细胞瘤应用中，scHetGTL从scATAC-seq数据中解析主要恶性和非恶性细胞群，并支持染色质可及性和基因活性方面类似OPC和类似AC的恶性状态差异的表征。这些结果表明，显式异质关系模型为单细胞染色质可及性数据提供了稳健且具有生物学信息的跨模式注释
+可用性：scHetGTL的源代码可在https://github.com/zhyu-lab/schetgtl和https://doi.org/10.5281/zenodo.23854846上公开获取
 补充信息：补充数据可在生物信息学在线获取
-- **链接：** https://doi.org/10.1093/bioinformatics/btag896
+- **链接：** https://doi.org/10.1093/bioinformatics/btag911
 
 ### Nature Protocols
-#### 第 1 篇
-- **中文标题：** 教程：大型语言模型在医学研究中的使用指南
-- **英文原题：** Tutorial: guidance on the use of large language models for medical research.
-- **日期：** 2026-12-01
-- **作者：** Qiao Jin；Nicholas Wan；Robert Leaman；Shubo Tian；Zhizheng Wang；Yifan Yang；Zifeng Wang；Guangzhi Xiong
-- **文章类型：** Review
-- **研究问题：** 该研究围绕“教程：大型语言模型在医学研究中的使用指南”所涉及的结构与分子识别问题展开，重点阐明关键相互作用如何决定下游生物学功能。
-- **发现 / Highlight：**
-1. 该研究围绕“教程：大型语言模型在医学研究中的使用指南”所涉及的结构与分子识别问题展开，重点阐明关键相互作用如何决定下游生物学功能。
-2. 研究识别了支撑“教程：大型语言模型在医学研究中的使用指南”的关键结构基础，并据此解释功能差异的来源。
-3. 该研究为“教程：大型语言模型在医学研究中的使用指南”相关机制的外推验证与后续应用研究提供了明确方向。
-- **摘要：**
-前沿大语言模型 (LLM)，例如GPT-5、Claude 4.5、Gemini 3、Llama 4和DeepSeek-R1，代表了一类变革性的人工智能工具，能够在不同的环境中生成类似人类的响应并根据人类指令适应新任务，从而彻底改变医疗保健的各个方面。它们的潜在应用涵盖广泛的医疗任务，例如临床记录、将患者与临床试验相匹配以及回答医疗问题。在本教程中，我们讨论了一组可行的最佳实践，以帮助医疗保健专业人员更有效和高效地利用法学硕士。整个工作流程遵循从制定任务、选择最合适的法学硕士、设计提示、微调请求一直到模型部署的连续阶段
-我们讨论了确定与法学硕士核心能力相一致的医疗任务以及根据所需任务、数据、性能和模型接口选择模型时的一系列关键考虑因素。然后，我们审查策略，例如及时工程和微调，以使标准法学硕士适应专门的医疗任务。然后，我们介绍部署注意事项，包括法规遵从性、道德准则以及对公平性和偏见的持续监控。通过提供结构化的分步方法，本入门级教程旨在为医疗保健专业人员提供有效将法学硕士融入临床实践所需的工具，确保这些强大的技术以安全、可靠和有影响力的方式应用
-- **链接：** https://doi.org/10.1038/s41596-026-01408-z
-
-#### 第 2 篇
-- **中文标题：** 脂质壳纳米气泡超声造影剂的配制和活化
-- **英文原题：** Formulation and activation of lipid-shelled nanobubble ultrasound contrast agents.
-- **日期：** 2026-12-01
-- **作者：** Michaela B Cooley；Theresa Kosmides；Pinunta Nittayacharn；Felipe M Berg；Dana Wegierak；Dorian Durig；Agata A Exner
-- **文章类型：** Review
-- **研究问题：** 该研究关注“脂质壳纳米气泡超声造影剂的配制和活化”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
-- **发现 / Highlight：**
-1. 该研究关注“脂质壳纳米气泡超声造影剂的配制和活化”所代表的方法学问题，核心在于验证新框架能否更准确地预测、表征或操作目标生物学过程。
-2. 研究建立或验证了围绕“脂质壳纳米气泡超声造影剂的配制和活化”的方法学框架，使目标现象能够被更稳定地预测或量化。
-3. 该研究提示相关代谢或微生态环节可能成为疾病风险分层与干预优化的重要抓手。
-- **摘要：**
-超声是第二常见的临床成像方式。超声图像质量通常会受到对比度分辨率较差的影响，因此可以从适当的造影剂中受益匪浅。虽然微米级气体核心颗粒（微泡）在临床上用于超声心动图等应用，但更小的试剂可以更广泛地应用于增强疾病检测的灵敏度和特异性。为此，脂质壳纳米气泡最近已成为用于诊断和治疗目的的强大超声造影剂。它们已用于从肿瘤学到内分泌学的临床前应用，并且与涉及病理性脉管系统的疾病尤其相关。由于其外壳成分，纳米气泡用途广泛，可以用荧光团、靶向剂和治疗部分进行功能化
-在这里，我们提供了配制普通、荧光团共轭、配体共轭、亲水性染料集成和载药纳米气泡所需的步骤。脂质壳纳米气泡的典型配方是通过机械搅拌驱动的自组装进行的，然后进行差速离心。该过程看似简单，但配制过程中存在许多细微差别，必须遵循这些细微差别才能生产出一致成功的纳米气泡批次，而不会受到微气泡的污染。即使与标准方案的微小偏差也会严重影响纳米气泡的产量、稳定性、声学性能和批次间的重现性。该程序还详细介绍了常见的陷阱及其对气泡质量和性能的潜在后果
-该过程需要3小时，由具有基本实验室专业知识的用户完成普通纳米气泡的配制和激活
-- **链接：** https://doi.org/10.1038/s41596-026-01411-4
-
-#### 第 3 篇
-- **中文标题：** 用功能性脂质探针识别脂质-蛋白质相互作用组
-- **英文原题：** Identifying lipid-protein interactomes with functional lipid probes.
-- **日期：** 2026-12-01
-- **作者：** Scotland E Farley；Gaelen Guzman；Berit Blume；Per Haberkant；Carsten Schultz；Fikadu G Tafesse
-- **文章类型：** Review
-- **研究问题：** 该研究聚焦于“用功能性脂质探针识别脂质-蛋白质相互作用组”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
-- **发现 / Highlight：**
-1. 该研究聚焦于“用功能性脂质探针识别脂质-蛋白质相互作用组”所对应的干预策略或调控环节，旨在判断其是否能够改变疾病过程、治疗应答或递送效率。
-2. 围绕“用功能性脂质探针识别脂质-蛋白质相互作用组”的干预或调控能够实质性改变疾病表型、治疗反应或递送效率。
-3. 该研究提示相关代谢或微生态环节可能成为疾病风险分层与干预优化的重要抓手。
-- **摘要：**
-细胞脂质通过特定的蛋白质相互作用影响健康和疾病，但脂质-蛋白质网络仍然不明确。尽管功能性脂质探针取得了快速进展，但该领域仍然缺乏用于进行脂质-蛋白质相互作用研究的实用、专用的方案。我们描述了使用多功能脂质衍生物确定细胞内脂质相互作用组的详细方法。我们提供的方案详细说明了如何（i）用脂质衍生物处理细胞并进行光化学以获得脂质-蛋白质缀合物，（ii）提取细胞裂解物用于下游分析，（iii）用荧光团对裂解物进行点击化学并通过凝胶内荧光观察脂质-蛋白质缀合物，以及（iv）用叠氮化物珠对裂解物进行点击化学并制备用于蛋白质组分析的脂质-蛋白质缀合物
-我们提供每个步骤的重要参数的背景信息，并包括控制指南，以及根据本协议准备过程中遇到的常见问题的故障排除建议。该协议能够识别跨不同生物系统和细胞状态与特定脂质结合的蛋白质。从细胞处理到完整的蛋白质组样品制备的整个工作流程需要4天内约15小时，具体取决于实验读数的类型（凝胶内荧光或蛋白质组）和暂停点的使用。从业人员应熟悉标准生化技术，例如无菌样品处理、组织培养和凝胶电泳。质谱分析需要额外的技能，建议与蛋白质组学核心设施合作
-所描述的程序独特地能够识别选定脂质种类的蛋白质相互作用物（相互作用组），为细胞系统中脂质的生物学作用的表征提供了重大进展
-- **链接：** https://doi.org/10.1038/s41596-026-01405-2
+- 本周期未检索到可用论文。
 
 ## 当期全部文献清单（按期刊）
 ### Nature
 - 重点详述纳入：3 篇。
 - 当期全部文献：
-- [已纳入] 解读胶质母细胞瘤可塑性的调控程序｜[Decoding the regulatory programs governing glioblastoma plasticity.](https://doi.org/10.1038/s41586-026-11177-0) / 2026-12-01
-- [已纳入] 时空癌细胞轨迹是胶质母细胞瘤异质性的基础｜[A spatiotemporal cancer cell trajectory underlies glioblastoma heterogeneity.](https://doi.org/10.1038/s41586-026-11234-8) / 2026-12-01
-- [已纳入] 体内分子诱导反应性星形胶质细胞增生的后果｜[Consequences of molecularly induced reactive astrogliosis in vivo.](https://doi.org/10.1038/s41586-026-11316-7) / 2026-12-02
-- [未纳入] 星形细胞瘤和少突胶质细胞瘤的不同基因组进化｜[Divergent genomic evolution in astrocytomas and oligodendrogliomas.](https://doi.org/10.1038/s41586-026-11150-x) / 2026-12-01
-- [未纳入] 持续的神经元应激信号是天使综合征表型的基础｜[Persistent neuronal stress signalling underlies Angelman syndrome phenotypes.](https://doi.org/10.1038/s41586-026-11165-4) / 2026-12-01
-- [未纳入] 5-oxoETE 将氧化还原控制与上皮损伤检测和恢复力联系起来｜[5-oxoETE links redox control of epithelial damage detection and resilience.](https://doi.org/10.1038/s41586-026-11121-2) / 2026-12-01
-- [未纳入] 从分子尺度观察跨越物种屏障的朊病毒菌株进化｜[Prion strain evolution across a species barrier viewed at molecular scale.](https://doi.org/10.1038/s41586-026-11392-9) / 2026-12-02
-- [未纳入] 凝结动力学驱动自适应 METTL3 抑制剂耐药性｜[Condensate dynamics drive adaptive METTL3 inhibitor resistance.](https://doi.org/10.1038/s41586-026-11357-y) / 2026-12-02
-- [未纳入] 微生物组范围内的 PheWAS 将肠道微生物 SNV 与健康和暴露联系起来｜[Microbiome-wide PheWAS links gut microbial SNVs to health and exposures.](https://doi.org/10.1038/s41586-026-11220-0) / 2026-12-01
-- [未纳入] 临床试验参与的全球不平等｜[Global inequalities in clinical trial participation.](https://doi.org/10.1038/s41586-026-11334-5) / 2026-12-02
-- [未纳入] 在体细胞中实现 CRISPR 介导的同源定向修复｜[Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo.](https://doi.org/10.1038/s41586-026-11360-3) / 2026-12-02
-- [未纳入] 通过 RNF213 直接泛素化进行糖原的质量控制｜[Quality control of glycogen through direct ubiquitylation by RNF213.](https://doi.org/10.1038/s41586-026-11139-6) / 2026-12-01
-- [未纳入] 多巴胺奖励瞬变通过下一次试验更新来校准运动时间｜[Dopamine reward transients calibrate movement timing via next-trial updates.](https://doi.org/10.1038/s41586-026-11286-w) / 2026-12-02
-- [未纳入] 内部肠道感觉感知的皮质基础｜[A cortical basis for perception of internal gut sensations.](https://doi.org/10.1038/s41586-026-11340-7) / 2026-12-02
-- [未纳入] 真菌-细菌合作确保植物在氮限制下生长｜[Fungal-bacterial cooperation secures plant growth under nitrogen limitation.](https://doi.org/10.1038/s41586-026-11358-x) / 2026-12-02
-- [未纳入] 预先适应的翻译惰性细胞质是缓步动物脱水的基础｜[Pre-adapted translation-inert cytoplasm underlies tardigrade anhydrobiosis.](https://doi.org/10.1038/s41586-026-11365-y) / 2026-12-02
-- [未纳入] 迈向大规模基因组编辑｜[Towards large-scale genome editing.](https://doi.org/10.1038/s41586-026-11306-9) / 2026-12-01
+- [已纳入] 旁系同源物筛选显示 RNF19A-RNF19B 是肿瘤免疫的冗余抑制剂｜[Paralogue screens reveal RNF19A-RNF19B as redundant suppressors of tumour immunity.](https://doi.org/10.1038/s41586-026-11404-8) / 2026-12-09
+- [已纳入] 脂质激酶 PI5P4Kγ 抑制树突状细胞驱动的抗肿瘤免疫｜[Lipid kinase PI5P4Kγ suppresses dendritic cell-driven anti-tumour immunity.](https://doi.org/10.1038/s41586-026-11130-1) / 2026-12-09
+- [已纳入] 年龄依赖性 cGAS-STING 激活会损害小胶质细胞淀粉样蛋白清除｜[Age-dependent cGAS-STING activation impairs microglial amyloid clearance.](https://doi.org/10.1038/s41586-026-11362-1) / 2026-12-09
+- [未纳入] CD8+ T细胞分泌的磷脂酰乙醇胺脂质介导细胞毒性免疫｜[Phosphatidylethanolamine lipids secreted by CD8+ T cells mediate cytotoxic immunity.](https://doi.org/10.1038/s41586-026-11400-y) / 2026-12-09
+- [未纳入] 年轻供体细胞外囊泡增强老年小鼠的 mRNA 疫苗接种｜[Young donor extracellular vesicles enhance mRNA vaccination in aged mice.](https://doi.org/10.1038/s41586-026-11131-0) / 2026-12-09
+- [未纳入] 基因疗法改善了 SHANK3 狨猴自闭症模型的表型｜[Gene therapy improves phenotypes in a SHANK3 marmoset model of autism.](https://doi.org/10.1038/s41586-026-11397-4) / 2026-12-09
+- [未纳入] FGF 诱导可逆性少突胶质细胞疾病状态和髓磷脂损伤｜[FGF induces reversible oligodendrocyte disease states and myelin damage.](https://doi.org/10.1038/s41586-026-11415-5) / 2026-12-09
+- [未纳入] 有序 Pyrin 炎症小体组装获得受控冷凝许可｜[Ordered Pyrin inflammasome assembly is licensed by regulated condensation.](https://doi.org/10.1038/s41586-026-11408-4) / 2026-12-09
+- [未纳入] Polo 样激酶 3 限制静息 CD4+ T 细胞中 HIV-1 的翻译｜[Polo-like kinase 3 restricts HIV-1 translation in resting CD4+ T cells.](https://doi.org/10.1038/s41586-026-11412-8) / 2026-12-09
+- [未纳入] 附带诱变将不同的 DNA 损伤类型转化为特征 SBS5｜[Collateral mutagenesis funnels varied DNA damage types into signature SBS5.](https://doi.org/10.1038/s41586-026-11407-5) / 2026-12-09
 
 ### Science
 - 重点详述纳入：3 篇。
 - 当期全部文献：
-- [已纳入] 治疗血癌的 CAR T 细胞疗法是否给了错误的教训？｜[Did CAR T cell therapies for blood cancer teach the wrong lesson?](https://doi.org/10.1126/science.aem9861) / 2026-12-03
-- [已纳入] 头足类动物大脑的扩张是由中枢神经系统以外的神经源性器官驱动的｜[Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system.](https://doi.org/10.1126/science.aee8374) / 2026-12-03
-- [已纳入] 用于癌症治疗的工程蛋白质电路｜[Engineered protein circuits for cancer therapy.](https://doi.org/10.1126/science.ady7257) / 2026-12-03
-- [未纳入] 爬行动物中的大量抗病毒 TRIM 家族 E3 连接酶｜[A trove of antiviral TRIM family E3 ligases in reptiles.](https://doi.org/10.1126/science.adz8341) / 2026-12-03
+- [已纳入] 肿瘤到脑干回路驱动 BAP1 缺陷癌症中的交感神经流出和骨髓细胞生成｜[A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers.](https://doi.org/10.1126/science.aed1271) / 2026-12-10
+- [已纳入] 正常肺组织和肺腺癌中不同的三羧酸循环依赖性｜[Distinct tricarboxylic acid cycle dependencies in normal lung tissue and lung adenocarcinoma.](https://doi.org/10.1126/science.ads2079) / 2026-12-10
+- [已纳入] 雄激素剥夺诱发前列腺上皮铁死亡｜[Androgen deprivation induces prostate epithelial ferroptosis.](https://doi.org/10.1126/science.aei8587) / 2026-12-10
+- [未纳入] 解耦 mTORC1 介导疾病中癫痫和认知功能障碍的分子起源｜[Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease.](https://doi.org/10.1126/science.aej0828) / 2026-12-10
+- [未纳入] 背外侧前额叶皮层组合推理的神经相关性｜[Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex.](https://doi.org/10.1126/science.aeh5125) / 2026-12-10
+- [未纳入] 细胞质 NLP7 硝酸盐传感器激活 Ca2+-CPK-TOR 电路重塑芽生长｜[Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth.](https://doi.org/10.1126/science.aed2894) / 2026-12-10
+- [未纳入] 电子分叉模块的耦合为芳香环还原提供动力｜[Coupling of electron-bifurcation modules powers aromatic ring reduction.](https://doi.org/10.1126/science.aei0873) / 2026-12-10
+- [未纳入] 人类病原体的古代进化｜[Ancient evolution of human pathogens.](https://doi.org/10.1126/science.aea1196) / 2026-12-10
 
 ### Cell
 - 重点详述纳入：3 篇。
 - 当期全部文献：
-- [已纳入] 肠道微生物酶活性揭示了 MASH 保护性代谢物｜[Gut microbial enzyme activity reveals MASH-protective metabolites.](https://doi.org/10.1016/j.cell.2026.11.008) / 2026-11-30
-- [已纳入] 工程益生菌合成粪胆素原用于 MASH 治疗｜[An engineered probiotic synthesizes stercobilinogen for MASH therapy.](https://doi.org/10.1016/j.cell.2026.11.007) / 2026-11-30
-- [已纳入] 迷走神经脑肠轴通过神经成纤维细胞串扰协调产后肠道成熟｜[A vagal brain-gut axis orchestrates postnatal intestinal maturation through neuro-fibroblast crosstalk.](https://doi.org/10.1016/j.cell.2026.11.009) / 2026-12-02
-- [未纳入] 拟南芥免疫受体广泛识别特异性的结构基础｜[Structural basis for broad recognition specificity of an Arabidopsis immune receptor.](https://doi.org/10.1016/j.cell.2026.11.005) / 2026-12-02
-- [未纳入] 细菌中基于 TIR 的免疫信号系统的系统发现｜[Systematic discovery of TIR-based immune signaling systems in bacteria.](https://doi.org/10.1016/j.cell.2026.11.001) / 2026-11-30
-- [未纳入] PSTK 控制氧化还原敏感的细胞死亡形式｜[PSTK governs redox-sensitive forms of cell death.](https://doi.org/10.1016/j.cell.2026.11.013) / 2026-12-04
-- [未纳入] BRINP3 衍生肽可抑制食物摄入，且不会产生味觉厌恶｜[A BRINP3-derived peptide suppresses food ingestion without taste aversion.](https://doi.org/10.1016/j.cell.2026.11.004) / 2026-12-01
-- [未纳入] 通过平行 CRISPR 筛选揭示的流感病毒宿主依赖性因素概要｜[A compendium of influenza virus host-dependency factors revealed by parallel CRISPR screening.](https://doi.org/10.1016/j.cell.2026.11.016) / 2026-12-04
-- [未纳入] 超罕见的编码变异涉及 41 个基因与教育程度的关系，并拓宽了对精神病风险和基因限制的认识｜[Ultra-rare coding variants implicate 41 genes in educational attainment and broaden insight into psychiatric risk and genic constraint.](https://doi.org/10.1016/j.cell.2026.11.022) / 2026-12-01
-- [未纳入] 谱系 T2T 基因组揭示人类着丝粒的稳定性和表观遗传可塑性｜[Pedigree T2T genomes reveal stability and epigenetic plasticity of human centromeres.](https://doi.org/10.1016/j.cell.2026.11.010) / 2026-12-03
+- [已纳入] 神经元 STRIP1 通过脑膜淋巴管将压力与肿瘤免疫逃避联系起来｜[Neuronal STRIP1 links stress to tumor immune evasion via meningeal lymphatics.](https://doi.org/10.1016/j.cell.2026.11.018) / 2026-12-07
+- [已纳入] 编码 CD19 的 mRNA 靶向 T 细胞接合剂治疗难治性免疫性血小板减少症｜[mRNA-encoding CD19-targeting T cell engager for refractory immune thrombocytopenia.](https://doi.org/10.1016/j.cell.2026.08.039) / 2026-12-10
+- [已纳入] 工程化 T 细胞通过校准信号广泛分布在健康大脑中｜[Engineered T cells extensively populate the healthy brain via calibrated signaling.](https://doi.org/10.1016/j.cell.2026.11.019) / 2026-12-07
+- [未纳入] 神经胶质瘤表型是驱动神经元活动和肿瘤生长的先天性代谢错误｜[Gliomas phenocopy an inborn error of metabolism to drive neuronal activity and tumor growth.](https://doi.org/10.1016/j.cell.2026.08.037) / 2026-12-10
+- [未纳入] 从肿瘤基因组学中了解患者相似性以实现精准肿瘤学｜[Learning patient similarity from tumor genomics for precision oncology.](https://doi.org/10.1016/j.cell.2026.11.017) / 2026-12-10
+- [未纳入] 儿茶酚胺赋予癌症治疗铜凋亡的敏感性｜[Catecholamines confer cuproptosis susceptibility for cancer therapy.](https://doi.org/10.1016/j.cell.2026.11.024) / 2026-12-10
+- [未纳入] 胰腺癌恶病质促进微环境的空间演化｜[Spatial evolution of a cachexia-promoting microenvironment in pancreatic cancer.](https://doi.org/10.1016/j.cell.2026.09.012) / 2026-12-10
+- [未纳入] 脑源性代谢型谷氨酸受体的冷冻电镜结构｜[Cryo-EM structures of brain-derived metabotropic glutamate receptors.](https://doi.org/10.1016/j.cell.2026.11.012) / 2026-12-09
+- [未纳入] PTPRS介导破伤风神经毒素侵入中枢神经系统｜[PTPRS mediates invasion of tetanus neurotoxin into the central nervous system.](https://doi.org/10.1016/j.cell.2026.09.026) / 2026-12-10
+- [未纳入] 小鼠大脑中血清素能投射组的结构｜[Architecture of the serotonergic projectome in the mouse brain.](https://doi.org/10.1016/j.cell.2026.08.022) / 2026-12-10
+- [未纳入] 通过光开关 Cas12f 和聚焦超声对体内基因编辑进行无创控制｜[Non-invasive control of gene editing in vivo by photoswitchable Cas12f and focused ultrasound.](https://doi.org/10.1016/j.cell.2026.09.005) / 2026-12-10
+- [未纳入] 投影定义的模块揭示了小鼠运动皮层架构｜[Projection-defined modules reveal mouse motor cortex architecture.](https://doi.org/10.1016/j.cell.2026.08.046) / 2026-12-10
+- [未纳入] 罕见的 k-mers 揭示了人类多样性和癌症易位背后的着丝粒单倍群｜[Rare k-mers reveal centromere haplogroups underlying human diversity and cancer translocations.](https://doi.org/10.1016/j.cell.2026.08.053) / 2026-12-10
+- [未纳入] 逆转录转座子的直接细胞间传递｜[Direct cell-to-cell transmission of retrotransposons.](https://doi.org/10.1016/j.cell.2026.08.047) / 2026-12-10
+- [未纳入] 靶向蛋氨酸挽救途径可重塑心脏表观基因组、挽救新陈代谢并减弱 HFpEF｜[Targeting the methionine salvage pathway remodels the cardiac epigenome, rescues metabolism, and attenuates HFpEF.](https://doi.org/10.1016/j.cell.2026.11.021) / 2026-12-07
+- [未纳入] 超罕见的编码变异涉及 41 个基因与教育程度的关系，并拓宽了对精神病风险和基因限制的认识｜[Ultra-rare coding variants implicate 41 genes in educational attainment and broaden insight into psychiatric risk and genic constraint.](https://doi.org/10.1016/j.cell.2026.11.022) / 2026-12-10
+- [未纳入] 自然灵巧飞行过程中蝙蝠运动皮层的高维群体代码｜[A high-dimensional population code in the bat motor cortex during natural dexterous flight.](https://doi.org/10.1016/j.cell.2026.09.029) / 2026-12-10
+- [未纳入] 利用 RNA 指纹图谱绘制转录反应对细胞扰动的影响｜[Mapping transcriptional responses to cellular perturbations with RNA fingerprinting.](https://doi.org/10.1016/j.cell.2026.09.017) / 2026-12-10
+- [未纳入] 基因组重编程驱动生命周期逆转和有机体复兴｜[Genome reprogramming drives life cycle reversal and organismal rejuvenation.](https://doi.org/10.1016/j.cell.2026.10.048) / 2026-12-10
+- [未纳入] 人工智能辅助科学的毕加索原理｜[The Picasso principle for AI-assisted science.](https://doi.org/10.1016/j.cell.2026.10.030) / 2026-12-10
+- [未纳入] 共享的细菌间膜是分枝杆菌绳索的基础｜[A shared interbacterial membrane underlies mycobacterial cording.](https://doi.org/10.1016/j.cell.2026.11.002) / 2026-12-10
+- [未纳入] 动物-藻类共生中长程肌动蛋白驱动的内共生体迁移｜[Long-range actin-driven endosymbiont mobility in an animal-algal symbiosis.](https://doi.org/10.1016/j.cell.2026.10.003) / 2026-12-10
+- [未纳入] 驯化过程中的 3D 染色质重塑定义了作物改良的新目标｜[3D chromatin remodeling during domestication defines novel targets for crop improvement.](https://doi.org/10.1016/j.cell.2026.08.038) / 2026-12-10
+- [未纳入] 挪威云杉针叶树生殖发育的时空计划｜[Norway spruce spatiotemporal programs of conifer reproductive development.](https://doi.org/10.1016/j.cell.2026.08.033) / 2026-12-10
+- [未纳入] 转座元件共选驱动转录因子新功能化｜[Transposable element co-option drives transcription factor neofunctionalization.](https://doi.org/10.1016/j.cell.2026.11.011) / 2026-12-09
 
 ### Cell metabolism
 - 重点详述纳入：3 篇。
 - 当期全部文献：
-- [已纳入] 饮食-微生物组相互作用通过肠-脑神经代谢回路塑造应激敏感性｜[Diet-microbiome interaction shapes stress susceptibility via a gut-brain neurometabolic circuit.](https://doi.org/10.1016/j.cmet.2026.10.014) / 2026-12-01
-- [已纳入] 过去肝损伤的先天免疫记忆促进缺血性心脏炎症｜[Innate immune memory of past hepatic injury promotes ischemic cardiac inflammation.](https://doi.org/10.1016/j.cmet.2026.10.012) / 2026-12-01
-- [已纳入] 阻断 PD-L2 可防止衰老细胞积累和与年龄相关的功能障碍｜[Blocking PD-L2 prevents senescent cell accumulation and age-related dysfunction.](https://doi.org/10.1016/j.cmet.2026.08.014) / 2026-12-01
-- [未纳入] 精氨酸重新连接 eIF4F 翻译起始以克服发烧诱导的 CAR T 细胞功能障碍｜[Arginine rewires eIF4F translation initiation to overcome fever-induced CAR T cell dysfunction.](https://doi.org/10.1016/j.cmet.2026.10.001) / 2026-12-01
-- [未纳入] 身体-大脑通讯功能失调是代谢疾病的潜在驱动因素｜[Dysfunctional body-brain communication as a potential driver of metabolic disease.](https://doi.org/10.1016/j.cmet.2026.11.004) / 2026-12-02
-- [未纳入] 微生物胆汁酸解离可对抗衰老过程中的代谢下降｜[Microbial bile acid deconjugation counters metabolic decline in aging.](https://doi.org/10.1016/j.cmet.2026.10.016) / 2026-12-01
-- [未纳入] 小胶质细胞 SUCNR1 感知代谢状态以调节全身稳态｜[Microglial SUCNR1 senses metabolic state to regulate whole-body homeostasis.](https://doi.org/10.1016/j.cmet.2026.10.013) / 2026-12-01
-- [未纳入] Adipocytes: Hidden forces 的 the 免疫 system?｜[Adipocytes: Hidden forces of the immune system?](https://doi.org/10.1016/j.cmet.2026.08.020) / 2026-12-01
-- [未纳入] 肌肉酸化将过度运动与跨器官衰老相关表型联系起来｜[Muscle acidification links excessive exercise to senescence-associated phenotypes across organs.](https://doi.org/10.1016/j.cmet.2026.11.005) / 2026-12-02
-- [未纳入] 宏量营养素的组成和遗传背景决定了小鼠对生酮饮食的反应｜[Macronutrient composition and genetic background determine the response to a ketogenic diet in mice.](https://doi.org/10.1016/j.cmet.2026.10.017) / 2026-12-01
-- [未纳入] 数字代谢：用于预测和个性化能量稳态的机制和数据集成框架｜[Digital metabolism: A mechanism- and data-integrated framework for predictive and personalized energy homeostasis.](https://doi.org/10.1016/j.cmet.2026.10.015) / 2026-12-01
-- [未纳入] 产后抑郁相关的母乳细胞外囊泡介导对后代神经发育的代际影响｜[Postnatal depression-associated breastmilk extracellular vesicles mediate intergenerational effects on offspring neurodevelopment.](https://doi.org/10.1016/j.cmet.2026.09.023) / 2026-12-01
-- [未纳入] 重复的糖暴露重塑了线索增强的动机，而明确的估值没有明显的变化｜[Repeated sugar exposure reshapes cue-potentiated motivation without a detectable change in explicit valuation.](https://doi.org/10.1016/j.cmet.2026.10.018) / 2026-12-01
-- [未纳入] 从肝脏到 L 细胞：转化肝脏 ALP 信号传导的临床考虑因素｜[From liver to L-cell: Clinical considerations for translating hepatic ALP signaling.](https://doi.org/10.1016/j.cmet.2026.10.009) / 2026-12-01
-- [未纳入] 母乳是母亲心理健康的使者｜[Breastmilk as a messenger of maternal mental health.](https://doi.org/10.1016/j.cmet.2026.11.003) / 2026-12-01
-- [未纳入] 人工智能引导人类胆汁酸景观的发现和扩展｜[AI-guided discovery and expansion of the human bile acid landscape.](https://doi.org/10.1016/j.cmet.2026.09.024) / 2026-12-01
-- [未纳入] 肝脏 ALP 将肠道干细胞命运与脂肪肝血糖异常联系起来｜[Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver.](https://doi.org/10.1016/j.cmet.2026.10.008) / 2026-12-01
+- [已纳入] 放疗诱导的肿瘤β-羟基丁酸重新编程巨噬细胞以获得抗肿瘤免疫｜[Radiotherapy-induced tumor β-hydroxybutyrate reprograms macrophages for antitumor immunity.](https://doi.org/10.1016/j.cmet.2026.11.010) / 2026-12-10
+- [已纳入] 线粒体检查点维持癌症伪装｜[The mitochondrial checkpoint sustains cancer camouflage.](https://doi.org/10.1016/j.cmet.2026.11.015) / 2026-12-07
+- [已纳入] β-arrestin 1 对 β 细胞中 GLP-1R 功能的影响因不同配体而异｜[The impact of β-arrestin 1 on GLP-1R function in β cells varies across distinct ligands.](https://doi.org/10.1016/j.cmet.2026.11.012) / 2026-12-11
 
 ### Nature Metabolism
 - 重点详述纳入：1 篇。
 - 当期全部文献：
-- [已纳入] Senolytic 治疗可改善糖尿病临床前模型的胰岛移植结果｜[Senolytic treatment improves islet transplantation outcomes in preclinical models of diabetes.](https://doi.org/10.1038/s42255-026-01667-w) / 2026-12-04
+- [已纳入] 代谢组学特征将饮食模式与 2 型糖尿病风险联系起来｜[Metabolomic signatures link dietary patterns to type 2 diabetes risk.](https://doi.org/10.1038/s42255-026-01671-0) / 2026-12-10
 
 ### immunity
-- 重点详述纳入：1 篇。
+- 重点详述纳入：3 篇。
 - 当期全部文献：
-- [已纳入] 逆转录元件特异性组织驻留 CD8+ T 细胞控制皮肤修复和炎症倾向｜[Retroelement-specific tissue-resident CD8+ T cells control skin repair and predisposition to inflammation.](https://doi.org/10.1016/j.immuni.2026.11.004) / 2026-12-01
+- [已纳入] 微生物组反应性 TMIGD2hi Th17 子集在肠上皮空间富集，并在炎症性肠病中扩展｜[A microbiome-reactive TMIGD2hi Th17 subset is spatially enriched at the intestinal epithelium and expanded in inflammatory bowel disease.](https://doi.org/10.1016/j.immuni.2026.09.026) / 2026-12-08
+- [已纳入] CD8+ T 细胞共同选择干扰伤害感受以驱动肿瘤进展的功能障碍｜[CD8+ T cells co-opt interference with nociception to drive dysfunction with tumor progression.](https://doi.org/10.1016/j.immuni.2026.11.003) / 2026-12-08
+- [已纳入] 感觉神经元 mTORC1 激酶信号传导建立神经免疫记忆，启动过敏免疫｜[Sensory neuronal mTORC1 kinase signaling establishes neuroimmune memory that initiates allergic immunity.](https://doi.org/10.1016/j.immuni.2026.08.012) / 2026-12-08
+- [未纳入] 肿瘤树突状细胞重编程诱导跨癌症的免疫原性淋巴结构｜[Tumor-to-dendritic cell reprogramming induces immunogenic lymphoid structures across cancers.](https://doi.org/10.1016/j.immuni.2026.10.006) / 2026-12-08
+- [未纳入] 全球队列的单细胞分析概述了免疫衰老的决定因素，并将 GZMK+ 与 GZMB+ Tem 细胞的比率与健康轨迹联系起来｜[Single-cell analyses of global cohorts outline determinants of immune aging and link the ratio of GZMK+ to GZMB+ Tem cells to health trajectories.](https://doi.org/10.1016/j.immuni.2026.09.012) / 2026-12-08
+- [未纳入] 逆转录元件特异性组织驻留 CD8+ T 细胞控制皮肤修复和炎症倾向｜[Retroelement-specific tissue-resident CD8+ T cells control skin repair and predisposition to inflammation.](https://doi.org/10.1016/j.immuni.2026.11.004) / 2026-12-08
+- [未纳入] 纵向图谱揭示了骨髓纤维化中骨髓纤维化逆转的基质免疫机制｜[Longitudinal mapping reveals stromal-immune mechanisms underlying reversal of bone marrow fibrosis in myelofibrosis.](https://doi.org/10.1016/j.immuni.2026.10.017) / 2026-12-08
+- [未纳入] 人脑细胞异种移植在神经免疫学及其他领域的应用｜[Human brain cellular xenografts in neuroimmunology and beyond.](https://doi.org/10.1016/j.immuni.2026.09.024) / 2026-12-08
+- [未纳入] 转录因子 TOX 维持干细胞回路，维持慢性感染中 CD4+ T 祖细胞的寿命和多能性｜[The transcription factor TOX maintains stemness circuits that sustain longevity and multipotency of progenitor CD4+ T cells in chronic infection.](https://doi.org/10.1016/j.immuni.2026.10.015) / 2026-12-08
+- [未纳入] NF-κB 磷酸化控制增强子选择以塑造炎症基因程序｜[NF-κB phosphorylation controls enhancer selection to shape the inflammatory gene program.](https://doi.org/10.1016/j.immuni.2026.09.025) / 2026-12-08
+- [未纳入] 推动亚洲-大洋洲免疫学从发现到健康：FIMSA 和 ASI 在布里斯班举行的联席会议｜[Advancing immunology from discovery to health across Asia-Oceania: Joint meeting of FIMSA and ASI in Brisbane.](https://doi.org/10.1016/j.immuni.2026.11.010) / 2026-12-08
+- [未纳入] Aire 是天然 IgM 分泌细胞的细胞内在调节剂｜[Aire is a cell-intrinsic regulator of natural IgM-secreting cells.](https://doi.org/10.1016/j.immuni.2026.09.003) / 2026-12-08
+- [未纳入] 水通道蛋白 1 是一种控制关节巨噬细胞规格的机械渗透传感器｜[Aquaporin 1 is a mechano-osmotic sensor controlling joint macrophage specification.](https://doi.org/10.1016/j.immuni.2026.11.008) / 2026-12-08
+- [未纳入] 肠道巨噬细胞和树突状细胞在共生特异性 Th17 细胞分化中具有协调作用｜[Intestinal macrophages and dendritic cells have coordinated roles in commensal-specific Th17 cell differentiation.](https://doi.org/10.1016/j.immuni.2026.11.001) / 2026-12-08
+- [未纳入] 生发中心 IL-4 微生态位驱动 IgE 记忆 B 细胞反应的组织分化｜[Germinal center interleukin-4 microniches drive tissue divergence of IgE memory B cell responses.](https://doi.org/10.1016/j.immuni.2026.08.013) / 2026-12-08
+- [未纳入] ZMYND8 作为表观遗传变阻器抑制 TGF-β 诱导的 Foxp3 转录和外周 Treg 细胞分化｜[ZMYND8 acts as an epigenetic rheostat restraining TGF-β-induced Foxp3 transcription and peripheral Treg cell differentiation.](https://doi.org/10.1016/j.immuni.2026.11.002) / 2026-12-08
 
 ### Nature Immunology
-- 重点详述纳入：3 篇。
+- 重点详述纳入：1 篇。
 - 当期全部文献：
-- [已纳入] 孕产妇和早期肥胖会影响 CD4+ T 细胞命运以损害疫苗免疫力｜[Maternal and early life obesity programs CD4+ T cell fate to impair vaccine immunity.](https://doi.org/10.1038/s41590-026-02700-6) / 2026-12-01
-- [已纳入] 巨噬细胞中的自噬减少了 IL-1α 介导的针对肺部感染的免疫启动｜[Autophagy in macrophages curtails IL-1α-mediated immune priming against lung infections.](https://doi.org/10.1038/s41590-026-02699-w) / 2026-12-01
-- [已纳入] 嵌合抗原受体工程 ILC2 用于靶向免疫调节｜[Chimeric antigen receptor-engineered ILC2s for targeted immune regulation.](https://doi.org/10.1038/s41590-026-02705-1) / 2026-12-01
-- [未纳入] 不同的感染在转录上重新编程肠上皮和上皮-免疫细胞相互作用｜[Diverse infections transcriptionally reprogram the intestinal epithelium and epithelial-immune cell interactions.](https://doi.org/10.1038/s41590-026-02665-6) / 2026-12-01
-- [未纳入] GPX4 的表达和氧化还原平衡对于肠上皮内淋巴细胞稳态至关重要｜[Expression of GPX4 and redox balance are critical for intestinal intraepithelial lymphocytes homeostasis.](https://doi.org/10.1038/s41590-026-02707-z) / 2026-12-01
-- [未纳入] 机械敏感性 YAP-RUNX1 信号传导驱动 TH1 细胞功能障碍和肿瘤免疫抑制｜[Mechanosensitive YAP-RUNX1 signaling drives TH1 cell dysfunction and tumor immunosuppression.](https://doi.org/10.1038/s41590-026-02708-y) / 2026-12-01
-- [未纳入] 多样化的肺部挑战引发了保守的单核细胞到巨噬细胞的分化蓝图｜[Diverse lung challenges elicit a conserved monocyte-to-macrophage differentiation blueprint.](https://doi.org/10.1038/s41590-026-02718-w) / 2026-12-01
-- [未纳入] 产生 TNF 的中性粒细胞亚群驱动小鼠年龄依赖性肝毒性｜[A TNF-producing neutrophil subset drives age-dependent hepatotoxicity in mice.](https://doi.org/10.1038/s41590-026-02715-z) / 2026-12-01
-- [未纳入] 肠道细菌特异性 CD4+ T 细胞有助于 ART 期间 HIV 的持续存在｜[Gut-bacteria-specific CD4+ T cells contribute to HIV persistence during ART.](https://doi.org/10.1038/s41590-026-02706-0) / 2026-12-01
-- [未纳入] 使用 CLEC9A 和 DEC205 CAR 重新连接树突状细胞功能｜[Rewiring dendritic cell function with CLEC9A and DEC205 CARs.](https://doi.org/10.1038/s41590-026-02711-3) / 2026-12-01
-- [未纳入] 大规模抗体反应组分析可识别慢性疾病背后的疱疹病毒-自身抗原关联｜[Large-scale antibody reactome profiling identifies herpesvirus-autoantigen associations that underlie chronic diseases.](https://doi.org/10.1038/s41590-026-02674-5) / 2026-12-01
-- [未纳入] 发烧诱导的 OR560 通过巨噬细胞伪足形成和吞噬作用促进抗菌免疫｜[Fever-induced OR560 promotes antibacterial immunity through macrophage pseudopod formation and phagocytosis.](https://doi.org/10.1038/s41590-026-02709-x) / 2026-12-01
-- [未纳入] PKA 信号控制 ILC3 稳态和 IL-23 介导的肠道炎症｜[PKA signaling controls ILC3 homeostasis and IL-23-mediated inflammation in the gut.](https://doi.org/10.1038/s41590-026-02703-3) / 2026-12-01
-- [未纳入] 利用 ILC2 的免疫调节功能进行 CAR 治疗｜[Exploiting immunoregulatory functions of ILC2s for CAR therapy.](https://doi.org/10.1038/s41590-026-02720-2) / 2026-12-01
-- [未纳入] 早期肥胖会改变T细胞的命运｜[Early-life obesity edits T cell fate.](https://doi.org/10.1038/s41590-026-02710-4) / 2026-12-01
-- [未纳入] GutPath 将免疫原型和受感染肠道中的单细胞景观联系起来｜[GutPath links immune archetypes and single-cell landscapes in the infected gut.](https://doi.org/10.1038/s41590-026-02719-9) / 2026-12-01
-- [未纳入] HIV 在微生物组中找到庇护所｜[HIV finds shelter in the microbiome.](https://doi.org/10.1038/s41590-026-02723-z) / 2026-12-01
-- [未纳入] 感染阈值｜[Infection thresholds.](https://doi.org/10.1038/s41590-026-02734-w) / 2026-12-01
-- [未纳入] 为下一次新出现的传染病危机做好疫苗准备｜[Vaccine preparedness for the next emerging infectious disease crisis.](https://doi.org/10.1038/s41590-026-02726-w) / 2026-12-01
-- [未纳入] 疱疹病毒暴露与慢性疾病的自我反应网络相关｜[Herpesvirus exposures map to self-reactivity networks in chronic disease.](https://doi.org/10.1038/s41590-026-02679-0) / 2026-12-01
+- [已纳入] 桥接脓毒症后并发症与加速生物衰老的靶向治疗｜[Bridging post-sepsis complications with accelerated biological aging for targeted therapies.](https://doi.org/10.1038/s41590-026-02712-2) / 2026-12-11
 
 ### Science Immunology
-- 重点详述纳入：3 篇。
+- 重点详述纳入：2 篇。
 - 当期全部文献：
-- [已纳入] 重编程脂质应激产生 TME 逃避 CAR-γδT 细胞用于癌症免疫治疗｜[Reprogramming lipid stress generates TME-evasive CAR-γδT cells for cancer immunotherapy.](https://doi.org/10.1126/sciimmunol.aef8851) / 2026-12-04
-- [已纳入] IL-12-Fc 分化肿瘤相关干细胞样 CD8 T 细胞以增强效应器并逆转耗竭程序｜[IL-12-Fc differentiates tumor-associated stemlike CD8 T cells to boost effector and reverse exhaustion programs.](https://doi.org/10.1126/sciimmunol.adx5370) / 2026-12-04
-- [已纳入] 先天免疫细胞训练营：TLR9 诱导呼吸道病毒感染免疫力｜[Innate immune cell bootcamp: TLR9 induces immunity against respiratory viral infection.](https://doi.org/10.1126/sciimmunol.aeo3419) / 2026-12-04
-- [未纳入] 实体瘤 CAR T 疗法的 well-riTN 范例｜[A well-riTN paradigm for solid tumor CAR T therapy.](https://doi.org/10.1126/sciimmunol.aeo3417) / 2026-12-04
+- [已纳入] DAP3 缺乏促进线粒体 dsRNA 形成和先天免疫激活｜[DAP3 deficiency promotes mitochondrial dsRNA formation and innate immune activation.](https://doi.org/10.1126/sciimmunol.ady5426) / 2026-12-11
+- [已纳入] Epstein-Barr 病毒持久性和多发性硬化症的遗传决定因素集中在受感染的记忆 B 细胞中｜[Genetic determinants of Epstein-Barr virus persistence and multiple sclerosis converge in infected memory B cells.](https://doi.org/10.1126/sciimmunol.aei0178) / 2026-12-11
 
 ### Bioinformatics
 - 重点详述纳入：3 篇。
 - 当期全部文献：
-- [已纳入] 知识驱动的多模式相互学习用于细胞系靶向抗癌肽预测｜[Knowledge-driven multimodal mutual learning for cell line-targeted anticancer peptide prediction.](https://doi.org/10.1093/bioinformatics/btag656) / 2026-11-30
-- [已纳入] SpLin：空间转录组学中模块共定位和热点跟踪的面向功能的框架｜[SpLin: a function-oriented framework for module colocalization and hotspot tracking in spatial transcriptomics.](https://doi.org/10.1093/bioinformatics/btag903) / 2026-12-01
-- [已纳入] MIMOSA：临床微生物学基因组监测和疫情爆发检测平台｜[MIMOSA: A Platform for Genomic Surveillance and Outbreak Detection in Clinical Microbiology.](https://doi.org/10.1093/bioinformatics/btag896) / 2026-11-30
-- [未纳入] PyTube：基于 Python 的 3D 神经元形态管追踪｜[PyTube: Python-Based Tube Tracing of 3D Neuronal Morphology.](https://doi.org/10.1093/bioinformatics/btag900) / 2026-11-30
-- [未纳入] hlafactor：HLA变异多层功能注释工具｜[hlafactor: a tool for multi-layer functional annotation of HLA variation.](https://doi.org/10.1093/bioinformatics/btag845) / 2026-11-30
-- [未纳入] PlasmoRhythm：疟疾相关节律转录本、蛋白质和代谢物的综合数据库｜[PlasmoRhythm: A comprehensive database for malaria-associated rhythmic transcripts, proteins, and metabolites.](https://doi.org/10.1093/bioinformatics/btag846) / 2026-11-30
-- [未纳入] CAMPP：根据鸟枪法宏基因组数据连续评估人类表型预测的基准｜[CAMPP: A benchmark for continuous evaluation of human phenotype prediction from shotgun metagenomic data.](https://doi.org/10.1093/bioinformatics/btag914) / 2026-12-04
-- [未纳入] 解开以统一：通过不平衡多组学的路径解开融合内部数据和外部语义｜[Disentangle to Unify: Fusing Internal Data and External Semantics via Pathway Disentanglement for Imbalanced Multi-Omics.](https://doi.org/10.1093/bioinformatics/btag873) / 2026-11-30
-- [未纳入] CiliaHub：更新的纤毛基因黄金标准目录，具有集成的纤毛病数据｜[CiliaHub: an updated gold-standard catalogue of ciliary genes with integrated ciliopathy data.](https://doi.org/10.1093/bioinformatics/btag836) / 2026-11-30
-- [未纳入] 使用 SAVI 从空间多模态数据学习空间变化的基因增强子相互作用｜[Learning spatially varying gene-enhancer interactions from spatial multi-modal data with SAVI.](https://doi.org/10.1093/bioinformatics/btag867) / 2026-11-30
-- [未纳入] imprintomeR：用于基于甲基化阵列的印迹干扰分析的 R 软件包｜[imprintomeR: An R Package for Methylation Array-Based Imprinting Disturbance Analysis.](https://doi.org/10.1093/bioinformatics/btag904) / 2026-12-02
-- [未纳入] DIGEX-Curve：通过连续剂量反应曲线模型预测药物诱导的基因表达谱｜[DIGEX-Curve: Predicting Drug-Induced Gene Expression Profiles through Continuous Dose-Response Curve Modelling.](https://doi.org/10.1093/bioinformatics/btag897) / 2026-12-02
-- [未纳入] INTEGRATE-VHF：病毒-宿主基因融合检测工具｜[INTEGRATE-VHF: a virus-host gene fusion detection tool.](https://doi.org/10.1093/bioinformatics/btag899) / 2026-11-30
-- [未纳入] EpiTADformer：基于 Transformer 的模型，使用表观基因组信号嵌入进行高分辨率 TAD 边界检测｜[EpiTADformer: A Transformer-Based Model for High-Resolution TAD Boundary Detection Us-ing Epigenomic Signal Embeddings.](https://doi.org/10.1093/bioinformatics/btag892) / 2026-11-30
-- [未纳入] 解决异质性的高维协变量调整张量分类｜[Covariate-Adjusted Tensor Classification in High Dimensions with Addressing Heterogeneity.](https://doi.org/10.1093/bioinformatics/btag881) / 2026-11-30
+- [已纳入] CAFT：零细胞微生物组数据的组合对数线性模型｜[CAFT: A Compositional Log-Linear Model for Microbiome Data with Zero Cells.](https://doi.org/10.1093/bioinformatics/btag933) / 2026-12-11
+- [已纳入] 通过 RNA-FM 嵌入和硬负采样预测 tsRNA 疾病关联｜[Predicting tsRNA-Disease Associations via RNA-FM Embeddings and Hard Negative Sampling.](https://doi.org/10.1093/bioinformatics/btag932) / 2026-12-11
+- [已纳入] 使用 scHetGTL 进行关系感知异构图学习，实现稳健的细胞类型注释传输｜[Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL.](https://doi.org/10.1093/bioinformatics/btag911) / 2026-12-08
+- [未纳入] EcoXAI：用于可解释人工智能和生物医学发现的自主代理生态系统｜[EcoXAI: Autonomous Agentic Ecosystem for Explainable Artificial Intelligence and Biomedical Discovery.](https://doi.org/10.1093/bioinformatics/btag926) / 2026-12-09
 
 ### Nature Protocols
-- 重点详述纳入：3 篇。
-- 当期全部文献：
-- [已纳入] 教程：大型语言模型在医学研究中的使用指南｜[Tutorial: guidance on the use of large language models for medical research.](https://doi.org/10.1038/s41596-026-01408-z) / 2026-12-01
-- [已纳入] 脂质壳纳米气泡超声造影剂的配制和活化｜[Formulation and activation of lipid-shelled nanobubble ultrasound contrast agents.](https://doi.org/10.1038/s41596-026-01411-4) / 2026-12-01
-- [已纳入] 用功能性脂质探针识别脂质-蛋白质相互作用组｜[Identifying lipid-protein interactomes with functional lipid probes.](https://doi.org/10.1038/s41596-026-01405-2) / 2026-12-01
-- [未纳入] 一个可扩展的高通量血清组学平台，用于分析大规模人群队列中的血清抗体反应｜[A scalable high-throughput serolomics platform for profiling serum antibody responses in large-scale population-based cohorts.](https://doi.org/10.1038/s41596-026-01391-5) / 2026-12-01
-- [未纳入] 使用磁分离对蛋白质结构域功能进行高通量测量｜[High-throughput measurements of protein domain functions using magnetic separation.](https://doi.org/10.1038/s41596-026-01397-z) / 2026-12-01
-- [未纳入] 用于过氧化氢深层组织成像的放射性余辉纳米探针的合成｜[Synthesis of radioafterglow nanoprobes for deep-tissue imaging of hydrogen peroxide.](https://doi.org/10.1038/s41596-026-01421-2) / 2026-12-01
+- 重点详述纳入：0 篇。
+- 当期全部文献：本周期未检索到符合条件的 PubMed 记录。
