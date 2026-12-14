@@ -2,10 +2,12 @@
   "schema_version": "1.1",
   "presentation_version": "daily-reader-8",
   "detail_quality": {
-    "total": 0,
-    "readable": 0,
+    "total": 2,
+    "readable": 2,
     "pending": 0,
-    "readable_sources": {}
+    "readable_sources": {
+      "rss": 2
+    }
   },
   "task": "paper-overview-extractor-rss",
   "status": "success",
@@ -16,10 +18,10 @@
     "journals_uncovered": [],
     "failed_feed_attempts": 0
   },
-  "generated_at": "2026-12-13T20:00:14.250071+00:00",
+  "generated_at": "2026-12-14T20:03:54.517497+00:00",
   "date_range": {
-    "start": "2026-12-13",
-    "end": "2026-12-13"
+    "start": "2026-12-14",
+    "end": "2026-12-14"
   },
   "inputs": {
     "journals_file": "D:\\vibecoding\\文献追踪项目\\paper-overview-extractor-RSS\\配置\\目标期刊.txt",
@@ -46,10 +48,10 @@
   },
   "summary": {
     "journal_count": 11,
-    "paper_count": 0,
+    "paper_count": 2,
     "pubmed_enriched_count": 0,
-    "llm_enhanced_count": 0,
-    "llm_google_fallback_count": 0
+    "llm_enhanced_count": 2,
+    "llm_google_fallback_count": 2
   },
   "journals": [
     {
@@ -64,14 +66,14 @@
         {
           "url": "https://www.nature.com/nature/current_issue/rss",
           "ok": true,
-          "final_url": "https://www.nature.com/nature.rss",
+          "final_url": "https://www.nature.com/nature.rss?error=cookies_not_supported&code=b3b0cd5c-4455-4923-9392-a692e3ba76a1",
           "status_code": 200,
           "error": "",
           "item_count": 75
         }
       ],
       "warnings": [
-        "Filtered non-paper items by papers-only rule: 46"
+        "Filtered non-paper items by papers-only rule: 50"
       ],
       "collection_status": "no_matching_papers",
       "paper_count": 0,
@@ -222,7 +224,7 @@
         }
       ],
       "warnings": [
-        "Filtered non-paper items by papers-only rule: 2"
+        "Filtered non-paper items by papers-only rule: 3"
       ],
       "collection_status": "no_matching_papers",
       "paper_count": 0,
@@ -297,7 +299,7 @@
         {
           "url": "https://www.nature.com/nprot/current_issue/rss",
           "ok": true,
-          "final_url": "https://www.nature.com/nprot.rss",
+          "final_url": "https://www.nature.com/nprot.rss?error=cookies_not_supported&code=e735c699-67f6-4a88-a9c2-a2981833bbcb",
           "status_code": 200,
           "error": "",
           "item_count": 8
@@ -329,30 +331,461 @@
         }
       ],
       "warnings": [],
-      "collection_status": "no_matching_papers",
-      "paper_count": 0,
-      "papers": []
+      "collection_status": "collected",
+      "paper_count": 2,
+      "papers": [
+        {
+          "title": "Massively parallel analysis of coding mutations with CodonPrime",
+          "link": "https://www.nature.com/articles/s41592-026-03364-8",
+          "published_at": "2026-12-14T08:00:00+08:00",
+          "published_date": "2026-12-14",
+          "summary": "CodonPrime is a framework that uses codon optimization for efficient pegRNA design and highly accurate prime editing",
+          "authors": [
+            "Xiaoyu Zhao",
+            "Isabella Panagiotou",
+            "Rachel Collier",
+            "Catalina Fogg",
+            "Katherine Licon",
+            "John J. Y. Lee",
+            "Dylan Fong",
+            "Christopher Churas",
+            "Jing Chen",
+            "Paulina Rios",
+            "Ondine Atwa",
+            "Samuel I. Gould",
+            "Ingoo Lee",
+            "Jiahao Gao",
+            "Francisco J. Sánchez-Rivera",
+            "Marcus R. Kelly",
+            "Trey Ideker"
+          ],
+          "doi": "10.1038/s41592-026-03364-8",
+          "journal": "Nature methods",
+          "source_feed": "https://www.nature.com/nmeth.rss",
+          "entry_id": "doi:10.1038/s41592-026-03364-8",
+          "pmid": "",
+          "pubmed_url": "",
+          "abstract": "",
+          "affiliations": [],
+          "mesh_terms": [],
+          "paper_keywords": [],
+          "publication_types": [],
+          "pubmed_journal": "",
+          "pubmed_publication_date": "",
+          "pubmed_match_source": "doi",
+          "pubmed_status": "not_found",
+          "pubmed_warning": "No PubMed match found",
+          "llm_title_zh": "使用 CodonPrime 对编码突变进行大规模并行分析",
+          "llm_title_bilingual": "使用 CodonPrime 对编码突变进行大规模并行分析 / Massively parallel analysis of coding mutations with CodonPrime",
+          "llm_research_question_zh": "",
+          "llm_highlights_zh": [],
+          "llm_rss_summary_zh": "CodonPrime 是一个使用密码子优化来实现高效 pegRNA 设计和高度准确的引物编辑的框架",
+          "llm_pubmed_abstract_zh": "",
+          "llm_paper_keywords_zh": [],
+          "llm_publication_types_zh": [],
+          "llm_status": "fallback_google",
+          "llm_warning": "Relay failed; used Google Translate fallback.",
+          "matched_keywords": [],
+          "keyword_score": 0,
+          "is_new_to_state": true,
+          "source_types": [],
+          "match_evidence": [],
+          "publisher_detail": {},
+          "verified_content_types": [
+            "Article"
+          ],
+          "content_type_evidence": [
+            {
+              "type": "Article",
+              "doi": "10.1038/s41592-026-03364-8",
+              "source": "https://www.nature.com/nmeth/articles"
+            }
+          ],
+          "primary_summary": "CodonPrime 是一个使用密码子优化来实现高效 pegRNA 设计和高度准确的引物编辑的框架",
+          "primary_summary_source": "rss",
+          "primary_summary_language": "zh",
+          "preferred_summary_source": "rss",
+          "primary_summary_raw": "CodonPrime is a framework that uses codon optimization for efficient pegRNA design and highly accurate prime editing",
+          "primary_summary_zh": "CodonPrime 是一个使用密码子优化来实现高效 pegRNA 设计和高度准确的引物编辑的框架",
+          "presentation": {
+            "kind": "rss_note",
+            "admission": "research",
+            "title_en": "Massively parallel analysis of coding mutations with CodonPrime",
+            "title_zh": "使用 CodonPrime 对编码突变进行大规模并行分析",
+            "authors": [
+              "Xiaoyu Zhao",
+              "Isabella Panagiotou",
+              "Rachel Collier",
+              "Catalina Fogg",
+              "Katherine Licon",
+              "John J. Y. Lee",
+              "Dylan Fong",
+              "Christopher Churas",
+              "Jing Chen",
+              "Paulina Rios",
+              "Ondine Atwa",
+              "Samuel I. Gould",
+              "Ingoo Lee",
+              "Jiahao Gao",
+              "Francisco J. Sánchez-Rivera",
+              "Marcus R. Kelly",
+              "Trey Ideker"
+            ],
+            "date": "2026-12-14",
+            "source": "rss",
+            "notes_label": "期刊导读",
+            "notes": "CodonPrime 是一个使用密码子优化来实现高效 pegRNA 设计和高度准确的引物编辑的框架",
+            "teaser": "CodonPrime 是一个使用密码子优化来实现高效 pegRNA 设计和高度准确的引物编辑的框架",
+            "source_label": "期刊 RSS",
+            "source_method": "",
+            "depth": "journal_note",
+            "original_notes": "CodonPrime is a framework that uses codon optimization for efficient pegRNA design and highly accurate prime editing",
+            "translation_corrected": false,
+            "related_url": "",
+            "pending_reason": "",
+            "notes_language": "zh",
+            "translation_status": "fallback_google",
+            "findings": [],
+            "findings_language": "",
+            "focus": false,
+            "matches": [],
+            "match_evidence": []
+          }
+        },
+        {
+          "title": "HBMAP: Bayesian inference of neural circuits from barcoded projection mapping",
+          "link": "https://www.nature.com/articles/s41592-026-03354-w",
+          "published_at": "2026-12-14T08:00:00+08:00",
+          "published_date": "2026-12-14",
+          "summary": "HBMAP is an analysis method for barcode-based connectomics approaches. It is a probabilistic framework that can handle batch effects, uncertainty and differences in projection strengths",
+          "authors": [
+            "Sara Wade",
+            "Edward Agboraw",
+            "Jinlu Liu",
+            "Huizi Zhang",
+            "Gülşen Sürmeli"
+          ],
+          "doi": "10.1038/s41592-026-03354-w",
+          "journal": "Nature methods",
+          "source_feed": "https://www.nature.com/nmeth.rss",
+          "entry_id": "doi:10.1038/s41592-026-03354-w",
+          "pmid": "",
+          "pubmed_url": "",
+          "abstract": "",
+          "affiliations": [],
+          "mesh_terms": [],
+          "paper_keywords": [],
+          "publication_types": [],
+          "pubmed_journal": "",
+          "pubmed_publication_date": "",
+          "pubmed_match_source": "doi",
+          "pubmed_status": "not_found",
+          "pubmed_warning": "No PubMed match found",
+          "llm_title_zh": "HBMAP：根据条形码投影映射对神经回路进行贝叶斯推理",
+          "llm_title_bilingual": "HBMAP：根据条形码投影映射对神经回路进行贝叶斯推理 / HBMAP: Bayesian inference of neural circuits from barcoded projection mapping",
+          "llm_research_question_zh": "",
+          "llm_highlights_zh": [],
+          "llm_rss_summary_zh": "HBMAP 是一种基于条形码的连接组学方法的分析方法。它是一个概率框架，可以处理批量效应、不确定性和预测强度的差异",
+          "llm_pubmed_abstract_zh": "",
+          "llm_paper_keywords_zh": [],
+          "llm_publication_types_zh": [],
+          "llm_status": "fallback_google",
+          "llm_warning": "Relay failed; used Google Translate fallback.",
+          "matched_keywords": [],
+          "keyword_score": 0,
+          "is_new_to_state": true,
+          "source_types": [],
+          "match_evidence": [],
+          "publisher_detail": {},
+          "verified_content_types": [
+            "Article"
+          ],
+          "content_type_evidence": [
+            {
+              "type": "Article",
+              "doi": "10.1038/s41592-026-03354-w",
+              "source": "https://www.nature.com/nmeth/articles"
+            }
+          ],
+          "primary_summary": "HBMAP 是一种基于条形码的连接组学方法的分析方法。它是一个概率框架，可以处理批次效应、不确定性和预测强度的差异",
+          "primary_summary_source": "rss",
+          "primary_summary_language": "zh",
+          "preferred_summary_source": "rss",
+          "primary_summary_raw": "HBMAP is an analysis method for barcode-based connectomics approaches. It is a probabilistic framework that can handle batch effects, uncertainty and differences in projection strengths",
+          "primary_summary_zh": "HBMAP 是一种基于条形码的连接组学方法的分析方法。它是一个概率框架，可以处理批次效应、不确定性和预测强度的差异",
+          "presentation": {
+            "kind": "rss_note",
+            "admission": "research",
+            "title_en": "HBMAP: Bayesian inference of neural circuits from barcoded projection mapping",
+            "title_zh": "HBMAP：根据条形码投影映射对神经回路进行贝叶斯推理",
+            "authors": [
+              "Sara Wade",
+              "Edward Agboraw",
+              "Jinlu Liu",
+              "Huizi Zhang",
+              "Gülşen Sürmeli"
+            ],
+            "date": "2026-12-14",
+            "source": "rss",
+            "notes_label": "期刊导读",
+            "notes": "HBMAP 是一种基于条形码的连接组学方法的分析方法。它是一个概率框架，可以处理批次效应、不确定性和预测强度的差异",
+            "teaser": "HBMAP 是一种基于条形码的连接组学方法的分析方法。它是一个概率框架，可以处理批次效应、不确定性和预测强度的差异",
+            "source_label": "期刊 RSS",
+            "source_method": "",
+            "depth": "journal_note",
+            "original_notes": "HBMAP is an analysis method for barcode-based connectomics approaches. It is a probabilistic framework that can handle batch effects, uncertainty and differences in projection strengths",
+            "translation_corrected": false,
+            "related_url": "",
+            "pending_reason": "",
+            "notes_language": "zh",
+            "translation_status": "fallback_google",
+            "findings": [],
+            "findings_language": "",
+            "focus": false,
+            "matches": [],
+            "match_evidence": []
+          }
+        }
+      ]
     }
   ],
-  "all_papers": [],
+  "all_papers": [
+    {
+      "title": "Massively parallel analysis of coding mutations with CodonPrime",
+      "link": "https://www.nature.com/articles/s41592-026-03364-8",
+      "published_at": "2026-12-14T08:00:00+08:00",
+      "published_date": "2026-12-14",
+      "summary": "CodonPrime is a framework that uses codon optimization for efficient pegRNA design and highly accurate prime editing",
+      "authors": [
+        "Xiaoyu Zhao",
+        "Isabella Panagiotou",
+        "Rachel Collier",
+        "Catalina Fogg",
+        "Katherine Licon",
+        "John J. Y. Lee",
+        "Dylan Fong",
+        "Christopher Churas",
+        "Jing Chen",
+        "Paulina Rios",
+        "Ondine Atwa",
+        "Samuel I. Gould",
+        "Ingoo Lee",
+        "Jiahao Gao",
+        "Francisco J. Sánchez-Rivera",
+        "Marcus R. Kelly",
+        "Trey Ideker"
+      ],
+      "doi": "10.1038/s41592-026-03364-8",
+      "journal": "Nature methods",
+      "source_feed": "https://www.nature.com/nmeth.rss",
+      "entry_id": "doi:10.1038/s41592-026-03364-8",
+      "pmid": "",
+      "pubmed_url": "",
+      "abstract": "",
+      "affiliations": [],
+      "mesh_terms": [],
+      "paper_keywords": [],
+      "publication_types": [],
+      "pubmed_journal": "",
+      "pubmed_publication_date": "",
+      "pubmed_match_source": "doi",
+      "pubmed_status": "not_found",
+      "pubmed_warning": "No PubMed match found",
+      "llm_title_zh": "使用 CodonPrime 对编码突变进行大规模并行分析",
+      "llm_title_bilingual": "使用 CodonPrime 对编码突变进行大规模并行分析 / Massively parallel analysis of coding mutations with CodonPrime",
+      "llm_research_question_zh": "",
+      "llm_highlights_zh": [],
+      "llm_rss_summary_zh": "CodonPrime 是一个使用密码子优化来实现高效 pegRNA 设计和高度准确的引物编辑的框架",
+      "llm_pubmed_abstract_zh": "",
+      "llm_paper_keywords_zh": [],
+      "llm_publication_types_zh": [],
+      "llm_status": "fallback_google",
+      "llm_warning": "Relay failed; used Google Translate fallback.",
+      "matched_keywords": [],
+      "keyword_score": 0,
+      "is_new_to_state": true,
+      "source_types": [],
+      "match_evidence": [],
+      "publisher_detail": {},
+      "verified_content_types": [
+        "Article"
+      ],
+      "content_type_evidence": [
+        {
+          "type": "Article",
+          "doi": "10.1038/s41592-026-03364-8",
+          "source": "https://www.nature.com/nmeth/articles"
+        }
+      ],
+      "primary_summary": "CodonPrime 是一个使用密码子优化来实现高效 pegRNA 设计和高度准确的引物编辑的框架",
+      "primary_summary_source": "rss",
+      "primary_summary_language": "zh",
+      "preferred_summary_source": "rss",
+      "primary_summary_raw": "CodonPrime is a framework that uses codon optimization for efficient pegRNA design and highly accurate prime editing",
+      "primary_summary_zh": "CodonPrime 是一个使用密码子优化来实现高效 pegRNA 设计和高度准确的引物编辑的框架",
+      "presentation": {
+        "kind": "rss_note",
+        "admission": "research",
+        "title_en": "Massively parallel analysis of coding mutations with CodonPrime",
+        "title_zh": "使用 CodonPrime 对编码突变进行大规模并行分析",
+        "authors": [
+          "Xiaoyu Zhao",
+          "Isabella Panagiotou",
+          "Rachel Collier",
+          "Catalina Fogg",
+          "Katherine Licon",
+          "John J. Y. Lee",
+          "Dylan Fong",
+          "Christopher Churas",
+          "Jing Chen",
+          "Paulina Rios",
+          "Ondine Atwa",
+          "Samuel I. Gould",
+          "Ingoo Lee",
+          "Jiahao Gao",
+          "Francisco J. Sánchez-Rivera",
+          "Marcus R. Kelly",
+          "Trey Ideker"
+        ],
+        "date": "2026-12-14",
+        "source": "rss",
+        "notes_label": "期刊导读",
+        "notes": "CodonPrime 是一个使用密码子优化来实现高效 pegRNA 设计和高度准确的引物编辑的框架",
+        "teaser": "CodonPrime 是一个使用密码子优化来实现高效 pegRNA 设计和高度准确的引物编辑的框架",
+        "source_label": "期刊 RSS",
+        "source_method": "",
+        "depth": "journal_note",
+        "original_notes": "CodonPrime is a framework that uses codon optimization for efficient pegRNA design and highly accurate prime editing",
+        "translation_corrected": false,
+        "related_url": "",
+        "pending_reason": "",
+        "notes_language": "zh",
+        "translation_status": "fallback_google",
+        "findings": [],
+        "findings_language": "",
+        "focus": false,
+        "matches": [],
+        "match_evidence": []
+      }
+    },
+    {
+      "title": "HBMAP: Bayesian inference of neural circuits from barcoded projection mapping",
+      "link": "https://www.nature.com/articles/s41592-026-03354-w",
+      "published_at": "2026-12-14T08:00:00+08:00",
+      "published_date": "2026-12-14",
+      "summary": "HBMAP is an analysis method for barcode-based connectomics approaches. It is a probabilistic framework that can handle batch effects, uncertainty and differences in projection strengths",
+      "authors": [
+        "Sara Wade",
+        "Edward Agboraw",
+        "Jinlu Liu",
+        "Huizi Zhang",
+        "Gülşen Sürmeli"
+      ],
+      "doi": "10.1038/s41592-026-03354-w",
+      "journal": "Nature methods",
+      "source_feed": "https://www.nature.com/nmeth.rss",
+      "entry_id": "doi:10.1038/s41592-026-03354-w",
+      "pmid": "",
+      "pubmed_url": "",
+      "abstract": "",
+      "affiliations": [],
+      "mesh_terms": [],
+      "paper_keywords": [],
+      "publication_types": [],
+      "pubmed_journal": "",
+      "pubmed_publication_date": "",
+      "pubmed_match_source": "doi",
+      "pubmed_status": "not_found",
+      "pubmed_warning": "No PubMed match found",
+      "llm_title_zh": "HBMAP：根据条形码投影映射对神经回路进行贝叶斯推理",
+      "llm_title_bilingual": "HBMAP：根据条形码投影映射对神经回路进行贝叶斯推理 / HBMAP: Bayesian inference of neural circuits from barcoded projection mapping",
+      "llm_research_question_zh": "",
+      "llm_highlights_zh": [],
+      "llm_rss_summary_zh": "HBMAP 是一种基于条形码的连接组学方法的分析方法。它是一个概率框架，可以处理批量效应、不确定性和预测强度的差异",
+      "llm_pubmed_abstract_zh": "",
+      "llm_paper_keywords_zh": [],
+      "llm_publication_types_zh": [],
+      "llm_status": "fallback_google",
+      "llm_warning": "Relay failed; used Google Translate fallback.",
+      "matched_keywords": [],
+      "keyword_score": 0,
+      "is_new_to_state": true,
+      "source_types": [],
+      "match_evidence": [],
+      "publisher_detail": {},
+      "verified_content_types": [
+        "Article"
+      ],
+      "content_type_evidence": [
+        {
+          "type": "Article",
+          "doi": "10.1038/s41592-026-03354-w",
+          "source": "https://www.nature.com/nmeth/articles"
+        }
+      ],
+      "primary_summary": "HBMAP 是一种基于条形码的连接组学方法的分析方法。它是一个概率框架，可以处理批次效应、不确定性和预测强度的差异",
+      "primary_summary_source": "rss",
+      "primary_summary_language": "zh",
+      "preferred_summary_source": "rss",
+      "primary_summary_raw": "HBMAP is an analysis method for barcode-based connectomics approaches. It is a probabilistic framework that can handle batch effects, uncertainty and differences in projection strengths",
+      "primary_summary_zh": "HBMAP 是一种基于条形码的连接组学方法的分析方法。它是一个概率框架，可以处理批次效应、不确定性和预测强度的差异",
+      "presentation": {
+        "kind": "rss_note",
+        "admission": "research",
+        "title_en": "HBMAP: Bayesian inference of neural circuits from barcoded projection mapping",
+        "title_zh": "HBMAP：根据条形码投影映射对神经回路进行贝叶斯推理",
+        "authors": [
+          "Sara Wade",
+          "Edward Agboraw",
+          "Jinlu Liu",
+          "Huizi Zhang",
+          "Gülşen Sürmeli"
+        ],
+        "date": "2026-12-14",
+        "source": "rss",
+        "notes_label": "期刊导读",
+        "notes": "HBMAP 是一种基于条形码的连接组学方法的分析方法。它是一个概率框架，可以处理批次效应、不确定性和预测强度的差异",
+        "teaser": "HBMAP 是一种基于条形码的连接组学方法的分析方法。它是一个概率框架，可以处理批次效应、不确定性和预测强度的差异",
+        "source_label": "期刊 RSS",
+        "source_method": "",
+        "depth": "journal_note",
+        "original_notes": "HBMAP is an analysis method for barcode-based connectomics approaches. It is a probabilistic framework that can handle batch effects, uncertainty and differences in projection strengths",
+        "translation_corrected": false,
+        "related_url": "",
+        "pending_reason": "",
+        "notes_language": "zh",
+        "translation_status": "fallback_google",
+        "findings": [],
+        "findings_language": "",
+        "focus": false,
+        "matches": [],
+        "match_evidence": []
+      }
+    }
+  ],
   "warnings": [],
   "errors": [],
   "type_screening": {
-    "research": 0,
+    "research": 2,
     "review": 0,
     "excluded": 0,
-    "unconfirmed": 0
+    "unconfirmed": 1
   },
   "type_lookup": {
-    "checked": 0,
-    "confirmed": 0
+    "checked": 1,
+    "confirmed": 0,
+    "catalog": {
+      "pages": 1,
+      "matched": 2,
+      "unavailable": 1
+    }
   },
   "reader_coverage": {
     "abstract": 0,
     "abstract_excerpt": 0,
-    "journal_note": 0,
+    "journal_note": 2,
     "pending": 0,
-    "type_unconfirmed": 0
+    "type_unconfirmed": 1
   },
   "focus_abstract_lookup": {
     "attempted": 0,
