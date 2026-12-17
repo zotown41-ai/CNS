@@ -1,7 +1,7 @@
 ﻿# 文献追踪日报｜2026-12-16
 
-- 正式论文与综述：28 条 · 重点研究：0 条 · 期刊覆盖：11/11
-- 有摘要：7 · 仅摘要摘录：0 · 仅期刊导读：21 · 正文待补：0 · 类型待核（未收录）：5
+- 正式论文与综述：29 条 · 重点研究：0 条 · 期刊覆盖：11/11
+- 有摘要：8 · 仅摘要摘录：0 · 仅期刊导读：21 · 正文待补：0 · 类型待核（未收录）：4
 - 期刊覆盖指已成功读取 feed，不代表当天发文收全。
 - 追踪主题：免疫代谢、代谢表观调控、单细胞算法、单细胞图谱、流感、HSV、H1N1、肺损伤、肺组织修复、皮肤免疫
 
@@ -11,7 +11,7 @@
 
 ## 其他研究与综述
 
-### Nature（25）
+### Nature（26）
 
 #### A paired superficial adenohypophysis is ancestral for jawed vertebrates
 - Nature · 2026-12-16 · 期刊导读
@@ -36,6 +36,13 @@
 - 作者：Tiffany Y.-T. Hsu, Xi Wang, Jiayan Zhang, Yukari Isayama, Viktoria E. M. Schindler, Eveline Van Gompel, Hadil Maadadi, Celia Torres-Arancivia, Akiko Shimazaki-Takahashi, Nina Kurihara, Mariko Kondo, Marina Galesic, Antonella Notarnicola, Sharmin Sultana, Anthony Maeda, Ruth Ann Vleugels, Paul F. Dellaripa, Takashi Yamashita, Yukiko Ito, Kentaro Awaji, Hirohito Kotani, Kazuki M. Matsuda, Begum Horuluoglu, Caroline Grönwall, Vijay Joshua, Yoshinori Ukai, Naoki Hosomi, Denisa D. Wagner, Ingrid E. Lundberg, Kazuki Kato, Sun Hur
 - 期刊导读（期刊 RSS · 英文原文）：Antibody binding modes and higher-order organization of autoantibody–antigen complexes govern innate immune activation
 - [查看来源](<https://www.nature.com/articles/s41586-026-11405-7>)
+
+#### CAR-DC1驱动多克隆新抗原特异性免疫 / CAR-DC1s drive polyclonal neoantigen-specific immunity
+- Nature · 2026-12-16 · 有摘要
+- 作者：Shelby Namen, Gaurav Pandey, Usman Y. Panni, Colin J. Willoughby, Rafael Cancado de Faria, Eric Kwon, Teri Naismith, Elizabeth R. Longtine, Yihua Lu, Sonali Sharma, Asmithaa Vinukonda, Paige Bognar, Alexander B. Kim, Kartik Singhal, Binghan Yan, Obi L. Griffith, Malachi Griffith, Aneesa Bhakta, Suyoun Choi, Natalie Johnson, David G. DeNardo, Robert D. Schreiber, Cheryl F. Lichti, Carl J. DeSelm
+- 论文摘要（出版社摘要 · 中文译文）：嵌合抗原受体 (CAR) 细胞疗法通常针对单一抗原，限制识别并有利于肿瘤逃逸1,2,3。相反，1 型传统树突细胞 (DC1) 专门用于交叉引发不同的 T 细胞反应 4,5,6,7，但缺乏在“自身”衍生肿瘤中强烈激活 8 所需的病原体衍生信号。在 DC1 中使用 CAR 硬连线此类信号的努力部分受到实现稳定、高水平 CAR 表面表达的谱系特异性限制的阻碍。在这里，我们证明用单域纳米抗体取代传统抗体片段克服了这种 DC1 特异性限制，并能够构建具有高表面密度的肿瘤靶向受体。通过系统地优化该支架内的 TLR4 衍生元件，我们开发了一种将肿瘤参与与 Toll 样受体信号传导耦合的受体，显着增强内源性抗原的激活、捕获和交叉呈递。在异质同基因肉瘤模型中，CAR-DC1 诱导完全肿瘤排斥和持久记忆。将交叉呈递的肿瘤免疫肽组的质谱分析与四聚体染色、单细胞 RNA 测序与 T 细胞受体测序和过继转移相结合，我们发现 CAR-DC1 在新启动的 T 细胞上印记了干细胞样转录程序，并扩展了多克隆、具有回忆能力的肿瘤特异性库，从而重新编程了体内针对内源性新抗原的抗肿瘤免疫的质量和广度。
+- 英文原文：Chimeric antigen receptor (CAR) cell therapies typically target single antigens, limiting recognition and favouring tumour escape1,2,3. Conversely, type 1 conventional dendritic cells (DC1s) are specialized to cross-prime diverse T cell responses4,5,6,7, but lack the pathogen-derived signals required for strong activation8 in ‘self’-derived tumours. Efforts to hard-wire such signals using CARs in DC1s have been hindered in part by a lineage-specific limitation in achieving stable, high-level CAR surface expression. Here we show that replacing conventional antibody fragments with single-domain nanobodies overcomes this DC1-specific constraint and enables construction of tumour-targeted receptors with high surface density. By systematically optimizing TLR4-derived elements within this scaffold, we developed a receptor that couples tumour engagement to Toll-like receptor signalling, markedly enhancing activation, capture and cross-presentation of endogenous antigens. In a heterogeneous syngeneic sarcoma model, CAR-DC1s induce complete tumour rejection and durable memory. Integrating mass spectrometry of the cross-presented tumour immunopeptidome with tetramer staining, single-cell RNA sequencing paired with T cell receptor sequencing and adoptive transfer, we show that CAR-DC1s imprint a stem-like transcriptional programme on newly primed T cells and expand a polyclonal, recall-competent tumour-specific repertoire, thereby reprogramming the quality and breadth of antitumour immunity against endogenous neoantigen in vivo.
+- [查看来源](<https://www.nature.com/articles/s41586-026-11413-7>)
 
 #### Computational design of a zero-radius proximity labelling enzyme
 - Nature · 2026-12-16 · 期刊导读
