@@ -1,7 +1,7 @@
 ﻿# 文献追踪日报｜2026-12-16
 
-- 正式论文与综述：29 条 · 重点研究：0 条 · 期刊覆盖：11/11
-- 有摘要：8 · 仅摘要摘录：0 · 仅期刊导读：21 · 正文待补：0 · 类型待核（未收录）：4
+- 正式论文与综述：32 条 · 重点研究：0 条 · 期刊覆盖：11/11
+- 有摘要：11 · 仅摘要摘录：0 · 仅期刊导读：21 · 正文待补：0 · 类型待核（未收录）：1
 - 期刊覆盖指已成功读取 feed，不代表当天发文收全。
 - 追踪主题：免疫代谢、代谢表观调控、单细胞算法、单细胞图谱、流感、HSV、H1N1、肺损伤、肺组织修复、皮肤免疫
 
@@ -11,13 +11,19 @@
 
 ## 其他研究与综述
 
-### Nature（26）
+### Nature（29）
 
 #### A paired superficial adenohypophysis is ancestral for jawed vertebrates
 - Nature · 2026-12-16 · 期刊导读
 - 作者：Valéria Vaškaninová, Alan Pradel, Jake Leyhr, John G. Maisey, Albert F. Damaška, Grace I. Ridder, You-an Zhu, Jing Lu, Gavin C. Young, Min Zhu, Per E. Ahlberg
 - 期刊导读（期刊 RSS · 英文原文）：Paired, externally positioned glands represent the ancestral condition in jawed vertebrates and evolved independently into fused internal structures several times, challenging conventional views of pituitary evolution
 - [查看来源](<https://www.nature.com/articles/s41586-026-11390-x>)
+
+#### A selective antimycobacterial agent targeting a unique site on the ribosome
+- Nature · 2026-12-16 · 有摘要
+- 作者：Michael A. Cook, Min Xu, Martino Morici, Dmitrii Y. Travin, Wenliang Wang, Dorota Klepacki, Nandini Chhabra, Vishwas N. Rao, Lijun Wang, Evan M. F. Shepherdson, Henok Sahile, Dirk Hackenberger, Haaris A. Safdari, Max J. Berger, Martina Corazza, Austin N. Bond, Allison K. Guitor, Dominique Tertigas, James E. Gomez, Adam J. Schaenzer, Akosiererem S. Sokaribo, Linda Ejim, Venkateswarlu Yarlagadda, Michael G. Surette, Yossef Av-Gay, Neeraj Dhar, Deborah T. Hung, Nora Vázquez-Laslop, Alexander S. Mankin, Daniel N. Wilson, Gerard D. Wright
+- 论文摘要（出版社摘要 · 英文原文）：Mycobacteria, with their unique cell physiology, cause serious infections, including tuberculosis, the deadliest bacterial disease1,2,3; yet natural product antibiotics that selectively target mycobacteria are rare. Here we report the discovery and characterization of saskemycin (SKM), a natural antibiotic that exhibits potent, highly selective activity against mycobacteria. Genome sequencing, microbiological assays and chemical analysis reveal the biosynthetic origin and unique glycolipid structure of SKM. Biochemical and structural studies show that SKM binds the small ribosomal subunit at a site that is not targeted by any clinically relevant antibiotics. Bound to the ribosome, SKM uniquely corrupts the decoding centre, preventing stable binding of aminoacyl-transfer RNA at the A site and inhibiting translation in a sequence-specific manner. Self-resistance in the producing organism is conferred by methylation of a single 16S ribosomal RNA nucleotide within the SKM binding site by SasO and SasN ribosomal RNA methyltransferases. These enzymes are orthologues of the ubiquitous housekeeping RsmC and SpoU methyltransferases, which are found in most bacterial genera but are absent in mycobacteria, explaining the exquisite selectivity of SKM. The structure of the SKM-bound ribosome inspired the manipulation of the SKM biosynthetic pathway, revealing approaches to toggle between narrow- and broad-spectrum action of SKM analogues, identifying SKM as a novel antibiotic scaffold with unique and adaptable properties.
+- [查看来源](<https://www.nature.com/articles/s41586-026-11422-6>)
 
 #### A shortcut in Atlantic overturning
 - Nature · 2026-12-16 · 期刊导读
@@ -43,6 +49,12 @@
 - 论文摘要（出版社摘要 · 中文译文）：嵌合抗原受体 (CAR) 细胞疗法通常针对单一抗原，限制识别并有利于肿瘤逃逸1,2,3。相反，1 型传统树突细胞 (DC1) 专门用于交叉引发不同的 T 细胞反应 4,5,6,7，但缺乏在“自身”衍生肿瘤中强烈激活 8 所需的病原体衍生信号。在 DC1 中使用 CAR 硬连线此类信号的努力部分受到实现稳定、高水平 CAR 表面表达的谱系特异性限制的阻碍。在这里，我们证明用单域纳米抗体取代传统抗体片段克服了这种 DC1 特异性限制，并能够构建具有高表面密度的肿瘤靶向受体。通过系统地优化该支架内的 TLR4 衍生元件，我们开发了一种将肿瘤参与与 Toll 样受体信号传导耦合的受体，显着增强内源性抗原的激活、捕获和交叉呈递。在异质同基因肉瘤模型中，CAR-DC1 诱导完全肿瘤排斥和持久记忆。将交叉呈递的肿瘤免疫肽组的质谱分析与四聚体染色、单细胞 RNA 测序与 T 细胞受体测序和过继转移相结合，我们发现 CAR-DC1 在新启动的 T 细胞上印记了干细胞样转录程序，并扩展了多克隆、具有回忆能力的肿瘤特异性库，从而重新编程了体内针对内源性新抗原的抗肿瘤免疫的质量和广度。
 - 英文原文：Chimeric antigen receptor (CAR) cell therapies typically target single antigens, limiting recognition and favouring tumour escape1,2,3. Conversely, type 1 conventional dendritic cells (DC1s) are specialized to cross-prime diverse T cell responses4,5,6,7, but lack the pathogen-derived signals required for strong activation8 in ‘self’-derived tumours. Efforts to hard-wire such signals using CARs in DC1s have been hindered in part by a lineage-specific limitation in achieving stable, high-level CAR surface expression. Here we show that replacing conventional antibody fragments with single-domain nanobodies overcomes this DC1-specific constraint and enables construction of tumour-targeted receptors with high surface density. By systematically optimizing TLR4-derived elements within this scaffold, we developed a receptor that couples tumour engagement to Toll-like receptor signalling, markedly enhancing activation, capture and cross-presentation of endogenous antigens. In a heterogeneous syngeneic sarcoma model, CAR-DC1s induce complete tumour rejection and durable memory. Integrating mass spectrometry of the cross-presented tumour immunopeptidome with tetramer staining, single-cell RNA sequencing paired with T cell receptor sequencing and adoptive transfer, we show that CAR-DC1s imprint a stem-like transcriptional programme on newly primed T cells and expand a polyclonal, recall-competent tumour-specific repertoire, thereby reprogramming the quality and breadth of antitumour immunity against endogenous neoantigen in vivo.
 - [查看来源](<https://www.nature.com/articles/s41586-026-11413-7>)
+
+#### Cohesion establishment by CTCF and MCM3
+- Nature · 2026-12-16 · 有摘要
+- 作者：Roel Oldenkamp, Amrita Patel, Xander Deen, James W. D. King, Rebecca J. Harris, Roy Straver, Isobel G. Johns, Shelagh Boyle, Klaudia Majszczyk, Marjon S. van Ruiten, Gajanan Patil, Anoek Friskes, René H. Medema, Wendy A. Bickmore, Jeroen de Ridder, Judith H. I. Haarhuis, Matthias Merkenschlager, Daniel Panne, Benjamin D. Rowland
+- 论文摘要（出版社摘要 · 英文原文）：Cohesin builds DNA loops to shape the interphase genome, and holds the sister chromatids together to ensure genomic stability1,2,3. Here we show that CTCF, an architectural protein that controls looping cohesin, has a role in the establishment of sister chromatid cohesion. CTCF shares this non-canonical activity with the replicative helicase subunit MCM3. A crystal structure shows that MCM3 uses a similar YxF motif as CTCF to bind a conserved surface formed by the SA2 and SCC1 subunits of cohesin. Both proteins deploy their YxF motifs to promote cohesion establishment by competitively inhibiting the release factor WAPL. CTCF hereby ensures the alignment of ‘sister topologically associating domains’ along chromosome arms. MCM3 controls close-range sister alignment and protects cohesion at challenged replication forks. Both factors thus enable cohesin to keep identical sister sequences in proximity, with implications for high-fidelity DNA repair. CTCF and MCM3 act in distinct cohesion establishment pathways and differentially control genome topology. CTCF and MCM3 therefore act as critical determinants that instruct cohesin to exert its vital roles in genome biology.
+- [查看来源](<https://www.nature.com/articles/s41586-026-11418-2>)
 
 #### Computational design of a zero-radius proximity labelling enzyme
 - Nature · 2026-12-16 · 期刊导读
@@ -73,6 +85,12 @@
 - 作者：Yinggang Song, Chuanheng Ma, Hongbo Wang, Mi Zhou, Yongshuang Yang, Yanpeng Qi, Weizheng Cao, Shourui Li, Hanyu Liu, Guangtao Liu, Yanming Ma
 - 期刊导读（期刊 RSS · 英文原文）：Hexagonal LaSc2H24 exhibits superconductivity above 270 K at pressures of 195–268 GPa, with reproducible measurements demonstrating record-high critical temperatures in a hydrogen-rich compound
 - [查看来源](<https://www.nature.com/articles/s41586-026-11438-y>)
+
+#### Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H
+- Nature · 2026-12-16 · 有摘要
+- 作者：Xinyue Wu, Su Chen, Jianning Guo, Yulong Wang, Yuzhi Chen, Mingyu Zhang, Xiaoli Huang, Tian Cui
+- 论文摘要（出版社摘要 · 英文原文）：Room-temperature superconductivity is a long-standing goal in condensed matter physics. The discovery of a superconducting transition temperature (Tc) surpassing 200 K at high pressure in \\(Im3m-H\_3S\\) (ref. 1) and \\(Fm3m-LaH\_10\\) (ref. 2) marked a major breakthrough in conventional superconductivity, yet achieving Tcs that approach room temperature remains a challenge. Here we report evidence of near-room-temperature superconductivity in an La–Sc–H system with Tc onset above 270 K (the maximum Tczero ≈ 236 K) in the pressure range of 187–272 GPa, breaking the previous record held by \\(Fm3m-LaH\_10\\) (ref. 2). The superconducting state is confirmed by three key observations: first, the detection of zero electrical resistance across different experimental runs; second, the suppression of the onset Tc under an external magnetic field; and third, a pronounced isotope effect, evidenced by a marked shift to lower transition temperature on replacing hydrogen with deuterium. The present X-ray diffraction combined with theoretical calculations indicates that the synthesized superconducting phase adopts the same \\(Fm3m\\) symmetry as its binary counterpart with unresolved stoichiometry. Our work opens a new avenue for substantially enhancing the superconducting transition temperatures of hydrides.
+- [查看来源](<https://www.nature.com/articles/s41586-026-11437-z>)
 
 #### 加压三元 La-Sc-H 中接近 270 K 时出现超导的证据 / Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H
 - Nature · 2026-12-16 · 期刊导读
