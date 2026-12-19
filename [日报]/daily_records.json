@@ -2,12 +2,10 @@
   "schema_version": "1.1",
   "presentation_version": "daily-reader-8",
   "detail_quality": {
-    "total": 1,
-    "readable": 1,
+    "total": 0,
+    "readable": 0,
     "pending": 0,
-    "readable_sources": {
-      "rss": 1
-    }
+    "readable_sources": {}
   },
   "task": "paper-overview-extractor-rss",
   "status": "success",
@@ -18,10 +16,10 @@
     "journals_uncovered": [],
     "failed_feed_attempts": 0
   },
-  "generated_at": "2026-12-18T20:01:32.305642+00:00",
+  "generated_at": "2026-12-19T20:00:12.931308+00:00",
   "date_range": {
-    "start": "2026-12-18",
-    "end": "2026-12-18"
+    "start": "2026-12-19",
+    "end": "2026-12-19"
   },
   "inputs": {
     "journals_file": "D:\\vibecoding\\文献追踪项目\\paper-overview-extractor-RSS\\配置\\目标期刊.txt",
@@ -48,7 +46,7 @@
   },
   "summary": {
     "journal_count": 11,
-    "paper_count": 1,
+    "paper_count": 0,
     "pubmed_enriched_count": 0,
     "llm_enhanced_count": 0,
     "llm_google_fallback_count": 0
@@ -73,7 +71,7 @@
         }
       ],
       "warnings": [
-        "Filtered non-paper items by papers-only rule: 49"
+        "Filtered non-paper items by papers-only rule: 51"
       ],
       "collection_status": "no_matching_papers",
       "paper_count": 0,
@@ -178,130 +176,9 @@
       "warnings": [
         "Filtered non-paper items by papers-only rule: 2"
       ],
-      "collection_status": "collected",
-      "paper_count": 1,
-      "papers": [
-        {
-          "title": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1",
-          "link": "https://www.nature.com/articles/s42255-026-01666-x",
-          "published_at": "2026-12-18T08:00:00+08:00",
-          "published_date": "2026-12-18",
-          "summary": "Succinate derived from the gut microbiota regulates GLP-1 secretion from colonic enteroendocrine cells through SUCNR1 signalling and modulates systemic metabolic health in male mice",
-          "authors": [
-            "Lídia Cedó",
-            "Teresa Villanueva-Carmona",
-            "Brenno Astiarraga",
-            "Jacqueline A. Koehler",
-            "Catalina Núñez-Roa",
-            "Pau Caro",
-            "M-Mar Rodríguez-Peña",
-            "Erika Scholz",
-            "Nademah Tamkin",
-            "Marta Santos-Hernández",
-            "Ramon Bosch",
-            "Massimo Federici",
-            "José-Manuel Fernández-Real",
-            "Fiona M. Gribble",
-            "Frank Reimann",
-            "Daniel J. Drucker",
-            "Joan Vendrell",
-            "Sonia Fernández-Veledo"
-          ],
-          "doi": "10.1038/s42255-026-01666-x",
-          "journal": "Nature Metabolism",
-          "source_feed": "https://www.nature.com/natmetab.rss",
-          "entry_id": "doi:10.1038/s42255-026-01666-x",
-          "pmid": "",
-          "pubmed_url": "",
-          "abstract": "",
-          "affiliations": [],
-          "mesh_terms": [],
-          "paper_keywords": [],
-          "publication_types": [],
-          "pubmed_journal": "",
-          "pubmed_publication_date": "",
-          "pubmed_match_source": "doi",
-          "pubmed_status": "not_found",
-          "pubmed_warning": "No PubMed match found",
-          "llm_title_zh": "",
-          "llm_title_bilingual": "",
-          "llm_research_question_zh": "",
-          "llm_highlights_zh": [],
-          "llm_rss_summary_zh": "",
-          "llm_pubmed_abstract_zh": "",
-          "llm_paper_keywords_zh": [],
-          "llm_publication_types_zh": [],
-          "llm_status": "error",
-          "llm_warning": "LLM generation failed: direct: RuntimeError: chat@http://127.0.0.1:1234/v1/chat/completions: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | responses@http://127.0.0.1:1234/v1/responses: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | chat@http://127.0.0.1:1234/chat/completions: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | responses@http://127.0.0.1:1234/responses: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | native@http://127.0.0.1:1234/api/v1/chat: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | google/direct: RuntimeError: chunk1: RuntimeError: dj: HTTPError: HTTP Error 429: Too Many Requests | classic: HTTPError: HTTP Error 429: Too Many Requests | google/http://127.0.0.1:7890: RuntimeError: chunk1: RuntimeError: dj: HTTPError: HTTP Error 429: Too Many Requests | classic: HTTPError: HTTP Error 429: Too Many Requests",
-          "matched_keywords": [],
-          "keyword_score": 0,
-          "is_new_to_state": true,
-          "source_types": [],
-          "match_evidence": [],
-          "publisher_detail": {},
-          "verified_content_types": [
-            "Article"
-          ],
-          "content_type_evidence": [
-            {
-              "type": "Article",
-              "doi": "10.1038/s42255-026-01666-x",
-              "source": "https://www.nature.com/natmetab/articles"
-            }
-          ],
-          "primary_summary": "Succinate derived from the gut microbiota regulates GLP-1 secretion from colonic enteroendocrine cells through SUCNR1 signalling and modulates systemic metabolic health in male mice",
-          "primary_summary_source": "rss",
-          "primary_summary_language": "en",
-          "preferred_summary_source": "rss",
-          "primary_summary_raw": "Succinate derived from the gut microbiota regulates GLP-1 secretion from colonic enteroendocrine cells through SUCNR1 signalling and modulates systemic metabolic health in male mice",
-          "primary_summary_zh": "",
-          "presentation": {
-            "kind": "rss_note",
-            "admission": "research",
-            "title_en": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1",
-            "title_zh": "",
-            "authors": [
-              "Lídia Cedó",
-              "Teresa Villanueva-Carmona",
-              "Brenno Astiarraga",
-              "Jacqueline A. Koehler",
-              "Catalina Núñez-Roa",
-              "Pau Caro",
-              "M-Mar Rodríguez-Peña",
-              "Erika Scholz",
-              "Nademah Tamkin",
-              "Marta Santos-Hernández",
-              "Ramon Bosch",
-              "Massimo Federici",
-              "José-Manuel Fernández-Real",
-              "Fiona M. Gribble",
-              "Frank Reimann",
-              "Daniel J. Drucker",
-              "Joan Vendrell",
-              "Sonia Fernández-Veledo"
-            ],
-            "date": "2026-12-18",
-            "source": "rss",
-            "notes_label": "期刊导读",
-            "notes": "Succinate derived from the gut microbiota regulates GLP-1 secretion from colonic enteroendocrine cells through SUCNR1 signalling and modulates systemic metabolic health in male mice",
-            "teaser": "Succinate derived from the gut microbiota regulates GLP-1 secretion from colonic enteroendocrine cells through SUCNR1 signalling and modulates systemic metabolic health in male mice",
-            "source_label": "期刊 RSS",
-            "source_method": "",
-            "depth": "journal_note",
-            "original_notes": "",
-            "translation_corrected": false,
-            "related_url": "",
-            "pending_reason": "",
-            "notes_language": "en",
-            "translation_status": "",
-            "findings": [],
-            "findings_language": "",
-            "focus": false,
-            "matches": [],
-            "match_evidence": []
-          }
-        }
-      ]
+      "collection_status": "no_matching_papers",
+      "paper_count": 0,
+      "papers": []
     },
     {
       "journal": "Immunity",
@@ -366,7 +243,7 @@
           "final_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciimmunol",
           "status_code": 200,
           "error": "",
-          "item_count": 6
+          "item_count": 7
         }
       ],
       "warnings": [],
@@ -398,11 +275,11 @@
           "final_url": "https://academic.oup.com/rss/site_5139/3001.xml",
           "status_code": 200,
           "error": "",
-          "item_count": 39
+          "item_count": 72
         }
       ],
       "warnings": [
-        "Filtered non-paper items by papers-only rule: 4"
+        "Filtered non-paper items by papers-only rule: 5"
       ],
       "collection_status": "no_matching_papers",
       "paper_count": 0,
@@ -420,7 +297,7 @@
         {
           "url": "https://www.nature.com/nprot/current_issue/rss",
           "ok": true,
-          "final_url": "https://www.nature.com/nprot.rss?error=cookies_not_supported&code=861fdb25-6eca-461b-9201-a730f9720fbf",
+          "final_url": "https://www.nature.com/nprot.rss",
           "status_code": 200,
           "error": "",
           "item_count": 8
@@ -457,151 +334,25 @@
       "papers": []
     }
   ],
-  "all_papers": [
-    {
-      "title": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1",
-      "link": "https://www.nature.com/articles/s42255-026-01666-x",
-      "published_at": "2026-12-18T08:00:00+08:00",
-      "published_date": "2026-12-18",
-      "summary": "Succinate derived from the gut microbiota regulates GLP-1 secretion from colonic enteroendocrine cells through SUCNR1 signalling and modulates systemic metabolic health in male mice",
-      "authors": [
-        "Lídia Cedó",
-        "Teresa Villanueva-Carmona",
-        "Brenno Astiarraga",
-        "Jacqueline A. Koehler",
-        "Catalina Núñez-Roa",
-        "Pau Caro",
-        "M-Mar Rodríguez-Peña",
-        "Erika Scholz",
-        "Nademah Tamkin",
-        "Marta Santos-Hernández",
-        "Ramon Bosch",
-        "Massimo Federici",
-        "José-Manuel Fernández-Real",
-        "Fiona M. Gribble",
-        "Frank Reimann",
-        "Daniel J. Drucker",
-        "Joan Vendrell",
-        "Sonia Fernández-Veledo"
-      ],
-      "doi": "10.1038/s42255-026-01666-x",
-      "journal": "Nature Metabolism",
-      "source_feed": "https://www.nature.com/natmetab.rss",
-      "entry_id": "doi:10.1038/s42255-026-01666-x",
-      "pmid": "",
-      "pubmed_url": "",
-      "abstract": "",
-      "affiliations": [],
-      "mesh_terms": [],
-      "paper_keywords": [],
-      "publication_types": [],
-      "pubmed_journal": "",
-      "pubmed_publication_date": "",
-      "pubmed_match_source": "doi",
-      "pubmed_status": "not_found",
-      "pubmed_warning": "No PubMed match found",
-      "llm_title_zh": "",
-      "llm_title_bilingual": "",
-      "llm_research_question_zh": "",
-      "llm_highlights_zh": [],
-      "llm_rss_summary_zh": "",
-      "llm_pubmed_abstract_zh": "",
-      "llm_paper_keywords_zh": [],
-      "llm_publication_types_zh": [],
-      "llm_status": "error",
-      "llm_warning": "LLM generation failed: direct: RuntimeError: chat@http://127.0.0.1:1234/v1/chat/completions: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | responses@http://127.0.0.1:1234/v1/responses: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | chat@http://127.0.0.1:1234/chat/completions: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | responses@http://127.0.0.1:1234/responses: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | native@http://127.0.0.1:1234/api/v1/chat: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | google/direct: RuntimeError: chunk1: RuntimeError: dj: HTTPError: HTTP Error 429: Too Many Requests | classic: HTTPError: HTTP Error 429: Too Many Requests | google/http://127.0.0.1:7890: RuntimeError: chunk1: RuntimeError: dj: HTTPError: HTTP Error 429: Too Many Requests | classic: HTTPError: HTTP Error 429: Too Many Requests",
-      "matched_keywords": [],
-      "keyword_score": 0,
-      "is_new_to_state": true,
-      "source_types": [],
-      "match_evidence": [],
-      "publisher_detail": {},
-      "verified_content_types": [
-        "Article"
-      ],
-      "content_type_evidence": [
-        {
-          "type": "Article",
-          "doi": "10.1038/s42255-026-01666-x",
-          "source": "https://www.nature.com/natmetab/articles"
-        }
-      ],
-      "primary_summary": "Succinate derived from the gut microbiota regulates GLP-1 secretion from colonic enteroendocrine cells through SUCNR1 signalling and modulates systemic metabolic health in male mice",
-      "primary_summary_source": "rss",
-      "primary_summary_language": "en",
-      "preferred_summary_source": "rss",
-      "primary_summary_raw": "Succinate derived from the gut microbiota regulates GLP-1 secretion from colonic enteroendocrine cells through SUCNR1 signalling and modulates systemic metabolic health in male mice",
-      "primary_summary_zh": "",
-      "presentation": {
-        "kind": "rss_note",
-        "admission": "research",
-        "title_en": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1",
-        "title_zh": "",
-        "authors": [
-          "Lídia Cedó",
-          "Teresa Villanueva-Carmona",
-          "Brenno Astiarraga",
-          "Jacqueline A. Koehler",
-          "Catalina Núñez-Roa",
-          "Pau Caro",
-          "M-Mar Rodríguez-Peña",
-          "Erika Scholz",
-          "Nademah Tamkin",
-          "Marta Santos-Hernández",
-          "Ramon Bosch",
-          "Massimo Federici",
-          "José-Manuel Fernández-Real",
-          "Fiona M. Gribble",
-          "Frank Reimann",
-          "Daniel J. Drucker",
-          "Joan Vendrell",
-          "Sonia Fernández-Veledo"
-        ],
-        "date": "2026-12-18",
-        "source": "rss",
-        "notes_label": "期刊导读",
-        "notes": "Succinate derived from the gut microbiota regulates GLP-1 secretion from colonic enteroendocrine cells through SUCNR1 signalling and modulates systemic metabolic health in male mice",
-        "teaser": "Succinate derived from the gut microbiota regulates GLP-1 secretion from colonic enteroendocrine cells through SUCNR1 signalling and modulates systemic metabolic health in male mice",
-        "source_label": "期刊 RSS",
-        "source_method": "",
-        "depth": "journal_note",
-        "original_notes": "",
-        "translation_corrected": false,
-        "related_url": "",
-        "pending_reason": "",
-        "notes_language": "en",
-        "translation_status": "",
-        "findings": [],
-        "findings_language": "",
-        "focus": false,
-        "matches": [],
-        "match_evidence": []
-      }
-    }
-  ],
+  "all_papers": [],
   "warnings": [],
   "errors": [],
   "type_screening": {
-    "research": 1,
+    "research": 0,
     "review": 0,
     "excluded": 0,
-    "unconfirmed": 2
+    "unconfirmed": 0
   },
   "type_lookup": {
-    "checked": 2,
-    "confirmed": 0,
-    "catalog": {
-      "pages": 1,
-      "matched": 1,
-      "unavailable": 1
-    }
+    "checked": 0,
+    "confirmed": 0
   },
   "reader_coverage": {
     "abstract": 0,
     "abstract_excerpt": 0,
-    "journal_note": 1,
+    "journal_note": 0,
     "pending": 0,
-    "type_unconfirmed": 2
+    "type_unconfirmed": 0
   },
   "focus_abstract_lookup": {
     "attempted": 0,
