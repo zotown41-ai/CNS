@@ -1,0 +1,998 @@
+﻿{
+  "schema_version": "1.1",
+  "presentation_version": "daily-reader-8",
+  "detail_quality": {
+    "total": 3,
+    "readable": 3,
+    "pending": 0,
+    "readable_sources": {
+      "rss": 3
+    }
+  },
+  "task": "paper-overview-extractor-rss",
+  "status": "success",
+  "coverage": {
+    "status": "complete",
+    "journals_total": 11,
+    "journals_covered": 11,
+    "journals_uncovered": [],
+    "failed_feed_attempts": 0
+  },
+  "generated_at": "2026-12-22T22:04:57.361730+00:00",
+  "date_range": {
+    "start": "2026-12-22",
+    "end": "2026-12-22"
+  },
+  "inputs": {
+    "journals_file": "D:\\vibecoding\\文献追踪项目\\paper-overview-extractor-RSS\\配置\\目标期刊.txt",
+    "keywords_file": "D:\\vibecoding\\文献追踪项目\\paper-overview-extractor-RSS\\配置\\关键词.txt",
+    "keyword_aliases_file": "D:\\vibecoding\\文献追踪项目\\paper-overview-extractor-RSS\\配置\\keyword_aliases.json",
+    "rss_sources_file": "D:\\vibecoding\\文献追踪项目\\paper-overview-extractor-RSS\\配置\\rss_sources.json",
+    "keywords": [
+      "免疫代谢",
+      "代谢表观调控",
+      "单细胞算法",
+      "单细胞图谱",
+      "流感",
+      "HSV",
+      "H1N1",
+      "肺损伤",
+      "肺组织修复",
+      "皮肤免疫"
+    ],
+    "llm_model": "hy-mt1.5-7b",
+    "llm_base_url": "http://127.0.0.1:1234",
+    "llm_translation_only": true,
+    "llm_proxy_url": "http://127.0.0.1:7890",
+    "google_fallback": true
+  },
+  "summary": {
+    "journal_count": 11,
+    "paper_count": 3,
+    "pubmed_enriched_count": 0,
+    "llm_enhanced_count": 1,
+    "llm_google_fallback_count": 1
+  },
+  "journals": [
+    {
+      "journal": "Nature",
+      "configured": true,
+      "publisher": "Springer Nature",
+      "homepage": "https://www.nature.com/nature/",
+      "feed_urls": [
+        "https://www.nature.com/nature/current_issue/rss"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.nature.com/nature/current_issue/rss",
+          "ok": true,
+          "final_url": "https://www.nature.com/nature.rss",
+          "status_code": 200,
+          "error": "",
+          "item_count": 75
+        }
+      ],
+      "warnings": [
+        "Filtered non-paper items by papers-only rule: 67"
+      ],
+      "collection_status": "no_matching_papers",
+      "paper_count": 0,
+      "papers": []
+    },
+    {
+      "journal": "Science",
+      "configured": true,
+      "publisher": "AAAS",
+      "homepage": "https://www.science.org/journal/science",
+      "feed_urls": [
+        "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+        "https://www.science.org/rss/express.xml"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+          "ok": true,
+          "final_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+          "status_code": 200,
+          "error": "",
+          "item_count": 42
+        },
+        {
+          "url": "https://www.science.org/rss/express.xml",
+          "ok": true,
+          "final_url": "https://feeds.science.org/rss/science-aop.xml",
+          "status_code": 200,
+          "error": "",
+          "item_count": 26
+        }
+      ],
+      "warnings": [],
+      "collection_status": "no_matching_papers",
+      "paper_count": 0,
+      "papers": []
+    },
+    {
+      "journal": "Cell",
+      "configured": true,
+      "publisher": "Cell Press / ScienceDirect",
+      "homepage": "https://www.cell.com/cell/home",
+      "feed_urls": [
+        "https://rss.sciencedirect.com/publication/science/00928674"
+      ],
+      "attempts": [
+        {
+          "url": "https://rss.sciencedirect.com/publication/science/00928674",
+          "ok": true,
+          "final_url": "https://rss.sciencedirect.com/publication/science/00928674",
+          "status_code": 200,
+          "error": "",
+          "item_count": 67
+        }
+      ],
+      "warnings": [],
+      "collection_status": "no_matching_papers",
+      "paper_count": 0,
+      "papers": []
+    },
+    {
+      "journal": "Cell metabolism",
+      "configured": true,
+      "publisher": "Cell Press / ScienceDirect",
+      "homepage": "https://www.cell.com/cell-metabolism/home",
+      "feed_urls": [
+        "https://rss.sciencedirect.com/publication/science/15504131"
+      ],
+      "attempts": [
+        {
+          "url": "https://rss.sciencedirect.com/publication/science/15504131",
+          "ok": true,
+          "final_url": "https://rss.sciencedirect.com/publication/science/15504131",
+          "status_code": 200,
+          "error": "",
+          "item_count": 54
+        }
+      ],
+      "warnings": [],
+      "collection_status": "no_matching_papers",
+      "paper_count": 0,
+      "papers": []
+    },
+    {
+      "journal": "Nature Metabolism",
+      "configured": true,
+      "publisher": "Springer Nature",
+      "homepage": "https://www.nature.com/natmetab/",
+      "feed_urls": [
+        "https://www.nature.com/natmetab.rss"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.nature.com/natmetab.rss",
+          "ok": true,
+          "final_url": "https://www.nature.com/natmetab.rss",
+          "status_code": 200,
+          "error": "",
+          "item_count": 8
+        }
+      ],
+      "warnings": [
+        "Filtered non-paper items by papers-only rule: 3"
+      ],
+      "collection_status": "no_matching_papers",
+      "paper_count": 0,
+      "papers": []
+    },
+    {
+      "journal": "Immunity",
+      "configured": true,
+      "publisher": "Cell Press / ScienceDirect",
+      "homepage": "https://www.cell.com/immunity/home",
+      "feed_urls": [
+        "https://rss.sciencedirect.com/publication/science/10747613"
+      ],
+      "attempts": [
+        {
+          "url": "https://rss.sciencedirect.com/publication/science/10747613",
+          "ok": true,
+          "final_url": "https://rss.sciencedirect.com/publication/science/10747613",
+          "status_code": 200,
+          "error": "",
+          "item_count": 38
+        }
+      ],
+      "warnings": [],
+      "collection_status": "no_matching_papers",
+      "paper_count": 0,
+      "papers": []
+    },
+    {
+      "journal": "Nature Immunology",
+      "configured": true,
+      "publisher": "Springer Nature",
+      "homepage": "https://www.nature.com/ni/",
+      "feed_urls": [
+        "https://www.nature.com/ni/current_issue/rss"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.nature.com/ni/current_issue/rss",
+          "ok": true,
+          "final_url": "https://www.nature.com/ni.rss",
+          "status_code": 200,
+          "error": "",
+          "item_count": 8
+        }
+      ],
+      "warnings": [
+        "Filtered non-paper items by papers-only rule: 4"
+      ],
+      "collection_status": "collected",
+      "paper_count": 1,
+      "papers": [
+        {
+          "title": "HIC1 enforces T cell exhaustion by repressing the effector differentiation program",
+          "link": "https://www.nature.com/articles/s41590-026-02714-0",
+          "published_at": "2026-12-22T08:00:00+08:00",
+          "published_date": "2026-12-22",
+          "summary": "Cui and colleagues identify a role for the transcriptional repressor HIC1 in promoting an exhausted state in CD8+ T cells",
+          "authors": [
+            "Kexin Gai",
+            "Jian Shen",
+            "Ryan J. Brown",
+            "Jie Fan",
+            "Ping Xie",
+            "Yuqi Zhang",
+            "Hongshen Niu",
+            "Ashley Bauer",
+            "Arjun Kharel",
+            "Ziyang Xu",
+            "T. Michael Underhill",
+            "Bin Zhang",
+            "Weiguo Cui"
+          ],
+          "doi": "10.1038/s41590-026-02714-0",
+          "journal": "Nature Immunology",
+          "source_feed": "https://www.nature.com/ni.rss",
+          "entry_id": "doi:10.1038/s41590-026-02714-0",
+          "pmid": "",
+          "pubmed_url": "",
+          "abstract": "",
+          "affiliations": [],
+          "mesh_terms": [],
+          "paper_keywords": [],
+          "publication_types": [],
+          "pubmed_journal": "",
+          "pubmed_publication_date": "",
+          "pubmed_match_source": "doi",
+          "pubmed_status": "not_found",
+          "pubmed_warning": "No PubMed match found",
+          "llm_title_zh": "",
+          "llm_title_bilingual": "",
+          "llm_research_question_zh": "",
+          "llm_highlights_zh": [],
+          "llm_rss_summary_zh": "",
+          "llm_pubmed_abstract_zh": "",
+          "llm_paper_keywords_zh": [],
+          "llm_publication_types_zh": [],
+          "llm_status": "error",
+          "llm_warning": "LLM generation failed: direct: RuntimeError: chat@http://127.0.0.1:1234/v1/chat/completions: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | responses@http://127.0.0.1:1234/v1/responses: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | chat@http://127.0.0.1:1234/chat/completions: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | responses@http://127.0.0.1:1234/responses: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | native@http://127.0.0.1:1234/api/v1/chat: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | google/direct: RuntimeError: chunk1: RuntimeError: dj: URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。> | classic: URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。> | google/http://127.0.0.1:7890: RuntimeError: chunk1: RuntimeError: dj: HTTPError: HTTP Error 429: Too Many Requests | classic: HTTPError: HTTP Error 429: Too Many Requests",
+          "matched_keywords": [],
+          "keyword_score": 0,
+          "is_new_to_state": true,
+          "source_types": [],
+          "match_evidence": [],
+          "publisher_detail": {},
+          "verified_content_types": [
+            "Article"
+          ],
+          "content_type_evidence": [
+            {
+              "type": "Article",
+              "doi": "10.1038/s41590-026-02714-0",
+              "source": "https://www.nature.com/ni/articles"
+            }
+          ],
+          "primary_summary": "Cui and colleagues identify a role for the transcriptional repressor HIC1 in promoting an exhausted state in CD8+ T cells",
+          "primary_summary_source": "rss",
+          "primary_summary_language": "en",
+          "preferred_summary_source": "rss",
+          "primary_summary_raw": "Cui and colleagues identify a role for the transcriptional repressor HIC1 in promoting an exhausted state in CD8+ T cells",
+          "primary_summary_zh": "",
+          "presentation": {
+            "kind": "rss_note",
+            "admission": "research",
+            "title_en": "HIC1 enforces T cell exhaustion by repressing the effector differentiation program",
+            "title_zh": "",
+            "authors": [
+              "Kexin Gai",
+              "Jian Shen",
+              "Ryan J. Brown",
+              "Jie Fan",
+              "Ping Xie",
+              "Yuqi Zhang",
+              "Hongshen Niu",
+              "Ashley Bauer",
+              "Arjun Kharel",
+              "Ziyang Xu",
+              "T. Michael Underhill",
+              "Bin Zhang",
+              "Weiguo Cui"
+            ],
+            "date": "2026-12-22",
+            "source": "rss",
+            "notes_label": "期刊导读",
+            "notes": "Cui and colleagues identify a role for the transcriptional repressor HIC1 in promoting an exhausted state in CD8+ T cells",
+            "teaser": "Cui and colleagues identify a role for the transcriptional repressor HIC1 in promoting an exhausted state in CD8+ T cells",
+            "source_label": "期刊 RSS",
+            "source_method": "",
+            "depth": "journal_note",
+            "original_notes": "",
+            "translation_corrected": false,
+            "related_url": "",
+            "pending_reason": "",
+            "notes_language": "en",
+            "translation_status": "",
+            "findings": [],
+            "findings_language": "",
+            "focus": false,
+            "matches": [],
+            "match_evidence": []
+          }
+        }
+      ]
+    },
+    {
+      "journal": "Science Immunology",
+      "configured": true,
+      "publisher": "AAAS",
+      "homepage": "https://www.science.org/journal/sciimmunol",
+      "feed_urls": [
+        "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciimmunol"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciimmunol",
+          "ok": true,
+          "final_url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=sciimmunol",
+          "status_code": 200,
+          "error": "",
+          "item_count": 7
+        }
+      ],
+      "warnings": [],
+      "collection_status": "no_matching_papers",
+      "paper_count": 0,
+      "papers": []
+    },
+    {
+      "journal": "Bioinformatics",
+      "configured": true,
+      "publisher": "Oxford Academic",
+      "homepage": "https://academic.oup.com/bioinformatics",
+      "feed_urls": [
+        "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+        "https://academic.oup.com/rss/site_5139/3001.xml"
+      ],
+      "attempts": [
+        {
+          "url": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+          "ok": true,
+          "final_url": "https://academic.oup.com/rss/site_5139/advanceAccess_3001.xml",
+          "status_code": 200,
+          "error": "",
+          "item_count": 5
+        },
+        {
+          "url": "https://academic.oup.com/rss/site_5139/3001.xml",
+          "ok": true,
+          "final_url": "https://academic.oup.com/rss/site_5139/3001.xml",
+          "status_code": 200,
+          "error": "",
+          "item_count": 72
+        }
+      ],
+      "warnings": [
+        "Filtered non-paper items by papers-only rule: 5"
+      ],
+      "collection_status": "no_matching_papers",
+      "paper_count": 0,
+      "papers": []
+    },
+    {
+      "journal": "Nature Protocols",
+      "configured": true,
+      "publisher": "Springer Nature",
+      "homepage": "https://www.nature.com/nprot/",
+      "feed_urls": [
+        "https://www.nature.com/nprot/current_issue/rss"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.nature.com/nprot/current_issue/rss",
+          "ok": true,
+          "final_url": "https://www.nature.com/nprot.rss",
+          "status_code": 200,
+          "error": "",
+          "item_count": 8
+        }
+      ],
+      "warnings": [
+        "Filtered non-paper items by papers-only rule: 1"
+      ],
+      "collection_status": "no_matching_papers",
+      "paper_count": 0,
+      "papers": []
+    },
+    {
+      "journal": "Nature methods",
+      "configured": true,
+      "publisher": "Springer Nature",
+      "homepage": "https://www.nature.com/nmeth/",
+      "feed_urls": [
+        "https://www.nature.com/nmeth/current_issue/rss"
+      ],
+      "attempts": [
+        {
+          "url": "https://www.nature.com/nmeth/current_issue/rss",
+          "ok": true,
+          "final_url": "https://www.nature.com/nmeth.rss",
+          "status_code": 200,
+          "error": "",
+          "item_count": 8
+        }
+      ],
+      "warnings": [],
+      "collection_status": "collected",
+      "paper_count": 2,
+      "papers": [
+        {
+          "title": "mTRACE: modification-enabled tracking of RNA-associated cellular events",
+          "link": "https://www.nature.com/articles/s41592-026-03363-9",
+          "published_at": "2026-12-22T08:00:00+08:00",
+          "published_date": "2026-12-22",
+          "summary": "mTRACE is a molecular recording framework that leverages RNA modification enzymes to record the history of RNA-associated cellular processes",
+          "authors": [
+            "Fu Wu",
+            "Ye-Lin Lan",
+            "Jing-Yi Shao",
+            "Yuan-Tao Qiu",
+            "Chen-Long Wang",
+            "Kang-Jie Li",
+            "Ru-Jia Luo",
+            "Ying-Ying Wang",
+            "Yi-Feng Huang",
+            "Zi-Chang Bu",
+            "Ying-Ying Li",
+            "Feng Liu",
+            "Zhang Zhang",
+            "Guan-Zheng Luo"
+          ],
+          "doi": "10.1038/s41592-026-03363-9",
+          "journal": "Nature methods",
+          "source_feed": "https://www.nature.com/nmeth.rss",
+          "entry_id": "doi:10.1038/s41592-026-03363-9",
+          "pmid": "",
+          "pubmed_url": "",
+          "abstract": "",
+          "affiliations": [],
+          "mesh_terms": [],
+          "paper_keywords": [],
+          "publication_types": [],
+          "pubmed_journal": "",
+          "pubmed_publication_date": "",
+          "pubmed_match_source": "doi",
+          "pubmed_status": "not_found",
+          "pubmed_warning": "No PubMed match found",
+          "llm_title_zh": "",
+          "llm_title_bilingual": "",
+          "llm_research_question_zh": "",
+          "llm_highlights_zh": [],
+          "llm_rss_summary_zh": "",
+          "llm_pubmed_abstract_zh": "",
+          "llm_paper_keywords_zh": [],
+          "llm_publication_types_zh": [],
+          "llm_status": "error",
+          "llm_warning": "LLM generation failed: direct: RuntimeError: chat@http://127.0.0.1:1234/v1/chat/completions: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | responses@http://127.0.0.1:1234/v1/responses: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | chat@http://127.0.0.1:1234/chat/completions: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | responses@http://127.0.0.1:1234/responses: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | native@http://127.0.0.1:1234/api/v1/chat: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | google/direct: RuntimeError: chunk1: RuntimeError: dj: URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。> | classic: URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。> | google/http://127.0.0.1:7890: RuntimeError: chunk1: RuntimeError: dj: HTTPError: HTTP Error 429: Too Many Requests | classic: HTTPError: HTTP Error 429: Too Many Requests",
+          "matched_keywords": [],
+          "keyword_score": 0,
+          "is_new_to_state": true,
+          "source_types": [],
+          "match_evidence": [],
+          "publisher_detail": {},
+          "verified_content_types": [
+            "Article"
+          ],
+          "content_type_evidence": [
+            {
+              "type": "Article",
+              "doi": "10.1038/s41592-026-03363-9",
+              "source": "https://www.nature.com/nmeth/articles"
+            }
+          ],
+          "primary_summary": "mTRACE is a molecular recording framework that leverages RNA modification enzymes to record the history of RNA-associated cellular processes",
+          "primary_summary_source": "rss",
+          "primary_summary_language": "en",
+          "preferred_summary_source": "rss",
+          "primary_summary_raw": "mTRACE is a molecular recording framework that leverages RNA modification enzymes to record the history of RNA-associated cellular processes",
+          "primary_summary_zh": "",
+          "presentation": {
+            "kind": "rss_note",
+            "admission": "research",
+            "title_en": "mTRACE: modification-enabled tracking of RNA-associated cellular events",
+            "title_zh": "",
+            "authors": [
+              "Fu Wu",
+              "Ye-Lin Lan",
+              "Jing-Yi Shao",
+              "Yuan-Tao Qiu",
+              "Chen-Long Wang",
+              "Kang-Jie Li",
+              "Ru-Jia Luo",
+              "Ying-Ying Wang",
+              "Yi-Feng Huang",
+              "Zi-Chang Bu",
+              "Ying-Ying Li",
+              "Feng Liu",
+              "Zhang Zhang",
+              "Guan-Zheng Luo"
+            ],
+            "date": "2026-12-22",
+            "source": "rss",
+            "notes_label": "期刊导读",
+            "notes": "mTRACE is a molecular recording framework that leverages RNA modification enzymes to record the history of RNA-associated cellular processes",
+            "teaser": "mTRACE is a molecular recording framework that leverages RNA modification enzymes to record the history of RNA-associated cellular processes",
+            "source_label": "期刊 RSS",
+            "source_method": "",
+            "depth": "journal_note",
+            "original_notes": "",
+            "translation_corrected": false,
+            "related_url": "",
+            "pending_reason": "",
+            "notes_language": "en",
+            "translation_status": "",
+            "findings": [],
+            "findings_language": "",
+            "focus": false,
+            "matches": [],
+            "match_evidence": []
+          }
+        },
+        {
+          "title": "Cellpose4: improved generalization for biological segmentation",
+          "link": "https://www.nature.com/articles/s41592-026-03283-8",
+          "published_at": "2026-12-22T08:00:00+08:00",
+          "published_date": "2026-12-22",
+          "summary": "Cellpose4 enables segmentation of targets in biological microscopy images with strong generalization to unseen images and improved ease of use, which is particularly intended for wider adoption among biologists",
+          "authors": [
+            "Marius Pachitariu",
+            "Michael Rariden",
+            "Carsen Stringer"
+          ],
+          "doi": "10.1038/s41592-026-03283-8",
+          "journal": "Nature methods",
+          "source_feed": "https://www.nature.com/nmeth.rss",
+          "entry_id": "doi:10.1038/s41592-026-03283-8",
+          "pmid": "",
+          "pubmed_url": "",
+          "abstract": "",
+          "affiliations": [],
+          "mesh_terms": [],
+          "paper_keywords": [],
+          "publication_types": [],
+          "pubmed_journal": "",
+          "pubmed_publication_date": "",
+          "pubmed_match_source": "doi",
+          "pubmed_status": "not_found",
+          "pubmed_warning": "No PubMed match found",
+          "llm_title_zh": "Cellpose4：改进生物分割的泛化",
+          "llm_title_bilingual": "Cellpose4：改进生物分割的泛化 / Cellpose4: improved generalization for biological segmentation",
+          "llm_research_question_zh": "",
+          "llm_highlights_zh": [],
+          "llm_rss_summary_zh": "Cellpose4 能够对生物显微镜图像中的目标进行分割，对未见过的图像具有很强的泛化能力，并提高了易用性，特别适合生物学家更广泛的采用",
+          "llm_pubmed_abstract_zh": "",
+          "llm_paper_keywords_zh": [],
+          "llm_publication_types_zh": [],
+          "llm_status": "fallback_google",
+          "llm_warning": "Relay failed; used Google Translate fallback.",
+          "matched_keywords": [],
+          "keyword_score": 0,
+          "is_new_to_state": true,
+          "source_types": [],
+          "match_evidence": [],
+          "publisher_detail": {},
+          "verified_content_types": [
+            "Article"
+          ],
+          "content_type_evidence": [
+            {
+              "type": "Article",
+              "doi": "10.1038/s41592-026-03283-8",
+              "source": "https://www.nature.com/nmeth/articles"
+            }
+          ],
+          "primary_summary": "Cellpose4 能够对生物显微镜图像中的目标进行分割，对未见过的图像具有很强的泛化能力，并提高了易用性，特别适合生物学家更广泛的采用",
+          "primary_summary_source": "rss",
+          "primary_summary_language": "zh",
+          "preferred_summary_source": "rss",
+          "primary_summary_raw": "Cellpose4 enables segmentation of targets in biological microscopy images with strong generalization to unseen images and improved ease of use, which is particularly intended for wider adoption among biologists",
+          "primary_summary_zh": "Cellpose4 能够对生物显微镜图像中的目标进行分割，对未见过的图像具有很强的泛化能力，并提高了易用性，特别适合生物学家更广泛的采用",
+          "presentation": {
+            "kind": "rss_note",
+            "admission": "research",
+            "title_en": "Cellpose4: improved generalization for biological segmentation",
+            "title_zh": "Cellpose4：改进生物分割的泛化",
+            "authors": [
+              "Marius Pachitariu",
+              "Michael Rariden",
+              "Carsen Stringer"
+            ],
+            "date": "2026-12-22",
+            "source": "rss",
+            "notes_label": "期刊导读",
+            "notes": "Cellpose4 能够对生物显微镜图像中的目标进行分割，对未见过的图像具有很强的泛化能力，并提高了易用性，特别适合生物学家更广泛的采用",
+            "teaser": "Cellpose4 能够对生物显微镜图像中的目标进行分割，对未见过的图像具有很强的泛化能力，并提高了易用性，特别适合生物学家更广泛的采用",
+            "source_label": "期刊 RSS",
+            "source_method": "",
+            "depth": "journal_note",
+            "original_notes": "Cellpose4 enables segmentation of targets in biological microscopy images with strong generalization to unseen images and improved ease of use, which is particularly intended for wider adoption among biologists",
+            "translation_corrected": false,
+            "related_url": "",
+            "pending_reason": "",
+            "notes_language": "zh",
+            "translation_status": "fallback_google",
+            "findings": [],
+            "findings_language": "",
+            "focus": false,
+            "matches": [],
+            "match_evidence": []
+          }
+        }
+      ]
+    }
+  ],
+  "all_papers": [
+    {
+      "title": "mTRACE: modification-enabled tracking of RNA-associated cellular events",
+      "link": "https://www.nature.com/articles/s41592-026-03363-9",
+      "published_at": "2026-12-22T08:00:00+08:00",
+      "published_date": "2026-12-22",
+      "summary": "mTRACE is a molecular recording framework that leverages RNA modification enzymes to record the history of RNA-associated cellular processes",
+      "authors": [
+        "Fu Wu",
+        "Ye-Lin Lan",
+        "Jing-Yi Shao",
+        "Yuan-Tao Qiu",
+        "Chen-Long Wang",
+        "Kang-Jie Li",
+        "Ru-Jia Luo",
+        "Ying-Ying Wang",
+        "Yi-Feng Huang",
+        "Zi-Chang Bu",
+        "Ying-Ying Li",
+        "Feng Liu",
+        "Zhang Zhang",
+        "Guan-Zheng Luo"
+      ],
+      "doi": "10.1038/s41592-026-03363-9",
+      "journal": "Nature methods",
+      "source_feed": "https://www.nature.com/nmeth.rss",
+      "entry_id": "doi:10.1038/s41592-026-03363-9",
+      "pmid": "",
+      "pubmed_url": "",
+      "abstract": "",
+      "affiliations": [],
+      "mesh_terms": [],
+      "paper_keywords": [],
+      "publication_types": [],
+      "pubmed_journal": "",
+      "pubmed_publication_date": "",
+      "pubmed_match_source": "doi",
+      "pubmed_status": "not_found",
+      "pubmed_warning": "No PubMed match found",
+      "llm_title_zh": "",
+      "llm_title_bilingual": "",
+      "llm_research_question_zh": "",
+      "llm_highlights_zh": [],
+      "llm_rss_summary_zh": "",
+      "llm_pubmed_abstract_zh": "",
+      "llm_paper_keywords_zh": [],
+      "llm_publication_types_zh": [],
+      "llm_status": "error",
+      "llm_warning": "LLM generation failed: direct: RuntimeError: chat@http://127.0.0.1:1234/v1/chat/completions: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | responses@http://127.0.0.1:1234/v1/responses: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | chat@http://127.0.0.1:1234/chat/completions: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | responses@http://127.0.0.1:1234/responses: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | native@http://127.0.0.1:1234/api/v1/chat: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | google/direct: RuntimeError: chunk1: RuntimeError: dj: URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。> | classic: URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。> | google/http://127.0.0.1:7890: RuntimeError: chunk1: RuntimeError: dj: HTTPError: HTTP Error 429: Too Many Requests | classic: HTTPError: HTTP Error 429: Too Many Requests",
+      "matched_keywords": [],
+      "keyword_score": 0,
+      "is_new_to_state": true,
+      "source_types": [],
+      "match_evidence": [],
+      "publisher_detail": {},
+      "verified_content_types": [
+        "Article"
+      ],
+      "content_type_evidence": [
+        {
+          "type": "Article",
+          "doi": "10.1038/s41592-026-03363-9",
+          "source": "https://www.nature.com/nmeth/articles"
+        }
+      ],
+      "primary_summary": "mTRACE is a molecular recording framework that leverages RNA modification enzymes to record the history of RNA-associated cellular processes",
+      "primary_summary_source": "rss",
+      "primary_summary_language": "en",
+      "preferred_summary_source": "rss",
+      "primary_summary_raw": "mTRACE is a molecular recording framework that leverages RNA modification enzymes to record the history of RNA-associated cellular processes",
+      "primary_summary_zh": "",
+      "presentation": {
+        "kind": "rss_note",
+        "admission": "research",
+        "title_en": "mTRACE: modification-enabled tracking of RNA-associated cellular events",
+        "title_zh": "",
+        "authors": [
+          "Fu Wu",
+          "Ye-Lin Lan",
+          "Jing-Yi Shao",
+          "Yuan-Tao Qiu",
+          "Chen-Long Wang",
+          "Kang-Jie Li",
+          "Ru-Jia Luo",
+          "Ying-Ying Wang",
+          "Yi-Feng Huang",
+          "Zi-Chang Bu",
+          "Ying-Ying Li",
+          "Feng Liu",
+          "Zhang Zhang",
+          "Guan-Zheng Luo"
+        ],
+        "date": "2026-12-22",
+        "source": "rss",
+        "notes_label": "期刊导读",
+        "notes": "mTRACE is a molecular recording framework that leverages RNA modification enzymes to record the history of RNA-associated cellular processes",
+        "teaser": "mTRACE is a molecular recording framework that leverages RNA modification enzymes to record the history of RNA-associated cellular processes",
+        "source_label": "期刊 RSS",
+        "source_method": "",
+        "depth": "journal_note",
+        "original_notes": "",
+        "translation_corrected": false,
+        "related_url": "",
+        "pending_reason": "",
+        "notes_language": "en",
+        "translation_status": "",
+        "findings": [],
+        "findings_language": "",
+        "focus": false,
+        "matches": [],
+        "match_evidence": []
+      }
+    },
+    {
+      "title": "HIC1 enforces T cell exhaustion by repressing the effector differentiation program",
+      "link": "https://www.nature.com/articles/s41590-026-02714-0",
+      "published_at": "2026-12-22T08:00:00+08:00",
+      "published_date": "2026-12-22",
+      "summary": "Cui and colleagues identify a role for the transcriptional repressor HIC1 in promoting an exhausted state in CD8+ T cells",
+      "authors": [
+        "Kexin Gai",
+        "Jian Shen",
+        "Ryan J. Brown",
+        "Jie Fan",
+        "Ping Xie",
+        "Yuqi Zhang",
+        "Hongshen Niu",
+        "Ashley Bauer",
+        "Arjun Kharel",
+        "Ziyang Xu",
+        "T. Michael Underhill",
+        "Bin Zhang",
+        "Weiguo Cui"
+      ],
+      "doi": "10.1038/s41590-026-02714-0",
+      "journal": "Nature Immunology",
+      "source_feed": "https://www.nature.com/ni.rss",
+      "entry_id": "doi:10.1038/s41590-026-02714-0",
+      "pmid": "",
+      "pubmed_url": "",
+      "abstract": "",
+      "affiliations": [],
+      "mesh_terms": [],
+      "paper_keywords": [],
+      "publication_types": [],
+      "pubmed_journal": "",
+      "pubmed_publication_date": "",
+      "pubmed_match_source": "doi",
+      "pubmed_status": "not_found",
+      "pubmed_warning": "No PubMed match found",
+      "llm_title_zh": "",
+      "llm_title_bilingual": "",
+      "llm_research_question_zh": "",
+      "llm_highlights_zh": [],
+      "llm_rss_summary_zh": "",
+      "llm_pubmed_abstract_zh": "",
+      "llm_paper_keywords_zh": [],
+      "llm_publication_types_zh": [],
+      "llm_status": "error",
+      "llm_warning": "LLM generation failed: direct: RuntimeError: chat@http://127.0.0.1:1234/v1/chat/completions: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | responses@http://127.0.0.1:1234/v1/responses: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | chat@http://127.0.0.1:1234/chat/completions: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | responses@http://127.0.0.1:1234/responses: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | native@http://127.0.0.1:1234/api/v1/chat: URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。> | google/direct: RuntimeError: chunk1: RuntimeError: dj: URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。> | classic: URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。> | google/http://127.0.0.1:7890: RuntimeError: chunk1: RuntimeError: dj: HTTPError: HTTP Error 429: Too Many Requests | classic: HTTPError: HTTP Error 429: Too Many Requests",
+      "matched_keywords": [],
+      "keyword_score": 0,
+      "is_new_to_state": true,
+      "source_types": [],
+      "match_evidence": [],
+      "publisher_detail": {},
+      "verified_content_types": [
+        "Article"
+      ],
+      "content_type_evidence": [
+        {
+          "type": "Article",
+          "doi": "10.1038/s41590-026-02714-0",
+          "source": "https://www.nature.com/ni/articles"
+        }
+      ],
+      "primary_summary": "Cui and colleagues identify a role for the transcriptional repressor HIC1 in promoting an exhausted state in CD8+ T cells",
+      "primary_summary_source": "rss",
+      "primary_summary_language": "en",
+      "preferred_summary_source": "rss",
+      "primary_summary_raw": "Cui and colleagues identify a role for the transcriptional repressor HIC1 in promoting an exhausted state in CD8+ T cells",
+      "primary_summary_zh": "",
+      "presentation": {
+        "kind": "rss_note",
+        "admission": "research",
+        "title_en": "HIC1 enforces T cell exhaustion by repressing the effector differentiation program",
+        "title_zh": "",
+        "authors": [
+          "Kexin Gai",
+          "Jian Shen",
+          "Ryan J. Brown",
+          "Jie Fan",
+          "Ping Xie",
+          "Yuqi Zhang",
+          "Hongshen Niu",
+          "Ashley Bauer",
+          "Arjun Kharel",
+          "Ziyang Xu",
+          "T. Michael Underhill",
+          "Bin Zhang",
+          "Weiguo Cui"
+        ],
+        "date": "2026-12-22",
+        "source": "rss",
+        "notes_label": "期刊导读",
+        "notes": "Cui and colleagues identify a role for the transcriptional repressor HIC1 in promoting an exhausted state in CD8+ T cells",
+        "teaser": "Cui and colleagues identify a role for the transcriptional repressor HIC1 in promoting an exhausted state in CD8+ T cells",
+        "source_label": "期刊 RSS",
+        "source_method": "",
+        "depth": "journal_note",
+        "original_notes": "",
+        "translation_corrected": false,
+        "related_url": "",
+        "pending_reason": "",
+        "notes_language": "en",
+        "translation_status": "",
+        "findings": [],
+        "findings_language": "",
+        "focus": false,
+        "matches": [],
+        "match_evidence": []
+      }
+    },
+    {
+      "title": "Cellpose4: improved generalization for biological segmentation",
+      "link": "https://www.nature.com/articles/s41592-026-03283-8",
+      "published_at": "2026-12-22T08:00:00+08:00",
+      "published_date": "2026-12-22",
+      "summary": "Cellpose4 enables segmentation of targets in biological microscopy images with strong generalization to unseen images and improved ease of use, which is particularly intended for wider adoption among biologists",
+      "authors": [
+        "Marius Pachitariu",
+        "Michael Rariden",
+        "Carsen Stringer"
+      ],
+      "doi": "10.1038/s41592-026-03283-8",
+      "journal": "Nature methods",
+      "source_feed": "https://www.nature.com/nmeth.rss",
+      "entry_id": "doi:10.1038/s41592-026-03283-8",
+      "pmid": "",
+      "pubmed_url": "",
+      "abstract": "",
+      "affiliations": [],
+      "mesh_terms": [],
+      "paper_keywords": [],
+      "publication_types": [],
+      "pubmed_journal": "",
+      "pubmed_publication_date": "",
+      "pubmed_match_source": "doi",
+      "pubmed_status": "not_found",
+      "pubmed_warning": "No PubMed match found",
+      "llm_title_zh": "Cellpose4：改进生物分割的泛化",
+      "llm_title_bilingual": "Cellpose4：改进生物分割的泛化 / Cellpose4: improved generalization for biological segmentation",
+      "llm_research_question_zh": "",
+      "llm_highlights_zh": [],
+      "llm_rss_summary_zh": "Cellpose4 能够对生物显微镜图像中的目标进行分割，对未见过的图像具有很强的泛化能力，并提高了易用性，特别适合生物学家更广泛的采用",
+      "llm_pubmed_abstract_zh": "",
+      "llm_paper_keywords_zh": [],
+      "llm_publication_types_zh": [],
+      "llm_status": "fallback_google",
+      "llm_warning": "Relay failed; used Google Translate fallback.",
+      "matched_keywords": [],
+      "keyword_score": 0,
+      "is_new_to_state": true,
+      "source_types": [],
+      "match_evidence": [],
+      "publisher_detail": {},
+      "verified_content_types": [
+        "Article"
+      ],
+      "content_type_evidence": [
+        {
+          "type": "Article",
+          "doi": "10.1038/s41592-026-03283-8",
+          "source": "https://www.nature.com/nmeth/articles"
+        }
+      ],
+      "primary_summary": "Cellpose4 能够对生物显微镜图像中的目标进行分割，对未见过的图像具有很强的泛化能力，并提高了易用性，特别适合生物学家更广泛的采用",
+      "primary_summary_source": "rss",
+      "primary_summary_language": "zh",
+      "preferred_summary_source": "rss",
+      "primary_summary_raw": "Cellpose4 enables segmentation of targets in biological microscopy images with strong generalization to unseen images and improved ease of use, which is particularly intended for wider adoption among biologists",
+      "primary_summary_zh": "Cellpose4 能够对生物显微镜图像中的目标进行分割，对未见过的图像具有很强的泛化能力，并提高了易用性，特别适合生物学家更广泛的采用",
+      "presentation": {
+        "kind": "rss_note",
+        "admission": "research",
+        "title_en": "Cellpose4: improved generalization for biological segmentation",
+        "title_zh": "Cellpose4：改进生物分割的泛化",
+        "authors": [
+          "Marius Pachitariu",
+          "Michael Rariden",
+          "Carsen Stringer"
+        ],
+        "date": "2026-12-22",
+        "source": "rss",
+        "notes_label": "期刊导读",
+        "notes": "Cellpose4 能够对生物显微镜图像中的目标进行分割，对未见过的图像具有很强的泛化能力，并提高了易用性，特别适合生物学家更广泛的采用",
+        "teaser": "Cellpose4 能够对生物显微镜图像中的目标进行分割，对未见过的图像具有很强的泛化能力，并提高了易用性，特别适合生物学家更广泛的采用",
+        "source_label": "期刊 RSS",
+        "source_method": "",
+        "depth": "journal_note",
+        "original_notes": "Cellpose4 enables segmentation of targets in biological microscopy images with strong generalization to unseen images and improved ease of use, which is particularly intended for wider adoption among biologists",
+        "translation_corrected": false,
+        "related_url": "",
+        "pending_reason": "",
+        "notes_language": "zh",
+        "translation_status": "fallback_google",
+        "findings": [],
+        "findings_language": "",
+        "focus": false,
+        "matches": [],
+        "match_evidence": []
+      }
+    }
+  ],
+  "warnings": [],
+  "errors": [],
+  "type_screening": {
+    "research": 3,
+    "review": 0,
+    "excluded": 0,
+    "unconfirmed": 2
+  },
+  "type_lookup": {
+    "checked": 2,
+    "confirmed": 0,
+    "catalog": {
+      "pages": 3,
+      "matched": 3,
+      "unavailable": 1
+    }
+  },
+  "reader_coverage": {
+    "abstract": 0,
+    "abstract_excerpt": 0,
+    "journal_note": 3,
+    "pending": 0,
+    "type_unconfirmed": 2
+  },
+  "focus_abstract_lookup": {
+    "attempted": 0,
+    "upgraded": 0,
+    "unavailable": 0,
+    "no_abstract": 0,
+    "type_conflict": 0
+  }
+}
